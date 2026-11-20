@@ -1,0 +1,7 @@
+RedFlag,PctOfBankQuarters,FailRateIfOn,FailRateIfOff,TimesMoreLikely
+Noncurrent loans > 3%,10.0000,1.0500,0.0230,45.6522
+Losing money (ROA < 0),5.8000,1.7800,0.0230,77.3913
+Tier 1 leverage < 8%,6.7000,1.6700,0.0130,128.4615
+Brokered deposits > 10%,9.2000,0.1200,0.1260,0.9524
+Construction > 100% of capital,7.2000,0.9600,0.0610,15.7377
+Non-owner CRE > 300% of capital,10.0000,0.9400,0.0340,27.6471

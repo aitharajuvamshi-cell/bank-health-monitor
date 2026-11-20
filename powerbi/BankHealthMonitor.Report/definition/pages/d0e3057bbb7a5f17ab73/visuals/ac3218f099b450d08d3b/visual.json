@@ -1,0 +1,90 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
+  "name": "ac3218f099b450d08d3b",
+  "position": {
+    "x": 24,
+    "y": 456,
+    "z": 7000,
+    "height": 250,
+    "width": 600,
+    "tabOrder": 7000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FailureProfile"
+                    }
+                  },
+                  "Property": "Measure"
+                }
+              },
+              "queryRef": "FailureProfile.Measure",
+              "nativeQueryRef": "Measure"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FailureProfile"
+                    }
+                  },
+                  "Property": "FailedMedian"
+                }
+              },
+              "queryRef": "FailureProfile.FailedMedian",
+              "nativeQueryRef": "FailedMedian",
+              "displayName": "Failed banks"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FailureProfile"
+                    }
+                  },
+                  "Property": "SurvivorMedian"
+                }
+              },
+              "queryRef": "FailureProfile.SurvivorMedian",
+              "nativeQueryRef": "SurvivorMedian",
+              "displayName": "Survivors"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'A year before failing: median failed bank vs median survivor'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

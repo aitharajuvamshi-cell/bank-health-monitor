@@ -1,0 +1,94 @@
+table FailedBankWarning
+	lineageTag: d370da65-3718-59a4-8bd9-edc1a153477f
+
+	measure 'Failed Banks Tested' = COUNTROWS ( FailedBankWarning )
+		formatString: #,0
+		lineageTag: e04f2b9d-632d-5b9c-97be-e67cfe229c28
+
+	measure 'Flagged in Advance' = CALCULATE ( COUNTROWS ( FailedBankWarning ), FailedBankWarning[FlaggedInAdvance] = "Yes" )
+		formatString: #,0
+		lineageTag: fb6d04d2-d6f9-50ab-a326-8e49af6a0f47
+
+	measure 'Catch Rate' = DIVIDE ( [Flagged in Advance], [Failed Banks Tested] )
+		formatString: 0.0%
+		lineageTag: dffa9c51-53d9-526f-a63e-c7a519a5a8c2
+
+	measure 'Median Days of Warning' = MEDIAN ( FailedBankWarning[DaysOfWarning] )
+		formatString: #,0
+		lineageTag: 061ea7f0-cf45-5475-8f9d-ecee8eb10095
+
+	column CERT
+		dataType: int64
+		formatString: 0
+		lineageTag: 649fbbaa-dbd3-5164-a356-006b5441e892
+		summarizeBy: none
+		sourceColumn: CERT
+
+	column BankName
+		dataType: string
+		lineageTag: 8bb7c0de-1054-5eaf-bff1-aef7fa63a499
+		summarizeBy: none
+		sourceColumn: BankName
+
+	column State
+		dataType: string
+		lineageTag: a8dd40a7-6856-5fde-8681-0a2b002cea96
+		summarizeBy: none
+		sourceColumn: State
+
+	column FailDate
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 0b4c2836-867f-5230-8c00-1a42a9567f8b
+		summarizeBy: none
+		sourceColumn: FailDate
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column FailYear
+		dataType: int64
+		formatString: 0
+		lineageTag: 2550c000-1e88-57e8-8ccb-41c29fce4b6b
+		summarizeBy: none
+		sourceColumn: FailYear
+
+	column AssetsBnBeforeFailure
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 7085c9f2-03c2-5106-97f6-dd091f3207c4
+		summarizeBy: none
+		sourceColumn: AssetsBnBeforeFailure
+
+	column FlaggedInAdvance
+		dataType: string
+		lineageTag: 7cbb1c86-3610-5a4b-9356-b59d384c200b
+		summarizeBy: none
+		sourceColumn: FlaggedInAdvance
+
+	column DaysOfWarning
+		dataType: int64
+		formatString: 0
+		lineageTag: 4413f4d7-9fbd-5c94-9696-a2dd9056423b
+		summarizeBy: none
+		sourceColumn: DaysOfWarning
+
+	column HighestRiskPercentile
+		dataType: double
+		formatString: #,0.00
+		lineageTag: ed190176-1e95-5bdc-a4c1-c039e91b494c
+		summarizeBy: none
+		sourceColumn: HighestRiskPercentile
+
+	partition FailedBankWarning = m
+		mode: import
+		source =
+				let
+				    Raw = if Text.StartsWith(DataSource, "http") then Web.Contents(DataSource & "/FailedBankWarning.csv") else File.Contents(DataSource & "\FailedBankWarning.csv"),
+				    Source = Csv.Document(Raw, [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Headers, "", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"CERT", Int64.Type}, {"BankName", type text}, {"State", type text}, {"FailDate", type date}, {"FailYear", Int64.Type}, {"AssetsBnBeforeFailure", type number}, {"FlaggedInAdvance", type text}, {"DaysOfWarning", Int64.Type}, {"HighestRiskPercentile", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

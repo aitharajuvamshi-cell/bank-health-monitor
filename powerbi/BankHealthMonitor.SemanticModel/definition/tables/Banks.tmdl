@@ -1,0 +1,106 @@
+table Banks
+	lineageTag: 6c37d42a-ce0d-5b5a-9e9f-fdcb2370d302
+
+	column CERT
+		dataType: int64
+		formatString: 0
+		lineageTag: 9669fda6-32f6-5141-8723-e27a19d3df43
+		summarizeBy: none
+		sourceColumn: CERT
+
+	column BankName
+		dataType: string
+		lineageTag: 09d421db-0684-593b-a719-2f468dd973f3
+		summarizeBy: none
+		sourceColumn: BankName
+		sortByColumn: SizeRank
+
+	column State
+		dataType: string
+		lineageTag: eca44217-0293-5562-8d93-a1992ff11022
+		summarizeBy: none
+		sourceColumn: State
+
+	column City
+		dataType: string
+		lineageTag: e3099568-0142-5a2f-b918-68846d220966
+		summarizeBy: none
+		sourceColumn: City
+
+	column Status
+		dataType: string
+		lineageTag: 16a79033-ca3d-581f-a6c0-d787529ce0bc
+		summarizeBy: none
+		sourceColumn: Status
+
+	column LastReported
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 711bfb1c-bcf3-5e48-a1c0-6e2bf3f4ce09
+		summarizeBy: none
+		sourceColumn: LastReported
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column LastAssetsBn
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 3ff8a14f-111f-55ea-b213-53a11a8fe1c2
+		summarizeBy: none
+		sourceColumn: LastAssetsBn
+
+	column PeakAssetsBn
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 9d76af0c-394b-5c36-a97e-21afbd2cf40d
+		summarizeBy: none
+		sourceColumn: PeakAssetsBn
+
+	column SizeBand
+		dataType: string
+		lineageTag: 97151607-663c-5091-8b15-51b88863e3e5
+		summarizeBy: none
+		sourceColumn: SizeBand
+
+	column PeerBank
+		dataType: string
+		lineageTag: dffe1527-c70b-556d-a3ea-6355a73dc480
+		summarizeBy: none
+		sourceColumn: PeerBank
+
+	column Arizona
+		dataType: string
+		lineageTag: 7826098b-c1e9-5794-b215-a5c5a8af4428
+		summarizeBy: none
+		sourceColumn: Arizona
+
+	column FailDate
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: d8309843-94f3-563a-9a98-dcf5e32cfaae
+		summarizeBy: none
+		sourceColumn: FailDate
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column SizeRank
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 27619afd-30ab-5592-acf5-953b831ad7b1
+		summarizeBy: none
+		sourceColumn: SizeRank
+
+	partition Banks = m
+		mode: import
+		source =
+				let
+				    Raw = if Text.StartsWith(DataSource, "http") then Web.Contents(DataSource & "/Banks.csv") else File.Contents(DataSource & "\Banks.csv"),
+				    Source = Csv.Document(Raw, [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Headers, "", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"CERT", Int64.Type}, {"BankName", type text}, {"State", type text}, {"City", type text}, {"Status", type text}, {"LastReported", type date}, {"LastAssetsBn", type number}, {"PeakAssetsBn", type number}, {"SizeBand", type text}, {"PeerBank", type text}, {"Arizona", type text}, {"FailDate", type date}, {"SizeRank", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

@@ -1,9 +1,9 @@
 # US Bank Health Monitor
 
 An end-to-end analysis of **every FDIC-insured bank in the United States, every quarter from 2007 to 2026**, built from public regulatory filings.
-It pulls the data from the FDIC's API, cleans it, answers ten business questions, backtests a bank-failure early-warning screen, and publishes an interactive dashboard that rebuilds itself each quarter.
+It pulls the data from the FDIC's API, cleans it, answers ten business questions, backtests a bank-failure early-warning screen, and publishes an interactive web dashboard and a Power BI report that refresh each quarter.
 
-**[Open the live dashboard](https://aitharajuvamshi-cell.github.io/bank-health-monitor/)** · **[Read the findings report](docs/REPORT.md)** · **[How it was built, step by step](docs/WALKTHROUGH.md)** ([Word version](docs/Bank_Health_Monitor_Walkthrough.docx))
+**[Open the live dashboard](https://aitharajuvamshi-cell.github.io/bank-health-monitor/)** · **[Power BI report](#power-bi-report)** · **[Read the findings report](docs/REPORT.md)** · **[The complete guide: data, steps, questions, terms](docs/GUIDE.md)** ([Word version](docs/Bank_Health_Monitor_Guide.docx))
 
 ## What the data says
 
@@ -25,7 +25,7 @@ The numbers in this table are a snapshot. The dashboard and report are regenerat
 ## Data
 
 - **Source:** [FDIC BankFind Suite API](https://api.fdic.gov/banks/docs/), public, no API key.
-- **Financials:** 51 Call Report fields for every insured bank, 78 quarters, 487,729 bank-quarter rows.
+- **Financials:** 49 Call Report fields for every insured bank, 78 quarters, 487,729 bank-quarter rows.
 - **Failures:** every FDIC bank failure since 1934 (4,117 records; 552 since 2007).
 - Dollar amounts from the FDIC are in thousands; the pipeline converts them.
 
@@ -38,6 +38,7 @@ The numbers in this table are a snapshot. The dashboard and report are regenerat
 04_early_warning.py    Q6-Q8: three screens, time-based backtest, 2023 case study
 05_build_dashboard.py  docs/index.html, built from the JSON results (no number typed by hand)
 07_write_report.py     docs/REPORT.md, same JSON
+08_export_powerbi.py   9 clean tables for Power BI (powerbi/data/)
 make_synthetic.py      a fake twin of the data with the same columns, for safe sharing and testing
 06_claude_memo.py      Claude drafts a quarterly memo from aggregate numbers only
 ```
@@ -50,12 +51,20 @@ python run_all.py              # pulls data (about 5 minutes), then builds every
 python run_all.py --no-fetch   # rebuild from data already downloaded
 ```
 
+## Power BI report
+
+Six pages built on a star schema (9 tables, 35 DAX measures): overview, industry and failures, credit cards, early warning, the failed-bank backtest, and a bank explorer for 354 banks.
+
+![Power BI overview page](powerbi/screenshots/1-overview.png)
+
+To open it: install Power BI Desktop, double-click `powerbi/BankHealthMonitor.pbip`, then click **Refresh**. The report loads its data from `powerbi/data/` in this repository, so it works on any PC and picks up each quarterly refresh. It is saved in the Power BI Project (PBIP) format: plain text files instead of one binary file, so every change to the model or a visual shows up in Git. `powerbi/build_pbip.py` rebuilds it. More screenshots are in [`powerbi/screenshots/`](powerbi/screenshots/).
+
 ## Automation
 
 | What | How |
 |---|---|
-| Quarterly refresh | `.github/workflows/quarterly-refresh.yml` runs on the 1st of March, June, September and December, pulls any new FDIC quarter and commits the rebuilt dashboard and report. |
-| Numbers never drift | The dashboard and report read from `output/*.json`, so a new quarter updates every figure at once. |
+| Quarterly refresh | `.github/workflows/quarterly-refresh.yml` runs on the 1st of March, June, September and December, pulls any new FDIC quarter and commits the rebuilt dashboard, report and Power BI data. |
+| Numbers never drift | The dashboard, report and Power BI tables are all generated from the same pipeline, so a new quarter updates every figure at once. The Power BI export stops with an error if its numbers disagree with the model results. |
 | Memo drafting with Claude, without sharing data | `06_claude_memo.py` sends only summary numbers (about 11,000 characters), checks the payload before sending, and always writes the exact prompt to `output/memo_prompt.md` first. Row-level data never leaves the machine. |
 | Working with Claude on confidential data | `make_synthetic.py` builds a fake dataset with the same columns and ranges but no real records. `prompts/schema_only_prompt.md` shows how to get code written from the schema alone, then run it locally on the real data. |
 
@@ -76,5 +85,5 @@ python run_all.py --no-fetch   # rebuild from data already downloaded
 
 ## Tools
 
-Python (pandas, NumPy, scikit-learn), plain HTML/SVG/JavaScript for the dashboard (no chart library), GitHub Actions, the Claude API.
+Python (pandas, NumPy, scikit-learn), Power BI (Power Query, DAX), plain HTML/SVG/JavaScript for the web dashboard (no chart library), GitHub Actions, the Claude API.
 Built with AI assistance (Claude); data choices, questions and framing are mine.

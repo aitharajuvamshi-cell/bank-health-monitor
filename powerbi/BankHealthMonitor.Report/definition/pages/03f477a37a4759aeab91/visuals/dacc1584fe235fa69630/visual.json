@@ -1,0 +1,153 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
+  "name": "dacc1584fe235fa69630",
+  "position": {
+    "x": 24,
+    "y": 342,
+    "z": 2000,
+    "height": 364,
+    "width": 900,
+    "tabOrder": 2000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FailedBankWarning"
+                    }
+                  },
+                  "Property": "BankName"
+                }
+              },
+              "queryRef": "FailedBankWarning.BankName",
+              "nativeQueryRef": "BankName",
+              "displayName": "Bank"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FailedBankWarning"
+                    }
+                  },
+                  "Property": "State"
+                }
+              },
+              "queryRef": "FailedBankWarning.State",
+              "nativeQueryRef": "State"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FailedBankWarning"
+                    }
+                  },
+                  "Property": "FailDate"
+                }
+              },
+              "queryRef": "FailedBankWarning.FailDate",
+              "nativeQueryRef": "FailDate",
+              "displayName": "Failed"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FailedBankWarning"
+                    }
+                  },
+                  "Property": "AssetsBnBeforeFailure"
+                }
+              },
+              "queryRef": "FailedBankWarning.AssetsBnBeforeFailure",
+              "nativeQueryRef": "AssetsBnBeforeFailure",
+              "displayName": "Assets $bn"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FailedBankWarning"
+                    }
+                  },
+                  "Property": "FlaggedInAdvance"
+                }
+              },
+              "queryRef": "FailedBankWarning.FlaggedInAdvance",
+              "nativeQueryRef": "FlaggedInAdvance",
+              "displayName": "Flagged"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FailedBankWarning"
+                    }
+                  },
+                  "Property": "DaysOfWarning"
+                }
+              },
+              "queryRef": "FailedBankWarning.DaysOfWarning",
+              "nativeQueryRef": "DaysOfWarning",
+              "displayName": "Days of warning"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "FailedBankWarning"
+                  }
+                },
+                "Property": "FailDate"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": false
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Failed banks in the test period'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

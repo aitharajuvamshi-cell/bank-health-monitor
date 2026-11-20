@@ -1,0 +1,93 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
+  "name": "50e7374164305ef3a434",
+  "position": {
+    "x": 640,
+    "y": 162,
+    "z": 7000,
+    "height": 262,
+    "width": 616,
+    "tabOrder": 7000
+  },
+  "visual": {
+    "visualType": "lineChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Quarters"
+                    }
+                  },
+                  "Property": "QuarterEnd"
+                }
+              },
+              "queryRef": "Quarters.QuarterEnd",
+              "nativeQueryRef": "QuarterEnd",
+              "displayName": "Quarter"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "BankQuarter"
+                    }
+                  },
+                  "Property": "ROA (%)"
+                }
+              },
+              "queryRef": "BankQuarter.ROA (%)",
+              "nativeQueryRef": "ROA (%)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "BankQuarter"
+                    }
+                  },
+                  "Property": "Noncurrent Loans (%)"
+                }
+              },
+              "queryRef": "BankQuarter.Noncurrent Loans (%)",
+              "nativeQueryRef": "Noncurrent Loans (%)"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Profitability and bad loans (%)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

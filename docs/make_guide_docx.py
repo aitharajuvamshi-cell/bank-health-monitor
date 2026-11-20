@@ -1,7 +1,7 @@
 """
-Convert docs/WALKTHROUGH.md into a Word document (docs/Bank_Health_Monitor_Walkthrough.docx).
+Convert docs/GUIDE.md into a Word document (docs/Bank_Health_Monitor_Guide.docx).
 Handles the Markdown this guide uses: headings, paragraphs, bullets, numbered and
-checkbox lists, tables, code blocks, **bold** and `code`.
+checkbox lists, tables, code blocks, images, **bold** and `code`.
 """
 import re
 from pathlib import Path
@@ -13,7 +13,7 @@ from docx.oxml.ns import qn
 from docx.shared import Pt, RGBColor, Cm
 
 HERE = Path(__file__).resolve().parent
-md = (HERE / "WALKTHROUGH.md").read_text(encoding="utf-8").splitlines()
+md = (HERE / "GUIDE.md").read_text(encoding="utf-8").splitlines()
 
 doc = Document()
 sec = doc.sections[0]
@@ -84,6 +84,15 @@ while i < len(md):
                     shade(cell, "E6EEFA")
         doc.add_paragraph()
         continue
+    img = re.match(r"^!\[(.*)\]\((.+)\)$", line.strip())
+    if img:
+        doc.add_picture(str((HERE / img.group(2)).resolve()), width=Cm(17))
+        cap = doc.add_paragraph(img.group(1))
+        cap.alignment = WD_ALIGN_PARAGRAPH.CENTER
+        cap.runs[0].italic = True
+        cap.runs[0].font.size = Pt(9)
+        i += 1
+        continue
     m = re.match(r"^(#{1,3}) (.*)", line)
     if m:
         doc.add_heading(m.group(2), level=len(m.group(1)))
@@ -100,7 +109,7 @@ while i < len(md):
     i += 1
 
 doc.core_properties.author = ""
-doc.core_properties.title = "US Bank Health Monitor walkthrough"
-out = HERE / "Bank_Health_Monitor_Walkthrough.docx"
+doc.core_properties.title = "US Bank Health Monitor guide"
+out = HERE / "Bank_Health_Monitor_Guide.docx"
 doc.save(out)
 print(f"wrote {out.name}")

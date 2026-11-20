@@ -1,0 +1,97 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
+  "name": "ffb0cf97c6f5505dabd3",
+  "position": {
+    "x": 24,
+    "y": 192,
+    "z": 5000,
+    "height": 250,
+    "width": 600,
+    "tabOrder": 5000
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ModelResults"
+                    }
+                  },
+                  "Property": "Screen"
+                }
+              },
+              "queryRef": "ModelResults.Screen",
+              "nativeQueryRef": "Screen"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ModelResults"
+                    }
+                  },
+                  "Property": "Catch Rate at Top 2% (%)"
+                }
+              },
+              "queryRef": "ModelResults.Catch Rate at Top 2% (%)",
+              "nativeQueryRef": "Catch Rate at Top 2% (%)",
+              "displayName": "Catch rate %"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "ModelResults"
+                  }
+                },
+                "Property": "Screen"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ],
+        "isDefaultSort": false
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Share of failures caught, riskiest 2% of banks each quarter (%)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

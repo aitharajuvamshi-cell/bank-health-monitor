@@ -1,0 +1,188 @@
+table BankQuarter
+	lineageTag: 722dfbe5-c193-594f-b0a1-f788979e1074
+
+	measure 'Assets ($bn)' = IF ( HASONEVALUE ( Banks[CERT] ), SUM ( BankQuarter[AssetsBn] ) )
+		formatString: #,0.0
+		lineageTag: 7dcd08fc-3f0e-5aeb-b599-1cf67e07277a
+
+	measure 'ROA (%)' = IF ( HASONEVALUE ( Banks[CERT] ), AVERAGE ( BankQuarter[ROA] ) )
+		formatString: 0.00
+		lineageTag: b7058cc3-0a92-52e3-9e22-363788a61d05
+
+	measure 'Noncurrent Loans (%)' = IF ( HASONEVALUE ( Banks[CERT] ), AVERAGE ( BankQuarter[NoncurrentLoansPct] ) )
+		formatString: 0.00
+		lineageTag: 6b17e54f-d297-5ba0-aed3-fb1d7de24198
+
+	measure 'Tier 1 Leverage (%)' = IF ( HASONEVALUE ( Banks[CERT] ), AVERAGE ( BankQuarter[Tier1Leverage] ) )
+		formatString: 0.00
+		lineageTag: b8721f11-104e-5f14-9638-58b9a705e827
+
+	measure 'Uninsured Deposits (%)' = IF ( HASONEVALUE ( Banks[CERT] ), AVERAGE ( BankQuarter[UninsuredDepositPct] ) )
+		formatString: 0.0
+		lineageTag: 00676373-babb-56a1-872d-23dfd7393e59
+
+	measure 'Unrealized Loss % of Tier 1' = IF ( HASONEVALUE ( Banks[CERT] ), AVERAGE ( BankQuarter[UnrealLossPctTier1] ) )
+		formatString: 0.0
+		lineageTag: 738a852c-703e-5e15-941d-2149088d0231
+
+	measure 'Card Charge-off Rate T4 (%)' = AVERAGE ( BankQuarter[CardChargeOffT4] )
+		formatString: 0.00
+		lineageTag: 7d6365cc-759b-5ff3-bba3-d286876b154f
+
+	measure 'Card Charge-off Rate T4 (Latest, %)' =
+			VAR d = CALCULATE ( MAX ( Quarters[QuarterEnd] ), ALL ( Quarters ) )
+			RETURN CALCULATE ( AVERAGE ( BankQuarter[CardChargeOffT4] ), Quarters[QuarterEnd] = d )
+		formatString: 0.00
+		lineageTag: d092d8fc-fe58-5bbd-9f3a-aad98d39457c
+
+	measure 'Assets, Latest ($bn)' =
+			VAR d = CALCULATE ( MAX ( BankQuarter[QuarterEnd] ), REMOVEFILTERS ( Quarters ) )
+			RETURN CALCULATE ( [Assets ($bn)], Quarters[QuarterEnd] = d )
+		formatString: #,0.0
+		lineageTag: 02e508c1-8784-544a-bc3b-628627e7ad09
+
+	measure 'ROA, Latest (%)' =
+			VAR d = CALCULATE ( MAX ( BankQuarter[QuarterEnd] ), REMOVEFILTERS ( Quarters ) )
+			RETURN CALCULATE ( [ROA (%)], Quarters[QuarterEnd] = d )
+		formatString: 0.00
+		lineageTag: 1fed22cb-6bb6-5ec0-bbf4-b36924464cb9
+
+	measure 'Tier 1 Leverage, Latest (%)' =
+			VAR d = CALCULATE ( MAX ( BankQuarter[QuarterEnd] ), REMOVEFILTERS ( Quarters ) )
+			RETURN CALCULATE ( [Tier 1 Leverage (%)], Quarters[QuarterEnd] = d )
+		formatString: 0.00
+		lineageTag: 3f090d9d-4655-5ca4-a49a-ae068ff3337c
+
+	measure 'Uninsured Deposits, Latest (%)' =
+			VAR d = CALCULATE ( MAX ( BankQuarter[QuarterEnd] ), REMOVEFILTERS ( Quarters ) )
+			RETURN CALCULATE ( [Uninsured Deposits (%)], Quarters[QuarterEnd] = d )
+		formatString: 0.0
+		lineageTag: cb669048-251b-5665-b31d-0e49c74a6c6e
+
+	column CERT
+		dataType: int64
+		formatString: 0
+		lineageTag: 51d632d1-e04d-5b46-b780-db53970df897
+		summarizeBy: none
+		sourceColumn: CERT
+
+	column QuarterEnd
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: ff32f462-7e6f-5fc1-b725-45063806f90c
+		summarizeBy: none
+		sourceColumn: QuarterEnd
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column AssetsBn
+		dataType: double
+		formatString: #,0.00
+		lineageTag: f64affb6-35eb-5655-9f84-a71f91ea7ee5
+		summarizeBy: none
+		sourceColumn: AssetsBn
+
+	column DepositsBn
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 3284d118-3a19-5ba1-aec2-d1c8d8d9b3b2
+		summarizeBy: none
+		sourceColumn: DepositsBn
+
+	column LoansBn
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 88202d6c-e402-5d5f-a60c-661319b0d750
+		summarizeBy: none
+		sourceColumn: LoansBn
+
+	column CardLoansBn
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 65cef884-68a3-5b4f-8e38-d601d4266d25
+		summarizeBy: none
+		sourceColumn: CardLoansBn
+
+	column ROA
+		dataType: double
+		formatString: #,0.00
+		lineageTag: ebd2d4a9-8bbc-54af-88d3-3a325a51c288
+		summarizeBy: none
+		sourceColumn: ROA
+
+	column NetInterestMargin
+		dataType: double
+		formatString: #,0.00
+		lineageTag: f8dc3063-9ab1-5cba-a274-e0b9097ddbae
+		summarizeBy: none
+		sourceColumn: NetInterestMargin
+
+	column EfficiencyRatio
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 1fe274fb-1719-5cf3-b3af-5e2f43983eeb
+		summarizeBy: none
+		sourceColumn: EfficiencyRatio
+
+	column Tier1Leverage
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 7757ead8-fe75-58f1-8854-eeea0e4d6008
+		summarizeBy: none
+		sourceColumn: Tier1Leverage
+
+	column NoncurrentLoansPct
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 48e15de0-b882-56e3-aec5-96865b0e91ef
+		summarizeBy: none
+		sourceColumn: NoncurrentLoansPct
+
+	column NetChargeOffPct
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 5953c248-b998-5e62-a788-70ed195fe0b3
+		summarizeBy: none
+		sourceColumn: NetChargeOffPct
+
+	column UninsuredDepositPct
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 56e0346e-d334-5b91-a934-14d039dd33cc
+		summarizeBy: none
+		sourceColumn: UninsuredDepositPct
+
+	column UnrealLossPctTier1
+		dataType: double
+		formatString: #,0.00
+		lineageTag: ea89e2e3-1e2e-55fa-915e-7d4cbcb5595a
+		summarizeBy: none
+		sourceColumn: UnrealLossPctTier1
+
+	column DepositGrowthYoY
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 50085fa0-39d5-5bc6-967e-3c6c1e007f6b
+		summarizeBy: none
+		sourceColumn: DepositGrowthYoY
+
+	column CardChargeOffT4
+		dataType: double
+		formatString: #,0.00
+		lineageTag: da76ea58-12c1-5074-9115-6732ab09b779
+		summarizeBy: none
+		sourceColumn: CardChargeOffT4
+
+	partition BankQuarter = m
+		mode: import
+		source =
+				let
+				    Raw = if Text.StartsWith(DataSource, "http") then Web.Contents(DataSource & "/BankQuarter.csv") else File.Contents(DataSource & "\BankQuarter.csv"),
+				    Source = Csv.Document(Raw, [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Headers, "", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"CERT", Int64.Type}, {"QuarterEnd", type date}, {"AssetsBn", type number}, {"DepositsBn", type number}, {"LoansBn", type number}, {"CardLoansBn", type number}, {"ROA", type number}, {"NetInterestMargin", type number}, {"EfficiencyRatio", type number}, {"Tier1Leverage", type number}, {"NoncurrentLoansPct", type number}, {"NetChargeOffPct", type number}, {"UninsuredDepositPct", type number}, {"UnrealLossPctTier1", type number}, {"DepositGrowthYoY", type number}, {"CardChargeOffT4", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

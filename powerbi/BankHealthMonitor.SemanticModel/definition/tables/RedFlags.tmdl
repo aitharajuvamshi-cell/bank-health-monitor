@@ -1,0 +1,54 @@
+table RedFlags
+	lineageTag: ee2101d7-07c9-56ae-b524-47083d116fd9
+
+	measure 'Times More Likely to Fail' = SUM ( RedFlags[TimesMoreLikely] )
+		formatString: #,0
+		lineageTag: a2b89e05-62e5-5c01-8ac5-a6d3a6e817c1
+
+	column RedFlag
+		dataType: string
+		lineageTag: dd5cfb85-a282-527f-a4ca-6ea58b64787c
+		summarizeBy: none
+		sourceColumn: RedFlag
+
+	column PctOfBankQuarters
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 43c7a968-ddfa-565e-9451-0e7bd6add1b5
+		summarizeBy: none
+		sourceColumn: PctOfBankQuarters
+
+	column FailRateIfOn
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 2c53a251-58f8-5236-b684-d5722b0cc155
+		summarizeBy: none
+		sourceColumn: FailRateIfOn
+
+	column FailRateIfOff
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 155a1f8e-99f8-5a12-b5f0-c75f75fd4e2c
+		summarizeBy: none
+		sourceColumn: FailRateIfOff
+
+	column TimesMoreLikely
+		dataType: double
+		formatString: #,0.00
+		lineageTag: e5b60ae0-856d-5057-b982-808d98c9b653
+		summarizeBy: none
+		sourceColumn: TimesMoreLikely
+
+	partition RedFlags = m
+		mode: import
+		source =
+				let
+				    Raw = if Text.StartsWith(DataSource, "http") then Web.Contents(DataSource & "/RedFlags.csv") else File.Contents(DataSource & "\RedFlags.csv"),
+				    Source = Csv.Document(Raw, [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Headers, "", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"RedFlag", type text}, {"PctOfBankQuarters", type number}, {"FailRateIfOn", type number}, {"FailRateIfOff", type number}, {"TimesMoreLikely", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

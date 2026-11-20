@@ -1,0 +1,99 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
+  "name": "b06647d8a385531c942a",
+  "position": {
+    "x": 24,
+    "y": 78,
+    "z": 1000,
+    "height": 250,
+    "width": 1232,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "columnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FailedBankWarning"
+                    }
+                  },
+                  "Property": "FailYear"
+                }
+              },
+              "queryRef": "FailedBankWarning.FailYear",
+              "nativeQueryRef": "FailYear",
+              "displayName": "Year"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FailedBankWarning"
+                    }
+                  },
+                  "Property": "Failed Banks Tested"
+                }
+              },
+              "queryRef": "FailedBankWarning.Failed Banks Tested",
+              "nativeQueryRef": "Failed Banks Tested",
+              "displayName": "Failed banks"
+            }
+          ]
+        },
+        "Series": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FailedBankWarning"
+                    }
+                  },
+                  "Property": "FlaggedInAdvance"
+                }
+              },
+              "queryRef": "FailedBankWarning.FlaggedInAdvance",
+              "nativeQueryRef": "FlaggedInAdvance",
+              "displayName": "Flagged in advance"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Failed banks per year, flagged in advance or missed'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,88 @@
+table ModelResults
+	lineageTag: 708343f2-3ee7-55e2-b840-e7a514b2c723
+
+	measure 'Catch Rate at Top 2% (%)' = SUM ( ModelResults[CaptureTop2] )
+		formatString: 0.0
+		lineageTag: 7f834af9-0b2e-5ec5-b1be-77a7079dcf8b
+
+	measure 'AUC Score' = SUM ( ModelResults[AUC] )
+		formatString: 0.000
+		lineageTag: 9f40fbd7-f783-5abf-af88-2b8c9e6c8e07
+
+	column Screen
+		dataType: string
+		lineageTag: 8e2a4c0f-3a1c-579d-b854-e1bbe1a9a51e
+		summarizeBy: none
+		sourceColumn: Screen
+		sortByColumn: SortOrder
+
+	column AUC
+		dataType: double
+		formatString: #,0.00
+		lineageTag: edebb812-3533-5f5d-8875-1c7c34418240
+		summarizeBy: none
+		sourceColumn: AUC
+
+	column CaptureTop1
+		dataType: double
+		formatString: #,0.00
+		lineageTag: ccb32e4f-949f-5cea-9001-d512346d488b
+		summarizeBy: none
+		sourceColumn: CaptureTop1
+
+	column PrecisionTop1
+		dataType: double
+		formatString: #,0.00
+		lineageTag: fdce48d3-e585-5452-8c3f-d73a1d42a1e2
+		summarizeBy: none
+		sourceColumn: PrecisionTop1
+
+	column CaptureTop2
+		dataType: double
+		formatString: #,0.00
+		lineageTag: fb01df1f-ce02-5d42-ac85-e76644734787
+		summarizeBy: none
+		sourceColumn: CaptureTop2
+
+	column PrecisionTop2
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 5c23b277-456e-5b16-8cc4-970703e91422
+		summarizeBy: none
+		sourceColumn: PrecisionTop2
+
+	column CaptureTop5
+		dataType: double
+		formatString: #,0.00
+		lineageTag: dc7e0f68-0cb4-5033-b5ea-c00f1277c11c
+		summarizeBy: none
+		sourceColumn: CaptureTop5
+
+	column PrecisionTop5
+		dataType: double
+		formatString: #,0.00
+		lineageTag: b6db802a-056e-5ce1-bc6d-6fae119f9a5e
+		summarizeBy: none
+		sourceColumn: PrecisionTop5
+
+	column SortOrder
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 071c0682-6c7c-5928-ae07-63278eb66eed
+		summarizeBy: none
+		sourceColumn: SortOrder
+
+	partition ModelResults = m
+		mode: import
+		source =
+				let
+				    Raw = if Text.StartsWith(DataSource, "http") then Web.Contents(DataSource & "/ModelResults.csv") else File.Contents(DataSource & "\ModelResults.csv"),
+				    Source = Csv.Document(Raw, [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Headers, "", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"Screen", type text}, {"AUC", type number}, {"CaptureTop1", type number}, {"PrecisionTop1", type number}, {"CaptureTop2", type number}, {"PrecisionTop2", type number}, {"CaptureTop5", type number}, {"PrecisionTop5", type number}, {"SortOrder", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,64 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
+  "name": "7073ab8bdfe153b0a978",
+  "position": {
+    "x": 24,
+    "y": 4,
+    "z": 0,
+    "height": 72,
+    "width": 1232,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Early-warning screen",
+                    "textStyle": {
+                      "fontSize": "18pt",
+                      "color": "#1F2A37",
+                      "fontWeight": "bold"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Trained on 2007-2011 only, tested on 2012 Q1 to 2025 Q2. A bank is flagged when it is in the riskiest 2% that quarter.",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#5B6675"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

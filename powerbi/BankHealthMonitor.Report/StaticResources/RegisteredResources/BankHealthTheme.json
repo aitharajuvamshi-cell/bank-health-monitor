@@ -1,0 +1,21 @@
+{
+  "name": "Bank Health",
+  "dataColors": [
+    "#2A6FDB",
+    "#E07B39",
+    "#2F9E77",
+    "#8A5CD1",
+    "#C94F7C",
+    "#6B7A8F",
+    "#D9A21B",
+    "#3FA7C9",
+    "#9C6B30",
+    "#4F8A3C"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#1F2A37",
+  "tableAccent": "#2A6FDB",
+  "good": "#2F9E77",
+  "bad": "#D03B3B",
+  "neutral": "#D9A21B"
+}

@@ -1,0 +1,97 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
+  "name": "218abc3f950c50859680",
+  "position": {
+    "x": 640,
+    "y": 456,
+    "z": 8000,
+    "height": 250,
+    "width": 616,
+    "tabOrder": 8000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "How to read this page",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1F2A37",
+                      "fontWeight": "bold"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Catch rate: of the banks that failed, the share flagged at least once in their last year.",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#333F4D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "The six-check rule (anyone can run it in Excel) catches 83%. Logistic regression 87%, gradient boosting 88%.",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#333F4D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Precision is low: about 5 in 100 flagged banks fail within a year. A flag is a reason to look closer, not a prediction.",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#333F4D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Without capital ratios the screen still catches 84%, so it is not only reading the regulator's own capital rules.",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#333F4D"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

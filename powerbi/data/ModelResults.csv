@@ -1,0 +1,5 @@
+Screen,AUC,CaptureTop1,PrecisionTop1,CaptureTop2,PrecisionTop2,CaptureTop5,PrecisionTop5,SortOrder
+A. Red-flag rule (6 checks),0.9430,77.0000,9.6000,83.0000,5.2000,87.7000,2.2000,1
+B. Logistic regression,0.9530,82.2000,10.3000,86.9000,5.4000,90.1000,2.3000,2
+C. Gradient boosting,0.9680,84.3000,10.6000,87.5000,5.5000,90.1000,2.3000,3
+"D. Logistic, no capital ratios",0.9180,,,83.6000,5.2000,,,4

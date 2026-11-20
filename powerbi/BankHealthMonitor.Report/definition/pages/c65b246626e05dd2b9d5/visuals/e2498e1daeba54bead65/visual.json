@@ -1,0 +1,93 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
+  "name": "e2498e1daeba54bead65",
+  "position": {
+    "x": 24,
+    "y": 192,
+    "z": 5000,
+    "height": 250,
+    "width": 1232,
+    "tabOrder": 5000
+  },
+  "visual": {
+    "visualType": "lineChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Quarters"
+                    }
+                  },
+                  "Property": "QuarterEnd"
+                }
+              },
+              "queryRef": "Quarters.QuarterEnd",
+              "nativeQueryRef": "QuarterEnd",
+              "displayName": "Quarter"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "IndustryQuarter"
+                    }
+                  },
+                  "Property": "Card Charge-off Rate"
+                }
+              },
+              "queryRef": "IndustryQuarter.Card Charge-off Rate",
+              "nativeQueryRef": "Card Charge-off Rate"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "IndustryQuarter"
+                    }
+                  },
+                  "Property": "Card 30-89 Day Past Due Rate"
+                }
+              },
+              "queryRef": "IndustryQuarter.Card 30-89 Day Past Due Rate",
+              "nativeQueryRef": "Card 30-89 Day Past Due Rate"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Industry card charge-offs vs 30-89 day delinquency'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,553 @@
+CERT,BankName,City,State,FailDate,FailYear,AssetsBn,DepositsBn,CostToFundBn,Acquirer,ResolutionType
+35353,Metropolitan Savings Bank,Pittsburgh,PA,2007-02-02,2007,0.0158,0.0145,0.0094,Allegheny Valley Bank Of Pittsburgh,PI
+32575,Netbank,Alpharetta,GA,2007-09-28,2007,2.4738,2.2900,0.1196,"Ing Bank, FSB",PI
+16848,Miami Valley Bank,Lakeview,OH,2007-10-04,2007,0.1254,0.1196,0.0284,The Citizens Banking Company,PI
+24660,Douglass National Bank,Kansas City,MO,2008-01-25,2008,0.0528,0.0503,0.0072,Liberty Bank And Trust Company,PA
+1971,Hume Bank,Hume,MO,2008-03-07,2008,0.0187,0.0136,0.0038,Security Bank,PI
+33901,Anb Financial National Association,Bentonville,AR,2008-05-09,2008,1.8955,1.8157,1.0252,Pulaski Bank And Trust Co.,PI
+12736,"First Integrity Bank, N.A.",Staples,MN,2008-05-30,2008,0.0529,0.0502,0.0103,First International Bank And Trust,PA
+29730,Indymac Bank F.S.B,Pasadena,CA,2008-07-11,2008,30.6985,18.9417,11.9791,"Onewest Bank, FSB",PI
+27011,First National Bank Of Nevada,Reno,NV,2008-07-25,2008,3.4111,3.0381,0.7096,Mutual Of Omaha Bank,PA
+57961,First Heritage Bank N.A.,Newport Beach,CA,2008-07-25,2008,0.2554,0.2348,0.0921,Mutual Of Omaha Bank,PA
+57523,First Priority Bank,Bradenton,FL,2008-08-01,2008,0.2586,0.2267,0.0956,Suntrust Bank,PI
+22728,The Columbian Bank And Trust Company,Topeka,KS,2008-08-22,2008,0.7351,0.6204,0.3343,Citizens Bank And Trust Company,PI
+35469,Integrity Bank,Alpharetta,GA,2008-08-29,2008,1.1075,0.9625,0.4659,Regions Bank,PA
+34194,Silver State Bank,Henderson,NV,2008-09-05,2008,1.9571,1.7331,0.7221,Nevada State Bank,PI
+6782,"Ameribank, Inc.",Northfork,WV,2008-09-19,2008,0.1040,0.1009,0.0383,The Citizens Savings Bank,PA
+32633,Washington Mutual Bank,Henderson,NV,2008-09-25,2008,307.0216,188.2608,0.0000,"JPMorgan Chase Bank, N.A.",PA
+13789,Meridian Bank,Eldred,IL,2008-10-10,2008,0.0382,0.0361,0.0166,National Bank,PA
+57654,Main Street Bank,Northville,MI,2008-10-10,2008,0.1124,0.0989,0.0563,Monroe Bank & Trust,PA
+58241,Alpha Bank & Trust,Alpharetta,GA,2008-10-24,2008,0.3541,0.3442,0.2113,"Stearns Bank, N.A.",PI
+57930,Freedom Bank,Bradenton,FL,2008-10-31,2008,0.2708,0.2568,0.1135,Fifth Third Bank,PA
+23595,Security Pacific Bank,San Diego,CA,2008-11-07,2008,0.5280,0.4565,0.1483,Pacific Western Bank,PA
+26870,"Franklin Bank, Ssb",Houston,TX,2008-11-07,2008,5.0893,3.6929,0.6141,Prosperity Bank,PA
+30968,"Downey Savings And Loan Association, F.A.",Newport Beach,CA,2008-11-21,2008,12.7794,9.6532,0.1512,"U.S. Bank, N.A.",PA
+28344,Pff Bank & Trust,Pomona,CA,2008-11-21,2008,3.7154,2.3938,0.2588,"U.S. Bank, N.A.",PA
+16490,The Community Bank,Loganville,GA,2008-11-21,2008,0.6349,0.6037,0.3351,Bank Of Essex,PA
+34301,First Georgia Community Bank,Jackson,GA,2008-12-05,2008,0.2564,0.2153,0.0863,United Bank,PA
+35379,Haven Trust Bank,Duluth,GA,2008-12-12,2008,0.5596,0.4897,0.2466,Branch Banking And Trust Company,PA
+11568,Sanderson State Bank,Sanderson,TX,2008-12-12,2008,0.0382,0.0320,0.0077,The Pecos County Bank,PA
+34959,Bank Of Clark County,Vancouver,WA,2009-01-16,2009,0.4411,0.3775,0.1507,Umpqua Bank,PI
+19733,National Bank Of Commerce,Berkeley,IL,2009-01-16,2009,0.4197,0.3959,0.0805,Republic Bank Of Chicago,PA
+33025,1St Centennial Bank,Redlands,CA,2009-01-23,2009,0.7980,0.6786,0.1360,First California Bank,PI
+58001,Magnet Bank,Salt Lake City,UT,2009-01-30,2009,0.3007,0.2826,0.1701,0,PO
+26538,Ocala National Bank,Ocala,FL,2009-01-30,2009,0.2194,0.2047,0.0936,"Centerstate Bank Of Florida, N.A.",PA
+30763,Suburban Federal Savings Bank,Crofton,MD,2009-01-30,2009,0.3474,0.3018,0.0738,Bank Of Essex,PA
+23124,Alliance Bank,Culver City,CA,2009-02-06,2009,1.1134,0.9511,0.1181,California Bank And Trust,PA
+22574,County Bank,Merced,CA,2009-02-06,2009,1.7116,1.3246,0.0618,Westamerica Bank,PA
+57017,Firstbank Financial Services,Mcdonough,GA,2009-02-06,2009,0.3172,0.2793,0.1513,Regions Bank,PA
+57342,Pinnacle Bank,Beaverton,OR,2009-02-13,2009,0.0719,0.0642,0.0102,Washington Trust Bank,PA
+34563,Riverside Bank Of The Gulf Coast,Cape Coral,FL,2009-02-13,2009,0.5237,0.4227,0.1998,Tib Bank,PA
+16500,Corn Belt Bank And Trust Company,Pittsfield,IL,2009-02-13,2009,0.2602,0.2338,0.0809,The Carlinville National Bank,PA
+5431,Sherman County Bank,Loup City,NE,2009-02-13,2009,0.1354,0.0906,0.0427,Heritage Bank,PA
+35399,Silver Falls Bank,Silverton,OR,2009-02-20,2009,0.1342,0.1160,0.0391,Citizens Bank,PA
+34820,Security Savings Bank,Henderson,NV,2009-02-27,2009,0.2383,0.1749,0.0323,Bank Of Nevada,PA
+20078,Heritage Community Bank,Glenwood,IL,2009-02-27,2009,0.2352,0.2257,0.0482,"Mb Financial Bank, N.A.",PA
+57558,Freedom Bank Of Georgia,Commerce,GA,2009-03-06,2009,0.1725,0.1590,0.0433,Northeast Georgia Bank,PA
+18243,Firstcity Bank,Stockbridge,GA,2009-03-20,2009,0.2850,0.2591,0.1352,0,PO
+4754,"Teambank, N.A.",Paola,KS,2009-03-20,2009,0.6698,0.5325,0.1346,Great Southern Bank,PA
+18896,Colorado National Bank,Colorado Springs,CO,2009-03-20,2009,0.1235,0.0852,0.0127,Herring Bank,PA
+22238,Omni National Bank,Atlanta,GA,2009-03-27,2009,0.9796,0.8132,0.2884,0,PO
+34881,New Frontier Bank,Greeley,CO,2009-04-10,2009,1.7746,1.4963,0.9134,0,DINB
+34639,Cape Fear Bank,Wilmington,NC,2009-04-10,2009,0.4924,0.4028,0.1186,First Federal Savings And Loan Association Of Charleston,PA
+8266,American Sterling Bank,Sugar Creek,MO,2009-04-17,2009,0.1665,0.1709,0.0447,Metcalf Bank,PA
+33824,Great Basin Bank Of Nevada,Elko,NV,2009-04-17,2009,0.2389,0.2208,0.0200,Nevada State Bank,PA
+32069,First Bank Of Beverly Hills,Calabasas,CA,2009-04-24,2009,1.2604,0.8665,0.0084,0,PO
+34369,Michigan Heritage Bank,Farmington Hills,MI,2009-04-24,2009,0.1677,0.1491,0.0486,Level One Bank,PA
+57943,American Southern Bank,Kennesaw,GA,2009-04-24,2009,0.1060,0.1059,0.0328,Bank Of North Georgia,PA
+34396,"First Bank Of Idaho, FSB",Ketchum,ID,2009-04-24,2009,0.4907,0.3706,0.1092,"U.S. Bank, National Association",PA
+35461,America West Bank,Layton,UT,2009-05-01,2009,0.2816,0.2860,0.1144,Cache Valley Bank,PA
+26535,"Silverton Bank, National Association",Atlanta,GA,2009-05-01,2009,4.1572,3.3149,0.6389,0,PO
+57563,Citizens Community Bank,Ridgewood,NJ,2009-05-01,2009,0.0407,0.0407,0.0182,North Jersey Community Bank,PA
+34843,Westsound Bank,Bremerton,WA,2009-05-08,2009,0.3346,0.3045,0.0810,Kitsap Bank,PA
+32247,"Bankunited, FSB",Coral Gables,FL,2009-05-21,2009,13.1115,8.7760,5.2287,Bankunited,PA
+35175,Strategic Capital Bank,Champaign,IL,2009-05-22,2009,0.5466,0.4794,0.0927,Midland States Bank,PA
+5757,Citizens National Bank,Macomb,IL,2009-05-22,2009,0.4386,0.3936,0.0303,Morton Community Bank,PA
+17309,Bank Of Lincolnwood,Lincolnwood,IL,2009-06-05,2009,0.2127,0.2093,0.0709,Republic Bank Of Chicago,PA
+4614,First National Bank Of Anthony,Anthony,KS,2009-06-19,2009,0.1570,0.1426,0.0332,Bank Of Kansas,PA
+35251,Southern Community Bank,Fayetteville,GA,2009-06-19,2009,0.3717,0.2980,0.1366,United Community Bank,PA
+27837,Cooperative Bank,Wilmington,NC,2009-06-19,2009,0.9668,0.7685,0.2873,First Bank,PA
+9744,Horizon Bank,Pine City,MN,2009-06-26,2009,0.0848,0.0693,0.0240,"Stearns Bank, National Association",PA
+35285,Neighborhood Community Bank,Newnan,GA,2009-06-26,2009,0.2126,0.1901,0.0807,Charterbank,PA
+57893,Metropacific Bank,Irvine,CA,2009-06-26,2009,0.0753,0.0701,0.0322,Sunwest Bank,PA
+57436,Community Bank Of West Georgia,Villa Rica,GA,2009-06-26,2009,0.2012,0.1894,0.0717,0,PO
+57332,Mirae Bank,Los Angeles,CA,2009-06-26,2009,0.4806,0.4100,0.0453,Wilshire State Bank,PA
+15302,Rock River Bank,Oregon,IL,2009-07-02,2009,0.0748,0.0749,0.0186,The Harvard Bank,PA
+18390,Founders Bank,Worth,IL,2009-07-02,2009,0.8892,0.8322,0.1295,The Privatebank And Trust Company,PA
+12093,The John Warner Bank,Clinton,IL,2009-07-02,2009,0.0696,0.0652,0.0143,State Bank Of Lincoln,PA
+57667,Millennium State Bank Of Texas,Dallas,TX,2009-07-02,2009,0.1186,0.1155,0.0527,State Bank Of Texas,PA
+9262,The Elizabeth State Bank,Elizabeth,IL,2009-07-02,2009,0.0550,0.0481,0.0098,Galena State Bank And Trust,PA
+3644,The First National Bank Of Danville,Danville,IL,2009-07-02,2009,0.1482,0.1402,0.0242,"First Financial Bank, National Association",PA
+11710,The First State Bank Of Winchester,Winchester,IL,2009-07-02,2009,0.0301,0.0308,0.0080,The First National Bank Of Beardstown,PA
+22754,Bank Of Wyoming,Thermopolis,WY,2009-07-10,2009,0.0702,0.0666,0.0325,Central Bank & Trust,PA
+34341,Temecula Valley Bank,Temecula,CA,2009-07-17,2009,1.3966,1.2763,0.2274,First-Citizens Bank And Trust Company,PA
+23556,"Vineyard Bank, National Association",Rancho Cucamonga,CA,2009-07-17,2009,1.6384,1.5262,0.2786,California Bank & Trust,PA
+34594,First Piedmont Bank,Winder,GA,2009-07-17,2009,0.1141,0.1085,0.0380,First American Bank And Trust Company,PA
+34103,Bankfirst,Sioux Falls,SD,2009-07-17,2009,0.2108,0.2322,0.1102,"Alerus Financial, National Association",PA
+57430,Security Bank Of North Fulton,Alpharetta,GA,2009-07-24,2009,0.1906,0.1795,0.0490,State Bank And Trust Company,PA
+57105,Security Bank Of North Metro,Woodstock,GA,2009-07-24,2009,0.1842,0.1824,0.1020,State Bank And Trust Company,PA
+57346,Security Bank Of Gwinnett County,Suwannee,GA,2009-07-24,2009,0.2592,0.2566,0.1934,State Bank And Trust Company,PA
+27048,Security Bank Of Houston County,Perry,GA,2009-07-24,2009,0.3716,0.3132,0.0510,State Bank And Trust Company,PA
+27367,Security Bank Of Bibb County,Macon,GA,2009-07-24,2009,0.9437,0.8314,0.4143,State Bank And Trust Company,PA
+58065,Waterford Village Bank,Williamsville,NY,2009-07-24,2009,0.0557,0.0561,0.0079,Evans Bank National Association,PA
+8486,Security Bank Of Jones County,Gray,GA,2009-07-24,2009,0.4327,0.3752,0.0982,State Bank And Trust Company,PA
+57604,Integrity Bank,Jupiter,FL,2009-07-31,2009,0.1053,0.0985,0.0365,Stonegate Bank,PA
+32288,Peoples Community Bank,West Chester,OH,2009-07-31,2009,0.6062,0.5388,0.0615,"First Financial Bank, National Association",PA
+18659,Mutual Bank,Harvey,IL,2009-07-31,2009,1.5957,1.5465,0.7938,United Central Bank,PA
+9873,First State Bank Of Altus,Altus,OK,2009-07-31,2009,0.0909,0.0982,0.0260,Herring Bank,PA
+34270,First Bankamericano,Elizabth,NJ,2009-07-31,2009,0.1634,0.1555,0.0200,Crown Bank,PA
+27364,First State Bank,Sarasota,FL,2009-08-07,2009,0.4477,0.3947,0.1195,"Stearns Bank, National Association",PA
+27183,Community National Bank Of Sarasota County,Venice,FL,2009-08-07,2009,0.0925,0.0924,0.0254,"Stearns Bank, National Association",PA
+23268,Community First Bank,Prineville,OR,2009-08-07,2009,0.1995,0.1807,0.0736,Home Federal Bank,PA
+34043,Community Bank Of Nevada,Las Vegas,NV,2009-08-14,2009,1.3978,1.3727,0.5580,0,DINB
+34485,"Union Bank, National Association",Gilbert,AZ,2009-08-14,2009,0.1195,0.1104,0.0520,Midfirst Bank,PA
+57645,Community Bank Of Arizona,Phoenix,AZ,2009-08-14,2009,0.1585,0.1438,0.0268,Midfirst Bank,PA
+9609,Colonial Bank,Montgomery,AL,2009-08-14,2009,25.4551,20.0721,2.3663,Bb & T,PA
+31559,Dwelling House Savings And Loan,Pittsburgh,PA,2009-08-14,2009,0.0129,0.0130,0.0084,"PNC Bank, National Association",PA
+57702,First Coweta,Newnan,GA,2009-08-21,2009,0.1638,0.1549,0.0667,United Bank,PA
+34682,Ebank,Atlanta,GA,2009-08-21,2009,0.1447,0.1315,0.0499,"Stearns Bank, N.A.",PA
+32618,Guaranty Bank,Austin,TX,2009-08-21,2009,13.4644,11.9841,0.0000,Compass Bank,PA
+22130,Capitalsouth Bank,Birmingham,AL,2009-08-21,2009,0.5866,0.5394,0.1263,Iberiabank,PA
+28312,Bradford Bank,Baltimore,MD,2009-08-28,2009,0.4519,0.3822,0.0469,Manufacturers And Traders Trust Company,PA
+27197,Affinity Bank,Ventura,CA,2009-08-28,2009,1.2114,0.9056,0.2341,Pacific Western Bank,PA
+1909,Mainstreet Bank,Forest Lake,MN,2009-08-28,2009,0.4585,0.4328,0.0899,Central Bank,PA
+20203,Inbank,Oak Forest,IL,2009-09-04,2009,0.2098,0.2092,0.0569,Mb Financial N.A.,PA
+25231,First Bank Of Kansas City,Kansas City,MO,2009-09-04,2009,0.0157,0.0145,0.0075,Great American Bank,PA
+27732,Vantus Bank,Sioux City,IA,2009-09-04,2009,0.5036,0.3944,0.1016,Great Southern Bank,PA
+35030,Platinum Community Bank,Rolling Meadows,IL,2009-09-04,2009,0.1480,0.1102,0.0000,0,PO
+34875,First State Bank,Flagstaff,AZ,2009-09-04,2009,0.1072,0.0957,0.0498,Sunwest Bank,PA
+13693,"Corus Bank, N.A.",Chicago,IL,2009-09-11,2009,7.0033,7.0607,0.0000,"Mb Financial, N.A.",PA
+57736,Brickwell Community Bank,Woodbury,MN,2009-09-11,2009,0.0726,0.0650,0.0246,"Cortrust Bank, N.A.",PA
+22868,Venture Bank,Lacey,WA,2009-09-11,2009,0.9684,0.9177,0.2011,First-Citizens Bank & Trust Company,PA
+10100,Irwin Union Bank And Trust Company,Columbus,IN,2009-09-18,2009,2.8397,2.2540,0.7560,"First Financial Bank, N.A.",PA
+57068,"Irwin Union Bank, FSB",Louisville,KY,2009-09-18,2009,0.5182,0.4626,0.1140,"First Financial Bank, N.A.",PA
+57151,Georgian Bank,Atlanta,GA,2009-09-25,2009,2.2302,1.9601,0.9608,First Citizens Bank & Trust Company,PA
+11416,Jennings State Bank,Spring Grove,MN,2009-10-02,2009,0.0523,0.0508,0.0189,Central Bank,PA
+34824,Warren Bank,Warren,MI,2009-10-02,2009,0.5048,0.4678,0.2175,The Huntington National Bank,PA
+57263,Southern Colorado National Bank,Pueblo,CO,2009-10-02,2009,0.0371,0.0296,0.0083,Legacy Bank,PA
+23266,San Joaquin Bank,Bakersfield,CA,2009-10-16,2009,0.7664,0.6264,0.0791,Citizens Business Bank,PA
+57959,Partners Bank,Naples,FL,2009-10-23,2009,0.0655,0.0648,0.0318,Stonegate Bank,PA
+57794,American United Bank,Lawrenceville,GA,2009-10-23,2009,0.1101,0.1024,0.0440,Ameris Bank,PA
+57525,Riverview Community Bank,Ostego,MN,2009-10-23,2009,0.0991,0.0750,0.0235,Central Bank,PA
+35044,Flagship National Bank,Bradenton,FL,2009-10-23,2009,0.1776,0.1701,0.0621,First Federal Bank Of Florida,PA
+35038,First Dupage Bank,Westmont,IL,2009-10-23,2009,0.2621,0.2540,0.0853,First Midwest Bank,PA
+18321,Bank Of Elmwood,Racine,WI,2009-10-23,2009,0.3274,0.2728,0.0995,Tri City National Bank,PA
+58336,Hillcrest Bank Florida,Naples,FL,2009-10-23,2009,0.0828,0.0833,0.0430,Stonegate Bank,PA
+30006,Pacific National Bank,San Francisco,CA,2009-10-30,2009,2.3193,1.7580,0.0586,"U.S. Bank, N.A.",PA
+35291,Community Bank Of Lemont,Lemont,IL,2009-10-30,2009,0.0818,0.0807,0.0259,"U.S. Bank, N.A.",PA
+34659,California National Bank,Los Angeles,CA,2009-10-30,2009,7.7811,6.1452,0.1820,"U.S. Bank, N.A.",PA
+32218,"Bank Usa, N.A.",Phoenix,AZ,2009-10-30,2009,0.2132,0.1707,0.0117,"U.S. Bank, N.A.",PA
+23594,San Diego National Bank,San Diego,CA,2009-10-30,2009,3.5945,2.8916,0.0364,"U.S. Bank, N.A.",PA
+25222,Citizens National Bank,Teague,TX,2009-10-30,2009,0.1182,0.0976,0.0058,"U.S. Bank, N.A.",PA
+18776,North Houston Bank,Houston,TX,2009-10-30,2009,0.3255,0.3072,0.0120,"U.S. Bank, N.A.",PA
+11677,Park National Bank,Chicago,IL,2009-10-30,2009,4.6809,3.7166,0.0028,"U.S. Bank, N.A.",PA
+33782,Madisonville State Bank,Madisonville,TX,2009-10-30,2009,0.2563,0.2247,0.0000,"U.S. Bank, N.A.",PA
+22286,United Security Bank,Sparta,GA,2009-11-06,2009,0.1536,0.1496,0.0609,Ameris Bank,PA
+19450,Gateway Bank Of St Louis,St Louis,MO,2009-11-06,2009,0.0269,0.0275,0.0116,Central Bank Of Kansas City,PA
+32469,United Commercial Bank,San Francisco,CA,2009-11-06,2009,10.8953,7.6537,0.5722,East West Bank,PA
+30329,Home Federal Savings Bank,Detroit,MI,2009-11-06,2009,0.0130,0.0127,0.0086,Liberty Bank And Trust Company,PA
+35074,Prosperan Bank,Oakdale,MN,2009-11-06,2009,0.1974,0.1828,0.0317,"Alerus Financial, N.A.",PA
+22427,Orion Bank,Naples,FL,2009-11-13,2009,2.6125,2.1694,0.7131,Iberiabank,PA
+57914,Pacific Coast National Bank,San Clemente,CA,2009-11-13,2009,0.1314,0.1289,0.0335,Sunwest Bank,PA
+32267,"Century Bank, A Federal Savings Bank",Sarasota,FL,2009-11-13,2009,0.7559,0.6597,0.3069,Iberiabank,PA
+58016,Commerce Bank Of Southwest Florida,Fort Myers,FL,2009-11-20,2009,0.0710,0.0728,0.0322,Central Bank,PA
+29776,Amtrust Bank,Cleveland,OH,2009-12-04,2009,11.4390,8.5586,1.6875,New York Community Bank,PA
+32583,Greater Atlantic Bank,Reston,VA,2009-12-04,2009,0.2033,0.1792,0.0266,Sonabank,PA
+34663,The Buckhead Community Bank,Atlanta,GA,2009-12-04,2009,0.8562,0.8137,0.3106,State Bank And Trust Company,PA
+26290,First Security National Bank,Norcross,GA,2009-12-04,2009,0.1275,0.1216,0.0343,State Bank And Trust Company,PA
+12080,The Tatnall Bank,Reidsville,GA,2009-12-04,2009,0.0496,0.0471,0.0147,Heritagebank Of The South,PA
+10440,Benchmark Bank,Aurora,IL,2009-12-04,2009,0.1731,0.1828,0.0793,"Mb Financial, N.A.",PA
+58399,"Valley Capital Bank, N.A.",Mesa,AZ,2009-12-11,2009,0.0403,0.0413,0.0150,Enterprise Bank & Trust,PA
+22846,"Republic Federal Bank, N.A.",Miami,FL,2009-12-11,2009,0.4330,0.3527,0.0780,1St United Bank,PA
+4731,Solutionsbank,Overland Park,KS,2009-12-11,2009,0.5111,0.4213,0.0934,Arvest Bank,PA
+1006,Citizens State Bank,New Baltimore,MI,2009-12-18,2009,0.1686,0.1571,0.0682,0,DINB
+26348,Imperial Capital Bank,La Jolla,CA,2009-12-18,2009,4.0469,2.8223,0.2662,City National Bank,PA
+26820,Independent Bankers' Bank,Springfield,IL,2009-12-18,2009,0.5855,0.5115,0.0000,The Independent Bankersbank,PI
+28536,"First Federal Bank Of California, A Federal Savings Bank",Santa Monica,CA,2009-12-18,2009,6.1439,4.5386,0.0000,"Onewest Bank, FSB",PA
+32276,New South Federal Savings Bank,Irondale,AL,2009-12-18,2009,1.4641,1.1639,0.3116,Beal Bank,PA
+58315,Rockbridge Commercial Bank,Atlanta,GA,2009-12-18,2009,0.2940,0.2917,0.0988,0,PO
+32167,Peoples First Community Bank,Panama City,FL,2009-12-18,2009,1.7954,1.6844,0.5971,Hancock Bank,PA
+22977,Horizon Bank,Bellingham,WA,2010-01-08,2010,1.1890,1.0491,0.2055,Washington Federal Savings And Loan Association,PA
+1252,Barnes Banking Company,Kaysville,UT,2010-01-15,2010,0.7092,0.6971,0.1068,0,DINB
+34705,Town Community Bank And Trust,Antioch,IL,2010-01-15,2010,0.0708,0.0683,0.0233,First American Bank,PA
+17522,St. Stephen State Bank,St. Stephen,MN,2010-01-15,2010,0.0229,0.0239,0.0077,First State Bank Of St. Joseph,PA
+20501,Evergreen Bank,Seattle,WA,2010-01-22,2010,0.3960,0.3404,0.0434,Umpqua Bank,PA
+22469,Columbia River Bank,The Dalles,OR,2010-01-22,2010,0.9551,0.9081,0.0549,Columbia State Bank,PA
+32498,Charter Bank,Santa Fe,NM,2010-01-22,2010,1.2019,0.8599,0.1272,Charter Bank,PA
+8265,Bank Of Leeton,Leeton,MO,2010-01-22,2010,0.0201,0.0203,0.0071,Sunflower Bank,PA
+57147,Premier American Bank,Miami,FL,2010-01-22,2010,0.2992,0.2856,0.0845,"Premier American Bank, National Association",PA
+16730,American Marine Bank,Bainbridge Island,WA,2010-01-29,2010,0.3292,0.2874,0.0284,Columbia State Bank,PA
+16480,First National Bank Of Georgia,Carrollton,GA,2010-01-29,2010,0.8406,0.7802,0.2039,Community & Southern Bank,PA
+16133,"Marshall Bank, National Association",Hallock,MN,2010-01-29,2010,0.0586,0.0557,0.0011,United Valley Bank,PA
+5702,Community Bank & Trust,Cornelia,GA,2010-01-29,2010,1.1817,1.0680,0.4772,"Scbt, National Association",PA
+5672,Florida Community Bank,Immokalee,FL,2010-01-29,2010,0.8357,0.7766,0.3090,"Premier American Bank, National Association",PA
+23011,First Regional Bank,Los Angeles,CA,2010-01-29,2010,2.0827,1.6644,0.2241,First-Citizens Bank & Trust Company,PA
+15448,1St American State Bank Of Minnesota,Hancock,MN,2010-02-05,2010,0.0182,0.0163,0.0045,"Community Development Bank, FSB",PA
+57586,Marco Community Bank,Marco Island,FL,2010-02-19,2010,0.1196,0.1171,0.0256,Mutual Of Omaha Bank,PA
+32423,"La Jolla Bank, FSB",La Jolla,CA,2010-02-19,2010,3.6461,2.7994,0.5601,"Onewest Bank, FSB",PA
+29952,George Washington Savings Bank,Orland Park,IL,2010-02-19,2010,0.4137,0.3953,0.1189,"Firstmerit Bank, National Association",PA
+3287,The La Coste National Bank,La Coste,TX,2010-02-19,2010,0.0539,0.0493,0.0057,Community National Bank,PA
+38129,Rainier Pacific Bank,Tacoma,WA,2010-02-26,2010,0.7178,0.4462,0.0028,Umpqua Bank,PA
+58352,Carson River Community Bank,Carson City,NV,2010-02-26,2010,0.0511,0.0500,0.0145,Heritage Bank Of Nevada,PA
+9268,Bank Of Illinois,Normal,IL,2010-03-05,2010,0.2117,0.1985,0.0187,Heartland Bank And Trust Company,PA
+27126,Sun American Bank,Boca Raton,FL,2010-03-05,2010,0.5357,0.4435,0.1223,First-Citizens Bank,PA
+34976,Waterfield Bank,Germantown,MD,2010-03-05,2010,0.1556,0.1562,0.0113,0,DINB
+34430,Centennial Bank,Ogden,UT,2010-03-05,2010,0.2128,0.2051,0.0705,0,PO
+58071,Libertypointe Bank,New York,NY,2010-03-11,2010,0.2165,0.2095,0.0184,Valley National Bank,PA
+58182,Old Southern Bank,Orlando,FL,2010-03-12,2010,0.3364,0.3197,0.0765,Centennial Bank,PA
+29561,Statewide Bank,Covington,LA,2010-03-12,2010,0.2432,0.2078,0.0261,Home Bank,PA
+27096,The Park Avenue Bank,New York,NY,2010-03-12,2010,0.5201,0.4945,0.0764,Valley National Bank,PA
+8221,State Bank Of Aurora,Aurora,MN,2010-03-19,2010,0.0282,0.0278,0.0070,Northern State Bank,PA
+10054,Bank Of Hiawassee,Hiawassee,GA,2010-03-19,2010,0.3778,0.3396,0.1073,Citizens South Bank,PA
+18806,American National Bank,Parma,OH,2010-03-19,2010,0.0703,0.0668,0.0150,The National Bank And Trust Company,PA
+33989,Appalachian Community Bank,Ellijay,GA,2010-03-19,2010,1.0101,0.9176,0.4565,Community & Southern Bank,PA
+33535,Advanta Bank Corp.,Draper,UT,2010-03-19,2010,1.5259,1.5195,0.5215,0,PO
+24957,First Lowndes Bank,Fort Deposit,AL,2010-03-19,2010,0.1372,0.1311,0.0117,First Citizens Bank,PA
+58104,Century Security Bank,Duluth,GA,2010-03-19,2010,0.0965,0.0940,0.0377,Bank Of Upson,PA
+57399,Mcintosh Commercial Bank,Carrollton,GA,2010-03-26,2010,0.3634,0.3433,0.1640,Charterbank,PA
+34678,Unity National Bank,Cartersville,GA,2010-03-26,2010,0.3006,0.2643,0.0736,Bank Of The Ozarks,PA
+57060,Desert Hills Bank,Phoenix,AZ,2010-03-26,2010,0.4966,0.4265,0.1089,New York Community Bank,PA
+34684,Key West Bank,Key West,FL,2010-03-26,2010,0.0880,0.0677,0.0162,Centennial Bank,PA
+34242,Beach First National Bank,Myrtle Beach,SC,2010-04-09,2010,0.5900,0.5211,0.1646,Bank Of North Carolina,PA
+57724,Americanfirst Bank,Clermont,FL,2010-04-16,2010,0.1040,0.1001,0.0164,"TD Bank, National Association",PA
+34878,Lakeside Community Bank,Sterling Heights,MI,2010-04-16,2010,0.0492,0.0486,0.0210,0,PO
+28886,First Federal Bank Of North Florida,Palatka,FL,2010-04-16,2010,0.4401,0.3696,0.0120,"TD Bank, National Association",PA
+26619,Butler Bank,Lowell,MA,2010-04-16,2010,0.2455,0.2274,0.0183,People'S United Bank,PA
+24067,Riverside National Bank Of Florida,Fort Pierce,FL,2010-04-16,2010,3.3938,2.7245,0.0000,"TD Bank, National Association",PA
+23876,Innovative Bank,Oakland,CA,2010-04-16,2010,0.2668,0.2232,0.0227,Center Bank,PA
+21521,City Bank,Lynnwood,WA,2010-04-16,2010,0.9819,0.9196,0.1550,Whidbey Island Bank,PA
+33493,Tamalpais Bank,San Rafael,CA,2010-04-16,2010,0.6115,0.4572,0.0000,"Union Bank, National Association",PA
+58429,Wheatland Bank,Naperville,IL,2010-04-23,2010,0.4417,0.4489,0.1897,Wheaton Bank & Trust,PA
+34821,New Century Bank,Chicago,IL,2010-04-23,2010,0.4472,0.4390,0.1321,"Mb Financial Bank, National Association",PA
+30600,Lincoln Park Savings Bank,Chicago,IL,2010-04-23,2010,0.1946,0.1626,0.0379,Northbrook Bank And Trust Company,PA
+34658,Citizens Bank & Trust Company Of Chicago,Chicago,IL,2010-04-23,2010,0.0735,0.0728,0.0413,Republic Bank Of Chicago,PA
+3735,"Amcore Bank, National Association",Rockford,IL,2010-04-23,2010,3.0662,2.7435,0.0108,Harris National Association,PA
+22853,Broadway Bank,Chicago,IL,2010-04-23,2010,1.0592,1.0234,0.3774,"Mb Financial Bank, National Association",PA
+10888,Peotone Bank And Trust Company,Peotone,IL,2010-04-23,2010,0.1302,0.1247,0.0456,First Midwest Bank,PA
+17792,Bc National Banks,Butler,MO,2010-04-30,2010,0.0522,0.0436,0.0086,Community First Bank,PA
+27150,Eurobank,San Juan,PR,2010-04-30,2010,2.4531,1.8614,0.5391,Oriental Bank And Trust,PA
+30005,Cf Bancorp,Port Huron,MI,2010-04-30,2010,1.5991,1.4184,0.3406,First Michigan Bank,PA
+22710,Frontier Bank,Everett,WA,2010-04-30,2010,3.2507,2.8469,0.4539,"Union Bank, National Association",PA
+32185,R-G Premier Bank Of Puerto Rico,Hato Rey,PR,2010-04-30,2010,5.6812,4.2201,0.9781,Scotiabank De Puerto Rico,PA
+58362,Champion Bank,Creve Coeur,MO,2010-04-30,2010,0.1955,0.1628,0.0571,Bankliberty,PA
+31027,Westernbank Puerto Rico,Mayaguez,PR,2010-04-30,2010,10.7973,8.4204,2.1736,Banco Popular De Puerto Rico,PA
+14246,The Bank Of Bonifay,Bonifay,FL,2010-05-07,2010,0.2429,0.2302,0.0659,First Federal Bank Of Florida,PA
+35517,1St Pacific Bank Of California,San Diego,CA,2010-05-07,2010,0.3358,0.2912,0.0063,City National Bank,PA
+57697,Towne Bank Of Arizona,Mesa,AZ,2010-05-07,2010,0.1202,0.1132,0.0443,Commerce Bank Of Arizona,PA
+16476,Access Bank,Champlin,MN,2010-05-07,2010,0.0320,0.0320,0.0079,Prinsbank,PA
+34255,Southwest Community Bank,Springfield,MO,2010-05-14,2010,0.1007,0.1025,0.0256,Simmons First National Bank,PA
+35586,New Liberty Bank,Plymouth,MI,2010-05-14,2010,0.1112,0.1019,0.0236,Bank Of Ann Arbor,PA
+35114,Satilla Community Bank,Saint Marys,GA,2010-05-14,2010,0.1357,0.1340,0.0363,Ameris Bank,PA
+18117,Midwest Bank And Trust Company,Elmwood Park,IL,2010-05-14,2010,3.1729,2.4207,0.0000,"Firstmerit Bank, National Association",PA
+57735,Pinehurst Bank,St. Paul,MN,2010-05-21,2010,0.0612,0.0583,0.0084,Coulee Bank,PA
+35106,Bank Of Florida - Southwest,Naples,FL,2010-05-28,2010,0.6409,0.5599,0.0876,Everbank,PA
+34785,Sun West Bank,Las Vegas,NV,2010-05-28,2010,0.3607,0.3539,0.1160,City National Bank,PA
+57360,Bank Of Florida - Southeast,Fort Lauderdale,FL,2010-05-28,2010,0.5953,0.5318,0.0605,Everbank,PA
+57315,"Granite Community Bank, National Association",Granite Bay,CA,2010-05-28,2010,0.1029,0.0943,0.0132,Tri Counties Bank,PA
+57814,Bank Of Florida - Tampa Bay,Tampa Bay,FL,2010-05-28,2010,0.2405,0.2240,0.0306,Everbank,PA
+15814,First National Bank,Rosedale,MS,2010-06-04,2010,0.0604,0.0635,0.0181,The Jefferson Bank,PA
+31813,Arcola Homestead Savings Bank,Arcola,IL,2010-06-04,2010,0.0170,0.0181,0.0115,0,PO
+29341,Tierone Bank,Lincoln,NE,2010-06-04,2010,2.8247,2.1858,0.0000,Great Western Bank,PA
+32955,Washington First International Bank,Seattle,WA,2010-06-11,2010,0.5209,0.4414,0.0952,East West Bank,PA
+57110,Nevada Security Bank,Reno,NV,2010-06-18,2010,0.4925,0.4798,0.0700,Umpqua Bank,PA
+35279,High Desert State Bank,Albuquerque,NM,2010-06-25,2010,0.0803,0.0810,0.0284,First American Bank,PA
+34152,First National Bank,Savannah,GA,2010-06-25,2010,0.2525,0.2319,0.0782,"The Savannah Bank, National Association",PA
+26563,Peninsula Bank,Englewood,FL,2010-06-25,2010,0.6302,0.5801,0.1840,Premier American Bank,PA
+32456,Ideal Federal Savings Bank,Baltimore,MD,2010-07-09,2010,0.0062,0.0058,0.0037,0,PO
+58072,USA Bank,Port Chester,NY,2010-07-09,2010,0.1907,0.1886,0.0635,New Century Bank,PA
+35462,Bay National Bank,Baltimore,MD,2010-07-09,2010,0.2177,0.2126,0.0211,"Bay Bank, FSB",PA
+11636,Home National Bank,Blackwell,OK,2010-07-09,2010,0.5854,0.5140,0.0658,Rcb Bank,PA
+32571,Woodlands Bank,Bluffton,SC,2010-07-16,2010,0.3828,0.3648,0.1073,Bank Of The Ozarks,PA
+32280,Turnberry Bank,Aventura,FL,2010-07-16,2010,0.2403,0.1792,0.0287,Nafh National Bank,PA
+28864,Olde Cypress Community Bank,Clewiston,FL,2010-07-16,2010,0.1614,0.1580,0.0255,"Centerstate Bank Of Florida, National Association",PA
+28136,"Mainstreet Savings Bank, FSB",Hastings,MI,2010-07-16,2010,0.0966,0.0633,0.0128,Commercial Bank,PA
+25172,Metro Bank Of Dade County,Miami,FL,2010-07-16,2010,0.3994,0.3755,0.0642,Nafh National Bank,PA
+35383,First National Bank Of The South,Spartanburg,SC,2010-07-16,2010,0.6194,0.5509,0.0683,Nafh National Bank,PA
+23181,Home Valley Bank,Cave Junction,OR,2010-07-23,2010,0.2505,0.2279,0.0281,South Valley Bank & Trust,PA
+10506,Thunder Bank,Sylvan Grove,KS,2010-07-23,2010,0.0282,0.0270,0.0067,The Bennington State Bank,PA
+17837,Williamsburg First National Bank,Kingstree,SC,2010-07-23,2010,0.1304,0.1270,0.0024,"First Citizens Bank And Trust Company, Inc.",PA
+27559,Crescent Bank And Trust Company,Jasper,GA,2010-07-23,2010,0.9702,0.9328,0.3037,Renasant Bank,PA
+34486,Community Security Bank,New Prague,MN,2010-07-23,2010,0.1006,0.0951,0.0185,Roundbank,PA
+32536,Sterling Bank,Lantana,FL,2010-07-23,2010,0.3550,0.3295,0.0418,Iberiabank,PA
+35434,Southwestusa Bank,Las Vegas,NV,2010-07-23,2010,0.2037,0.1840,0.0863,Plaza Bank,PA
+57658,Northwest Bank & Trust,Acworth,GA,2010-07-30,2010,0.1608,0.1555,0.0336,State Bank And Trust Company,PA
+57669,Bayside Savings Bank,Port Saint Joe,FL,2010-07-30,2010,0.0643,0.0527,0.0125,Centennial Bank,PA
+31964,Libertybank,Eugene,OR,2010-07-30,2010,0.7146,0.6927,0.0510,Home Federal Bank,PA
+9619,Coastal Community Bank,Panama City Beach,FL,2010-07-30,2010,0.3775,0.3700,0.1169,Centennial Bank,PA
+22643,The Cowlitz Bank,Longview,WA,2010-07-30,2010,0.4890,0.4747,0.0313,Heritage Bank,PA
+34231,Ravenswood Bank,Chicago,IL,2010-08-06,2010,0.2646,0.2694,0.0677,Northbrook Bank And Trust Company,PA
+17599,Palos Bank And Trust Company,Palos Heights,IL,2010-08-13,2010,0.4934,0.4678,0.0670,First Midwest Bank,PA
+33219,Butte Community Bank,Chico,CA,2010-08-20,2010,0.4988,0.4713,0.0017,"Rabobank, National Association",PA
+32165,Los Padres Bank,Solvang,CA,2010-08-20,2010,0.8665,0.7709,0.0034,Pacific Western Bank,PA
+31623,Imperial Savings And Loan Association,Martinsville,VA,2010-08-20,2010,0.0094,0.0101,0.0047,"River Community Bank, National Association",PA
+27344,Independent National Bank,Ocala,FL,2010-08-20,2010,0.1562,0.1419,0.0120,"Centerstate Bank Of Florida, National Association",PA
+27259,Sonoma Valley Bank,Sonoma,CA,2010-08-20,2010,0.3371,0.2555,0.0103,Westamerica Bank,PA
+27090,Pacific State Bank,Stockton,CA,2010-08-20,2010,0.3121,0.2788,0.0340,"Rabobank, National Association",PA
+25266,Community National Bank At Bartow,Bartow,FL,2010-08-20,2010,0.0679,0.0637,0.0092,"Centerstate Bank Of Florida, National Association",PA
+15640,Shorebank,Chicago,IL,2010-08-20,2010,2.1664,1.5474,0.5260,Urban Partnership Bank,PA
+35061,Horizon Bank,Bradenton,FL,2010-09-10,2010,0.1878,0.1646,0.0613,Bank Of The Ozarks,PA
+58197,The Bank Of Ellijay,Ellijay,GA,2010-09-17,2010,0.1688,0.1607,0.0797,Community & Southern Bank,PA
+57107,Isn Bank,Cherry Hill,NJ,2010-09-17,2010,0.0816,0.0797,0.0189,New Century Bank,PA
+57448,First Commerce Community Bank,Douglasville,GA,2010-09-17,2010,0.2482,0.2428,0.1010,Community & Southern Bank,PA
+28612,Maritime Savings Bank,West Allis,WI,2010-09-17,2010,0.3505,0.2481,0.0884,"North Shore Bank, FSB",PA
+27808,Bramble Savings Bank,Milford,OH,2010-09-17,2010,0.0475,0.0416,0.0179,Foundation Bank,PA
+182,The Peoples Bank,Winder,GA,2010-09-17,2010,0.4472,0.3982,0.1019,Community & Southern Bank,PA
+35053,North County Bank,Arlington,WA,2010-09-24,2010,0.2888,0.2761,0.0708,Whidbey Island Bank,PA
+58308,Haven Trust Bank Florida,Ponte Vedra Beach,FL,2010-09-24,2010,0.1486,0.1336,0.0348,First Southern Bank,PA
+35250,Shoreline Bank,Shoreline,WA,2010-10-01,2010,0.0930,0.0906,0.0235,Gbc International Bank,PA
+21777,Wakulla Bank,Crawfordville,FL,2010-10-01,2010,0.4022,0.3672,0.1199,Centennial Bank,PA
+58205,Westbridge Bank And Trust Company,Chesterfield,MO,2010-10-15,2010,0.0878,0.0701,0.0224,Midland States Bank,PA
+34016,Premier Bank,Jefferson City,MO,2010-10-15,2010,0.9894,0.8694,0.3085,Providence Bank,PA
+30898,"Security Savings Bank, F.S.B.",Olathe,KS,2010-10-15,2010,0.4533,0.3471,0.0531,Simmons First National Bank,PA
+33904,The Gordon Bank,Gordon,GA,2010-10-22,2010,0.0293,0.0269,0.0104,Morris Bank,PA
+27573,First Bank Of Jacksonville,Jacksonville,FL,2010-10-22,2010,0.0739,0.0722,0.0143,Ameris Bank,PA
+32582,"First Arizona Savings, A FSB",Scottsdale,AZ,2010-10-22,2010,0.2559,0.1906,0.0268,0,PO
+32251,Progress Bank Of Florida,Tampa,FL,2010-10-22,2010,0.0948,0.0869,0.0346,Bay Cities Bank,PA
+16089,First Suburban National Bank,Maywood,IL,2010-10-22,2010,0.1435,0.1355,0.0443,Seaway Bank And Trust Company,PA
+22173,Hillcrest Bank,Overland Park,KS,2010-10-22,2010,1.5836,1.4888,0.2753,"Hillcrest Bank, N.A.",PA
+2119,The First National Bank Of Barnesville,Barnesville,GA,2010-10-22,2010,0.1266,0.1229,0.0469,United Bank,PA
+58087,Western Commercial Bank,Woodland Hills,CA,2010-11-05,2010,0.0986,0.1011,0.0169,First California Bank,PA
+57885,First Vietnamese American Bank,Westminster,CA,2010-11-05,2010,0.0480,0.0470,0.0143,Grandpoint Bank,PA
+34411,Pierce Commercial Bank,Tacoma,WA,2010-11-05,2010,0.2211,0.1935,0.0268,Heritage Bank,PA
+31263,K Bank,Randallstown,MD,2010-11-05,2010,0.5383,0.5001,0.1363,Manufacturers And Traders Trust Company,PA
+14580,Darby Bank & Trust Company,Vidalia,GA,2010-11-12,2010,0.6547,0.5876,0.1259,Ameris Bank,PA
+35463,Copper Star Bank,Scottsdale,AZ,2010-11-12,2010,0.2040,0.1902,0.0526,"Stearns Bank, National Association",PA
+57831,Tifton Banking Company,Tifton,GA,2010-11-12,2010,0.1437,0.1416,0.0214,Ameris Bank,PA
+5287,First Banking Center,Burlington,WI,2010-11-19,2010,0.7507,0.6648,0.0861,First Michigan Bank,PA
+35078,Allegiance Bank Of North America,Bala Cynwyd,PA,2010-11-19,2010,0.1066,0.0920,0.0127,Vist Bank,PA
+20340,Gulf State Community Bank,Carrabelle,FL,2010-11-19,2010,0.1121,0.1122,0.0444,Centennial Bank,PA
+34673,Paramount Bank,Farmington Hills,MI,2010-12-10,2010,0.2527,0.2135,0.0686,Level One Bank,PA
+35561,Earthstar Bank,Southampton,PA,2010-12-10,2010,0.1126,0.1045,0.0225,Polonia Bank,PA
+58495,"Appalacian Community Bank, F.S.B.",Mccaysville,GA,2010-12-17,2010,0.0682,0.0764,0.0285,Peoples Bank Of East Tennessee,PA
+23306,Community National Bank,Lino Lakes,MN,2010-12-17,2010,0.0316,0.0288,0.0058,Farmers & Merchants Savings Bank,PA
+19040,The Bank Of Miami,Coral Gables,FL,2010-12-17,2010,0.4481,0.3742,0.0290,1St United Bank,PA
+34578,Chestatee State Bank,Dawsonville,GA,2010-12-17,2010,0.2444,0.2405,0.0831,Bank Of The Ozarks,PA
+58052,First Southern Bank,Batesville,AR,2010-12-17,2010,0.1918,0.1558,0.0248,Southern Bank,PA
+35065,United Americas Bank,Atlanta,GA,2010-12-17,2010,0.2423,0.1938,0.0964,State Bank And Trust Company,PA
+57820,Legacy Bank,Scottsdale,AZ,2011-01-07,2011,0.1364,0.1197,0.0322,Enterprise Bank & Trust,PA
+34965,First Commercial Bank Of Florida,Orlando,FL,2011-01-07,2011,0.5786,0.5372,0.0889,First Southern Bank,PA
+57440,Oglethorpe Bank,Brunswick,GA,2011-01-14,2011,0.2111,0.2014,0.0841,Bank Of The Ozarks,PA
+19758,Enterprise Banking Company,Mcdonough,GA,2011-01-21,2011,0.0995,0.0946,0.0435,0,DINB
+57868,Communitysouth Bank And Trust,Easley,SC,2011-01-21,2011,0.3410,0.3142,0.0452,"Certus Bank, National Association",PA
+34516,The Bank Of Asheville,Asheville,NC,2011-01-21,2011,0.2049,0.1994,0.0439,First Bank,PA
+31293,United Western Bank,Denver,CO,2011-01-21,2011,2.1537,1.5352,0.1332,First-Citizens Bank And Trust Company,PA
+57646,Firstier Bank,Louisville,CO,2011-01-28,2011,0.7641,0.7188,0.2329,0,DINB
+12261,First Community Bank,Taos,NM,2011-01-28,2011,2.1882,1.8479,0.2307,"U.S. Bank, National Association",PA
+5328,Evergreen State Bank,Stoughton,WI,2011-01-28,2011,0.2409,0.1937,0.0281,Mcfarland State Bank,PA
+2303,The First State Bank,Camargo,OK,2011-01-28,2011,0.0445,0.0412,0.0336,Bank 7,PA
+57432,American Trust Bank,Roswell,GA,2011-02-04,2011,0.2382,0.2222,0.0693,Renasant Bank,PA
+35242,North Georgia Bank,Watkinsville,GA,2011-02-04,2011,0.1532,0.1397,0.0482,Banksouth,PA
+57948,Community First Bank - Chicago,Chicago,IL,2011-02-04,2011,0.0511,0.0495,0.0102,Northbrook Bank And Trust Company,PA
+14939,Peoples State Bank,Hamtramck,MI,2011-02-11,2011,0.3905,0.3899,0.1031,First Michigan Bank,PA
+13272,Badger State Bank,Cassville,WI,2011-02-11,2011,0.0838,0.0785,0.0195,Royal Bank,PA
+35478,Sunshine State Community Bank,Port Orange,FL,2011-02-11,2011,0.1255,0.1167,0.0323,"Premier American Bank, National Association",PA
+34692,Canyon National Bank,Palm Springs,CA,2011-02-11,2011,0.2109,0.2053,0.0156,Pacific Premier Bank,PA
+57855,Charter Oak Bank,Napa,CA,2011-02-18,2011,0.1208,0.1053,0.0201,Bank Of Marin,PA
+34783,"San Luis Trust Bank, FSB",San Luis Obispo,CA,2011-02-18,2011,0.3326,0.2722,0.0729,First California Bank,PA
+34601,Citizens Bank Of Effingham,Springfield,GA,2011-02-18,2011,0.2143,0.2065,0.0482,Heritage Bank Of The South,PA
+151,Habersham Bank,Clarkesville,GA,2011-02-18,2011,0.3877,0.3399,0.1194,Scbt National Association,PA
+34187,Valley Community Bank,St. Charles,IL,2011-02-25,2011,0.1238,0.1242,0.0283,First State Bank,PA
+4077,The First National Bank Of Davis,Davis,OK,2011-03-11,2011,0.0902,0.0683,0.0298,The Pauls Valley Natiional Bank,PA
+34818,Legacy Bank,Milwaukee,WI,2011-03-11,2011,0.1904,0.1833,0.0737,Seaway Bank And Trust Company,PA
+34292,The Bank Of Commerce,Wood Dale,IL,2011-03-25,2011,0.1631,0.1614,0.0441,Advantage National Bank,PA
+35418,Nevada Commerce Bank,Las Vegas,NV,2011-04-08,2011,0.1351,0.1286,0.0385,City National Bank,PA
+10086,Western Springs National Bank And Trust,Western Springs,IL,2011-04-08,2011,0.1867,0.1824,0.0380,Heartland Bank And Trust Company,PA
+57705,New Horizons Bank,East Ellijay,GA,2011-04-15,2011,0.1031,0.0990,0.0347,Citizens South Bank,PA
+24099,Rosemount National Bank,Rosemount,MN,2011-04-15,2011,0.0215,0.0210,0.0054,Central Bank,PA
+21495,Bartow County Bank,Cartersville,GA,2011-04-15,2011,0.3140,0.2900,0.0830,Hamilton State Bank,PA
+19794,Nexity Bank,Birmingham,AL,2011-04-15,2011,0.7576,0.6117,0.1820,Alostar Bank Of Commerce,PA
+17750,Superior Bank,Birmingham,AL,2011-04-15,2011,2.9773,2.7362,0.2812,"Superior Bank, N.A.",PA
+14273,Heritage Banking Group,Carthage,MS,2011-04-15,2011,0.2283,0.2050,0.0378,Trustmark National Bank,PA
+57625,Cortez Community Bank,Brooksville,FL,2011-04-29,2011,0.0663,0.0654,0.0172,"Premier American Bank, National Association",PA
+58539,First Choice Community Bank,Dallas,GA,2011-04-29,2011,0.2912,0.2948,0.1052,Bank Of The Ozarks,PA
+19797,The Park Avenue Bank,Valdosta,GA,2011-04-29,2011,0.8494,0.7245,0.2120,Bank Of The Ozarks,PA
+26297,First National Bank Of Central Florida,Winter Park,FL,2011-04-29,2011,0.3421,0.3088,0.0429,"Premier American Bank, National Association",PA
+34234,Community Central Bank,Mount Clemens,MI,2011-04-29,2011,0.4517,0.3715,0.0986,Talmer Bank And Trust,PA
+34898,Coastal Bank,Cocoa Beach,FL,2011-05-06,2011,0.1294,0.1240,0.0185,"Premier American Bank, National Association",PA
+513,Summit Bank,Burlington,WA,2011-05-20,2011,0.1427,0.1316,0.0242,Columbia State Bank,PA
+57647,First Georgia Banking Company,Franklin,GA,2011-05-20,2011,0.7310,0.7022,0.1346,"Certus Bank, N.A.",PA
+57213,Atlantic Southern Bank,Macon,GA,2011-05-20,2011,0.7419,0.7076,0.2810,"Certus Bank, N.A.",PA
+23626,First Heritage Bank,Snohomish,WA,2011-05-27,2011,0.1735,0.1633,0.0336,Columbia State Bank,PA
+58420,Atlantic Bank And Trust,Charleston,SC,2011-06-03,2011,0.2082,0.1916,0.0312,"First Citizens Bank And Trust Company, Inc.",PA
+27583,First Commercial Bank Of Tampa Bay,Tampa,FL,2011-06-17,2011,0.0986,0.0926,0.0335,Stonegate Bank,PA
+19237,Mcintosh State Bank,Jackson,GA,2011-06-17,2011,0.3399,0.3244,0.0754,Hamilton State Bank,PA
+57593,Mountain Heritage Bank,Clayton,GA,2011-06-24,2011,0.1037,0.0896,0.0345,First American Bank And Trust Company,PA
+57835,Signature Bank,Windsor,CO,2011-07-08,2011,0.0625,0.0603,0.0233,Points West Community Bank,PA
+34522,Colorado Capital Bank,Castle Rock,CO,2011-07-08,2011,0.6658,0.6352,0.2549,First-Citizens Bank & Trust Company,PA
+27935,First Chicago Bank & Trust,Chicago,IL,2011-07-08,2011,0.8969,0.8305,0.1929,Northbrook Bank And Trust Company,PA
+57442,Summit Bank,Prescott,AZ,2011-07-15,2011,0.0731,0.0675,0.0149,The Foothills Bank,PA
+58238,One Georgia Bank,Atlanta,GA,2011-07-15,2011,0.1777,0.1581,0.0406,Ameris Bank,PA
+19554,High Trust Bank,Stockbridge,GA,2011-07-15,2011,0.1803,0.1772,0.0708,Ameris Bank,PA
+34870,First Peoples Bank,Port Saint Lucie,FL,2011-07-15,2011,0.2250,0.2076,0.0131,"Premier American Bank, National Association",PA
+58056,Southshore Community Bank,Apollo Beach,FL,2011-07-22,2011,0.0413,0.0414,0.0114,American Momentum Bank,PA
+35244,Landmark Bank Of Florida,Sarasota,FL,2011-07-22,2011,0.2665,0.2444,0.0374,American Momentum Bank,PA
+2994,Bank Of Choice,Greeley,CO,2011-07-22,2011,0.9541,0.8187,0.1356,"Bank Midwest, National Association",PA
+58283,Virginia Business Bank,Richmond,VA,2011-07-29,2011,0.0835,0.0730,0.0199,Xenith Bank,PA
+58222,"Bankmeridian, N.A.",Columbia,SC,2011-07-29,2011,0.2326,0.2097,0.0492,Scbt National Association,PA
+4392,Integra Bank National Association,Evansville,IN,2011-07-29,2011,1.9944,1.6936,0.0262,Old National Bank,PA
+22528,Bank Of Whitman,Colfax,WA,2011-08-05,2011,0.5486,0.5157,0.1009,Columbia State Bank,PA
+22637,Bank Of Shorewood,Shorewood,IL,2011-08-05,2011,0.1107,0.1040,0.0294,Heartland Bank And Trust Company,PA
+4744,The First National Bank Of Olathe,Olathe,KS,2011-08-12,2011,0.5381,0.5243,0.1033,Enterprise Bank & Trust,PA
+34130,Public Savings Bank,Huntingdon Valley,PA,2011-08-18,2011,0.0468,0.0458,0.0158,"Capital Bank, National Association",PA
+57212,First Choice Bank,Geneva,IL,2011-08-19,2011,0.1410,0.1372,0.0341,Inland Bank & Trust,PA
+35356,Lydian Private Bank,Palm Beach,FL,2011-08-19,2011,1.7001,1.2538,0.1835,"Sabadell United Bank, National Association",PA
+57239,First Southern National Bank,Statesboro,GA,2011-08-19,2011,0.1646,0.1597,0.0222,Heritage Bank Of The South,PA
+58226,Creekside Bank,Woodstock,GA,2011-09-02,2011,0.1023,0.0966,0.0338,Georgia Commerce Bank,PA
+58273,Patriot Bank Of Georgia,Cumming,GA,2011-09-02,2011,0.1508,0.1406,0.0542,Georgia Commerce Bank,PA
+25155,The First National Bank Of Florida,Milton,FL,2011-09-09,2011,0.2968,0.2801,0.0757,Charterbank,PA
+33983,Citizens Bank Of Northern California,Nevada City,CA,2011-09-23,2011,0.2888,0.2531,0.0409,Tri Counties Bank,PA
+20408,Bank Of The Commonwealth,Norfolk,VA,2011-09-23,2011,0.9851,0.9018,0.2387,Southern Bank And Trust Company,PA
+33513,First International Bank,Plano,TX,2011-09-30,2011,0.2399,0.2088,0.0580,American First National Bank,PA
+10216,The Riverbank,Wyoming,MN,2011-10-07,2011,0.4197,0.3841,0.0712,Central Bank,PA
+20115,Sun Security Bank,Ellington,MO,2011-10-07,2011,0.3515,0.2806,0.0931,Great Southern Bank,PA
+58046,First State Bank,Cranford,NJ,2011-10-14,2011,0.1919,0.1881,0.0456,Northfield Bank,PA
+57256,Piedmont Community Bank,Gray,GA,2011-10-14,2011,0.1990,0.1788,0.0882,State Bank And Trust Company,PA
+35395,Country Bank,Aledo,IL,2011-10-14,2011,0.1950,0.1808,0.0693,Blackhawk Bank & Trust,PA
+32347,"Blue Ridge Savings Bank, Inc.",Asheville,NC,2011-10-14,2011,0.1614,0.1596,0.0441,Bank Of North Carolina,PA
+57537,Old Harbor Bank,Clearwater,FL,2011-10-21,2011,0.2090,0.2122,0.0263,1St United Bank,PA
+57036,Community Capital Bank,Jonesboro,GA,2011-10-21,2011,0.1653,0.1578,0.0650,State Bank And Trust Company,PA
+34392,Decatur First Bank,Decatur,GA,2011-10-21,2011,0.1847,0.1720,0.0246,Fidelity Bank,PA
+21132,Community Banks Of Colorado,Greenwood Village,CO,2011-10-21,2011,1.2810,1.2396,0.1692,"Bank Midwest, National Association",PA
+57759,All American Bank,Des Plaines,IL,2011-10-28,2011,0.0348,0.0305,0.0138,International Bank Of Chicago,PA
+19397,"Mid City Bank, Inc.",Omaha,NE,2011-11-04,2011,0.1061,0.1055,0.0109,Purdum State Bank,PA
+57087,Sunfirst Bank,Saint George,UT,2011-11-04,2011,0.1981,0.1691,0.0436,Cache Valley Bank,PA
+57860,Community Bank Of Rockmart,Rockmart,GA,2011-11-10,2011,0.0624,0.0559,0.0203,Century Bank Of Georgia,PA
+14194,Polk County Bank,Johnston,IA,2011-11-18,2011,0.0916,0.0820,0.0161,Grinnell State Bank,PA
+19657,Central Progressive Bank,Lacombe,LA,2011-11-18,2011,0.3831,0.3477,0.0488,First Nbc Bank,PA
+58343,Premier Community Bank Of The Emerald Coast,Crestview,FL,2011-12-16,2011,0.1260,0.1120,0.0251,"Summit Bank, National Association",PA
+57917,Western National Bank,Phoenix,AZ,2011-12-16,2011,0.1629,0.1445,0.0417,Washington Federal,PA
+57186,Central Florida State Bank,Belleview,FL,2012-01-20,2012,0.0715,0.0711,0.0137,"Centerstate Bank Of Florida, National Association",PA
+31581,American Eagle Savings Bank,Boothwyn,PA,2012-01-20,2012,0.0193,0.0175,0.0047,"Capital Bank, National Association",PA
+19252,The First State Bank,Stockbridge,GA,2012-01-20,2012,0.5168,0.5091,0.1921,Hamilton State Bank,PA
+35296,Tennessee Commerce Bank,Franklin,TN,2012-01-27,2012,1.0092,1.0377,0.3518,Republic Bank & Trust Company,PA
+34823,Patriot Bank Minnesota,Forest Lake,MN,2012-01-27,2012,0.1050,0.1028,0.0353,First Resource Bank,PA
+19869,Bankeast,Knoxville,TN,2012-01-27,2012,0.2619,0.2596,0.0741,U.S. Bank National Association,PA
+16579,First Guaranty Bank And Trust Company Of Jacksonville,Jacksonville,FL,2012-01-27,2012,0.3971,0.3783,0.0544,"Centerstate Bank Of Florida, National Association",PA
+23187,Charter National Bank And Trust,Hoffman Estates,IL,2012-02-10,2012,0.0939,0.0895,0.0185,"Barrington Bank & Trust Company, National Association",PA
+29761,Scb Bank,Shelbyville,IN,2012-02-10,2012,0.1826,0.1714,0.0383,"First Merchants Bank, National Association",PA
+29178,Home Savings Of America,Little Falls,MN,2012-02-24,2012,0.4341,0.4322,0.0430,0,PO
+5687,Central Bank Of Georgia,Ellaville,GA,2012-02-24,2012,0.2789,0.2666,0.0518,Ameris Bank,PA
+34046,Global Commerce Bank,Doraville,GA,2012-03-02,2012,0.1437,0.1168,0.0403,Metro City Bank,PA
+57597,New City Bank,Chicago,IL,2012-03-09,2012,0.0712,0.0724,0.0132,0,PO
+58068,Convenant Bank & Trust,Rock Spring,GA,2012-03-23,2012,0.0957,0.0906,0.0303,"Stearns Bank, National Association",PA
+35419,Premier Bank,Wilmette,IL,2012-03-23,2012,0.2687,0.1990,0.0693,International Bank Of Chicago,PA
+33883,Fidelity Bank,Dearborn,MI,2012-03-30,2012,0.8182,0.7476,0.0972,The Huntington National Bank,PA
+35527,"Fort Lee Federal Savings Bank, FSB",Fort Lee,NJ,2012-04-20,2012,0.0489,0.0478,0.0119,Alma Bank,PA
+23632,Palm Desert National Bank,Palm Desert,CA,2012-04-27,2012,0.1293,0.1290,0.0263,Pacific Premier Bank,PA
+26759,Bank Of The Eastern Shore,Cambridge,MD,2012-04-27,2012,0.1625,0.1510,0.0579,0,DINB
+32503,Plantation Federal Bank,Pawleys Island,SC,2012-04-27,2012,0.4335,0.4159,0.0832,First Federal Bank,PA
+57766,Harvest Bank Of Maryland,Gaithersburg,MD,2012-04-27,2012,0.1630,0.1455,0.0267,Sonabank,PA
+31495,"Inter Savings Bank, FSB D/B/A/ Interbank, FSB",Maple Grove,MN,2012-04-27,2012,0.4638,0.4581,0.0797,Great Southern Bank,PA
+23156,"Security Bank, National Association",North Lauderdale,FL,2012-05-04,2012,0.1010,0.0991,0.0151,Banesco USA,PA
+35224,"Alabama Trust Bank, National Association",Sylacauga,AL,2012-05-18,2012,0.0516,0.0451,0.0107,Southern States Bank,PA
+35372,Carolina Federal Savings Bank,Charleston,SC,2012-06-08,2012,0.0544,0.0531,0.0176,Bank Of North Carolina,PA
+34515,Waccamaw Bank,Whiteville,NC,2012-06-08,2012,0.5331,0.4727,0.0238,First Community Bank,PA
+9257,Farmers' And Traders' State Bank,Shabbona,IL,2012-06-08,2012,0.0431,0.0423,0.0102,First State Bank,PA
+416,First Capital Bank,Kingfisher,OK,2012-06-08,2012,0.0444,0.0448,0.0087,F & M Bank,PA
+35299,Security Exchange Bank,Marietta,GA,2012-06-15,2012,0.1510,0.1479,0.0448,Fidelity Bank,PA
+27405,Putnam State Bank,Palatka,FL,2012-06-15,2012,0.1695,0.1600,0.0288,Harbor Community Bank,PA
+1690,The Farmers Bank Of Lynchburg,Lynchburg,TN,2012-06-15,2012,0.1639,0.1564,0.0331,Clayton Bank And Trust,PA
+19498,Montgomery Bank & Trust,Ailey,GA,2012-07-06,2012,0.1532,0.1642,0.0658,Ameris Bank,PA
+1056,Glasgow Savings Bank,Glasgow,MO,2012-07-13,2012,0.0223,0.0218,0.0014,Regional Missouri Bank,PA
+57847,Georgia Trust Bank,Buford,GA,2012-07-20,2012,0.1169,0.1147,0.0253,Community & Southern Bank,PA
+57096,The Royal Palm Bank Of Florida,Naples,FL,2012-07-20,2012,0.0788,0.0789,0.0168,First National Bank Of The Gulf Coast,PA
+32711,First Cherokee State Bank,Woodstock,GA,2012-07-20,2012,0.2090,0.1821,0.0362,Community & Southern Bank,PA
+27986,Second Federal Savings And Loan Association Of Chicago,Chicago,IL,2012-07-20,2012,0.1909,0.1716,0.0863,Hinsdale Bank & Trust Company,PA
+1361,Heartland Bank,Leawood,KS,2012-07-20,2012,0.0960,0.0897,0.0004,Metcalf Bank,PA
+16240,Jasper Banking Company,Jasper,GA,2012-07-27,2012,0.2067,0.2042,0.0492,Stearns Bank National Association,PA
+28243,Waukegan Savings Bank,Waukegan,IL,2012-08-03,2012,0.0837,0.0730,0.0235,First Midwest Bank,PA
+35246,First Commercial Bank,Bloomington,MN,2012-09-07,2012,0.2159,0.2068,0.0652,Republic Bank & Trust Company,PA
+27316,Truman Bank,St. Louis,MO,2012-09-14,2012,0.2823,0.2457,0.0395,Simmons First National Bank,PA
+20685,First United Bank,Crete,IL,2012-09-28,2012,0.3284,0.3169,0.0338,"Old Plank Trail Community Bank, National Association",PA
+28144,First East Side Savings Bank,Tamarac,FL,2012-10-19,2012,0.0657,0.0649,0.0124,Stearns Bank National Association,PA
+58073,Gulfsouth Private Bank,Destin,FL,2012-10-19,2012,0.1394,0.1316,0.0403,Smartbank,PA
+19189,Excel Bank,Sedalia,MO,2012-10-19,2012,0.1861,0.1737,0.0296,Simmons First National Bank,PA
+27148,Nova Bank,Berwyn,PA,2012-10-26,2012,0.4447,0.3952,0.0854,0,PO
+3731,Citizens First National Bank,Princeton,IL,2012-11-02,2012,0.9240,0.8694,0.0325,Heartland Bank And Trust Company,PA
+35009,Heritage Bank Of Florida,Lutz,FL,2012-11-02,2012,0.2255,0.2233,0.0738,Centennial Bank,PA
+57928,Hometown Communitybank,Braselton,GA,2012-11-16,2012,0.1246,0.1089,0.0397,"Certusbank, National Association",PA
+27331,Community Bank Of The Ozarks,Sunrise,MO,2012-12-14,2012,0.0428,0.0419,0.0134,Bank Of Sullivan,PA
+33997,Westside Community Bank,University Place,WA,2013-01-11,2013,0.0919,0.0919,0.0229,Sunwest Bank,PA
+57157,1St Regents Bank,Andover,MN,2013-01-18,2013,0.0496,0.0491,0.0122,First Minnesota Bank,PA
+22476,Covenant Bank,Chicago,IL,2013-02-15,2013,0.0584,0.0542,0.0196,Liberty Bank And Trust Company,PA
+16431,Frontier Bank,Lagrange,GA,2013-03-08,2013,0.2588,0.2241,0.0734,Heritage Bank Of The South,PA
+58066,Gold Canyon Bank,Gold Canyon,AZ,2013-04-05,2013,0.0421,0.0417,0.0083,"First Scottsdale, National Association",PA
+58034,Chipola Community Bank,Marianna,FL,2013-04-19,2013,0.0375,0.0371,0.0079,First Federal Bank Of Florida,PA
+29594,First Federal Bank,Lexington,KY,2013-04-19,2013,0.0930,0.0872,0.0078,Your Community Bank,PA
+26680,Heritage Bank Of North Florida,Orange Park,FL,2013-04-19,2013,0.1040,0.1063,0.0252,Firstatlantic Bank,PA
+57158,Parkway Bank,Lenoir,NC,2013-04-26,2013,0.1096,0.1047,0.0165,"Certusbank, National Association",PA
+21649,Douglas County Bank,Douglasville,GA,2013-04-26,2013,0.3173,0.3153,0.0896,Hamilton State Bank,PA
+58701,Pisgah Community Bank,Asheville,NC,2013-05-10,2013,0.0219,0.0212,0.0079,"Capital Bank, National Association",PA
+58185,Sunrise Bank,Valdosta,GA,2013-05-10,2013,0.0608,0.0578,0.0160,Synovus Bank,PA
+34527,Central Arizona Bank,Scottsdale,AZ,2013-05-14,2013,0.0316,0.0308,0.0054,Western State Bank,PA
+35386,Banks Of Wisconsin,Kenosha,WI,2013-05-31,2013,0.1340,0.1276,0.0225,"North Shore Bank, FSB",PA
+58358,1St Commerce Bank,North Las Vegas,NV,2013-06-06,2013,0.0202,0.0196,0.0052,Plaza Bank,PA
+34789,Mountain National Bank,Sevierville,TN,2013-06-07,2013,0.4373,0.3734,0.0333,"First Tennessee Bank, National Association",PA
+34943,First Community Bank Of Southwest Florida,Fort Myers,FL,2013-08-02,2013,0.2473,0.2436,0.0249,C1 Bank,PA
+35016,Bank Of Wausau,Wausau,WI,2013-08-09,2013,0.0436,0.0407,0.0134,Nicolet National Bank,PA
+34707,Sunrise Bank Of Arizona,Phoenix,AZ,2013-08-23,2013,0.2022,0.1969,0.0154,"First Fidelity Bank, National Association",PA
+19849,Community South Bank,Parsons,TN,2013-08-23,2013,0.3869,0.3777,0.1297,"Cb & S Bank, Inc.",PA
+57041,The Community'S Bank,Bridgeport,CT,2013-09-13,2013,0.0264,0.0257,0.0092,0,PO
+14318,First National Bank,Edinburg,TX,2013-09-13,2013,3.0858,2.3383,0.6162,Plainscapital Bank,PA
+14794,Bank Of Jackson County,Graceville,FL,2013-10-30,2013,0.0247,0.0246,0.0058,First Federal Bank Of Florida,PA
+57431,"Texas Community Bank, National Association",The Woodlands,TX,2013-12-13,2013,0.1593,0.1426,0.0142,"Spirit Of Texas Bank, Ssb",PA
+5732,Dupage National Bank,West Chicago,IL,2014-01-17,2014,0.0535,0.0519,0.0015,Republic Bank Of Chicago,PA
+17967,The Bank Of Union,El Reno,OK,2014-01-24,2014,0.3172,0.3158,0.0933,Bancfirst,PA
+34296,Syringa Bank,Boise,ID,2014-01-31,2014,0.1534,0.1458,0.0035,Sunwest Bank,PA
+35096,"Millennium Bank, National Association",Sterling,VA,2014-02-28,2014,0.1303,0.1217,0.0109,Washingtonfirst Bank,PA
+58531,Vantage Point Bank,Horsham,PA,2014-02-28,2014,0.0635,0.0625,0.0090,First Choice Bank,PA
+15062,Allendale County Bank,Fairfax,SC,2014-04-25,2014,0.0495,0.0494,0.0221,Palmetto State Bank,PA
+57866,Aztecamerica Bank,Berwyn,IL,2014-05-16,2014,0.0663,0.0650,0.0217,Republic Bank Of Chicago,PA
+32284,Columbia Savings Bank,Cincinnati,OH,2014-05-23,2014,0.0365,0.0295,0.0072,"United Fidelity Bank, FSB",PA
+32368,Slavie Federal Savings Bank,Bel Air,MD,2014-05-30,2014,0.1401,0.1111,0.0110,"Bay Bank, FSB",PA
+21793,Valley Bank,Fort Lauderdale,FL,2014-06-20,2014,0.0818,0.0665,0.0054,"Landmark Bank, National Association",PA
+10450,Valley Bank,Moline,IL,2014-06-20,2014,0.4564,0.3600,0.0478,Great Southern Bank,PA
+12483,The Freedom State Bank,Freedom,OK,2014-06-27,2014,0.0228,0.0209,0.0037,Alva State Bank & Trust Company,PA
+58125,Eastside Commercial Bank,Conyers,GA,2014-07-18,2014,0.1739,0.1669,0.0383,Community & Southern Bank,PA
+28462,"Greenchoice Bank, FSB",Chicago,IL,2014-07-25,2014,0.0703,0.0687,0.0184,"Providence Bank, Llc",PA
+4862,Nbrs Financial Bank,Rising Sun,MD,2014-10-17,2014,0.1554,0.1516,0.0198,Howard Bank,PA
+916,The National Republic Bank Of Chicago,Chicago,IL,2014-10-24,2014,0.8431,0.8096,0.0544,State Bank Of Texas,PA
+34738,"Frontier Bank, FSB",Palm Desert,CA,2014-11-07,2014,0.0807,0.0763,0.0029,"Bank Of Southern California, N.A.",PA
+34983,Northern Star Bank,Mankato,MN,2014-12-19,2014,0.0188,0.0182,0.0039,Bankvista,PA
+17557,First National Bank Of Crestview,Crestview,FL,2015-01-16,2015,0.0738,0.0732,0.0063,First Nbc Bank,PA
+20290,Highland Community Bank,Chicago,IL,2015-01-23,2015,0.0547,0.0535,0.0047,"United Fidelity Bank, FSB",PA
+33938,Capitol City Bank & Trust Company,Atlanta,GA,2015-02-13,2015,0.2723,0.2627,0.0959,First-Citizens Bank & Trust Company,PA
+32102,Doral Bank,San Juan,PR,2015-02-27,2015,5.8985,4.0977,0.6894,Banco Popular De Puerto Rico,PA
+57772,Edgebrook Bank,Chicago,IL,2015-05-08,2015,0.0900,0.0900,0.0206,Republic Bank Of Chicago,PA
+34112,Premier Bank,Denver,CO,2015-07-10,2015,0.0268,0.0255,0.0012,"United Fidelity Bank, FSB",PA
+35156,Hometown National Bank,Longview,WA,2015-10-02,2015,0.0038,0.0037,0.0010,Twin City Bank,PA
+35259,The Bank Of Georgia,Peachtree City,GA,2015-10-02,2015,0.2861,0.2642,0.0278,Fidelity Bank,PA
+20364,North Milwaukee State Bank,Milwaukee,WI,2016-03-11,2016,0.0671,0.0615,0.0118,First-Citizens Bank & Trust Company,PA
+9956,Trust Company Bank,Memphis,TN,2016-04-29,2016,0.0190,0.0201,0.0104,The Bank Of Fayette County,PA
+35312,First Cornerstone Bank,King Of Prussia,PA,2016-05-06,2016,0.1033,0.1010,0.0108,First-Citizens Bank & Trust Company,PA
+11297,The Woodbury Banking Company,Woodbury,GA,2016-08-19,2016,0.0214,0.0211,0.0033,United Bank,PA
+91,Allied Bank,Mulberry,AR,2016-09-23,2016,0.0663,0.0647,0.0062,Today'S Bank,PA
+34951,Harvest Community Bank,Pennsville,NJ,2017-01-13,2017,0.1242,0.1222,0.0222,First-Citizens Bank & Trust Company,PA
+19328,Seaway Bank And Trust Company,Chicago,IL,2017-01-27,2017,0.2978,0.2565,0.0437,State Bank Of Texas,PA
+35495,Proficio Bank,Cottonwood Heights,UT,2017-03-03,2017,0.0682,0.0650,0.0101,Cache Valley Bank,PA
+58302,First Nbc Bank,New Orleans,LA,2017-04-28,2017,3.3259,3.0322,0.7221,Whitney Bank,PA
+30003,Guaranty Bank,Milwaukee,WI,2017-05-05,2017,1.0319,1.0020,0.1320,First-Citizens Bank & Trust Company,PA
+1802,Fayette County Bank,Saint Elmo,IL,2017-05-26,2017,0.0344,0.0340,0.0081,"United Fidelity Bank, FSB",PA
+17719,The Farmers And Merchants State Bank Of Argonia,Argonia,KS,2017-10-13,2017,0.0330,0.0275,0.0003,Conway Bank,PA
+30570,Washington Federal Bank For Savings,Chicago,IL,2017-12-15,2017,0.1663,0.1440,0.0750,Royal Savings Bank,PI
+10716,Enloe State Bank,Cooper,TX,2019-05-31,2019,0.0367,0.0313,0.0183,"Legend Bank, N.A.",PI
+58317,Resolute Bank,Maumee,OH,2019-10-25,2019,0.0233,0.0229,0.0016,Buckeye State Bank,PA
+58112,Louisa Community Bank,Louisa,KY,2019-10-25,2019,0.0282,0.0252,0.0043,Kentucky Farmers Bank Corporation,PA
+21111,City National Bank Of New Jersey,Newark,NJ,2019-11-01,2019,0.1206,0.1112,0.0012,Industrial Bank,PA
+18265,Ericson State Bank,Ericson,NE,2020-02-14,2020,0.1009,0.0952,0.0233,Farmers And Merchants Bank,PA
+14361,The First State Bank,Barboursville,WV,2020-04-03,2020,0.1518,0.1431,0.0437,"Mvb Bank, Inc",PA
+16748,First City Bank Of Florida,Fort Walton Beach,FL,2020-10-16,2020,0.1366,0.1339,0.0072,"United Fidelity Bank, FSB",PA
+15426,Almena State Bank,Almena,KS,2020-10-23,2020,0.0657,0.0649,0.0159,Equity Bank,PA
+24735,Silicon Valley Bank,Santa Clara,CA,2023-03-10,2023,209.0260,175.3780,18.7443,First-Citizens Bank & Trust Company,PA
+57053,Signature Bank,New York,NY,2023-03-12,2023,110.3637,88.6129,0.0000,"Flagstar Bank, N.A.",PA
+59017,First Republic Bank,San Francisco,CA,2023-05-01,2023,212.6389,176.4367,15.4958,"JPMorgan Chase Bank, N.A.",PA
+25851,Heartland Tri-State Bank,Elkhart,KS,2023-07-28,2023,0.1394,0.1301,0.0427,"Dream First Bank,National Association",PA
+8758,Citizens Bank,Sac City,IA,2023-11-03,2023,0.0604,0.0523,0.0125,Iowa Trust & Savings Bank,PA
+27332,Republic Bank,Philadelphia,PA,2024-04-26,2024,5.8662,4.3739,0.7096,"Fulton Bank, National Association",PA
+4134,First N.B. Of Lindsay,Lindsay,OK,2024-10-18,2024,0.1079,0.0975,0.0451,First Bank & Trust Co.,PI
+28611,Pulaski Savings Bank,Chicago,IL,2025-01-17,2025,0.0495,0.0427,0.0319,Millennium Bank,PA
+5520,Santa Anna National Bank,Santa Anna,TX,2025-06-27,2025,0.0769,0.0714,0.0098,Coleman County State Bank,PI
+57488,Metropolitan Capital B & T,Chicago,IL,2026-01-30,2026,0.2612,0.2122,0.0196,First Independence Bank,PA
+25796,Community Bank And Trust - West Georgia,Lagrange,GA,2026-05-01,2026,0.3057,0.2964,0.0973,Anchor Bank,PI
+28722,Kentland Fs & La,Kentland,IN,2026-07-10,2026,0.0038,0.0037,0.0012,Kentland Bank,PA
+25744,Small Business Bank,Lenexa,KS,2026-07-17,2026,0.0729,0.0688,0.0057,"The Farmers State Bank Of Oakley, Kansas",PA

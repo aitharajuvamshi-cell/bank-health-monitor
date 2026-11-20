@@ -1,0 +1,11 @@
+relationship 53fa2286-f106-5d5b-83ca-4b54b7bdb11b
+	fromColumn: IndustryQuarter.QuarterEnd
+	toColumn: Quarters.QuarterEnd
+
+relationship 0049ddfb-1319-5d8f-bd7d-46067a10b858
+	fromColumn: BankQuarter.QuarterEnd
+	toColumn: Quarters.QuarterEnd
+
+relationship a4f240c5-dab7-5596-8c33-146bf4588127
+	fromColumn: BankQuarter.CERT
+	toColumn: Banks.CERT

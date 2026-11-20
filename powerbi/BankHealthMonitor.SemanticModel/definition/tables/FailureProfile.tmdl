@@ -1,0 +1,51 @@
+table FailureProfile
+	lineageTag: d769121e-7236-559c-a836-1f6610673408
+
+	column FieldCode
+		dataType: string
+		lineageTag: 5d5ba2e6-b684-5508-95f7-49f2be856ed9
+		summarizeBy: none
+		sourceColumn: FieldCode
+
+	column Measure
+		dataType: string
+		lineageTag: e9764c55-47ab-5d1f-8cf7-86f5e12d0610
+		summarizeBy: none
+		sourceColumn: Measure
+		sortByColumn: SortOrder
+
+	column FailedMedian
+		dataType: double
+		formatString: #,0.00
+		lineageTag: ccc63267-d9df-5291-9ccd-aeb156d83392
+		summarizeBy: none
+		sourceColumn: FailedMedian
+
+	column SurvivorMedian
+		dataType: double
+		formatString: #,0.00
+		lineageTag: fd85f407-215e-5bd5-b719-30a1324fd4ca
+		summarizeBy: none
+		sourceColumn: SurvivorMedian
+
+	column SortOrder
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 8a80433d-6af7-51c4-9815-641db68a8270
+		summarizeBy: none
+		sourceColumn: SortOrder
+
+	partition FailureProfile = m
+		mode: import
+		source =
+				let
+				    Raw = if Text.StartsWith(DataSource, "http") then Web.Contents(DataSource & "/FailureProfile.csv") else File.Contents(DataSource & "\FailureProfile.csv"),
+				    Source = Csv.Document(Raw, [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Headers, "", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"FieldCode", type text}, {"Measure", type text}, {"FailedMedian", type number}, {"SurvivorMedian", type number}, {"SortOrder", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

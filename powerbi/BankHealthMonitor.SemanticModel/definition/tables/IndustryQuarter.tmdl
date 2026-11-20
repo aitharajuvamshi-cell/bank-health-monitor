@@ -1,0 +1,171 @@
+table IndustryQuarter
+	lineageTag: 8a3b1fee-ccd5-57b1-a9cc-04011383eaf1
+
+	measure 'Banks Count' = SUM ( IndustryQuarter[Banks] )
+		formatString: #,0
+		lineageTag: 1e1b3ca5-4c01-5ec1-bd07-86e87a6a8406
+
+	measure 'Banks (Latest)' =
+			VAR d = CALCULATE ( MAX ( Quarters[QuarterEnd] ), ALL ( Quarters ) )
+			RETURN CALCULATE ( SUM ( IndustryQuarter[Banks] ), Quarters[QuarterEnd] = d )
+		formatString: #,0
+		lineageTag: 4882a414-7aa6-5298-89a8-0a411a748964
+
+	measure 'Total Assets ($tn)' = SUM ( IndustryQuarter[AssetsBn] ) / 1000
+		formatString: #,0.0
+		lineageTag: 51e6cd59-80af-5ae8-a21a-d75b75164e27
+
+	measure 'Top 10 Share' = DIVIDE ( SUM ( IndustryQuarter[Top10AssetsBn] ), SUM ( IndustryQuarter[AssetsBn] ) )
+		formatString: 0.0%
+		lineageTag: a9994a77-e4e5-5e2d-bbcf-5e47567bf93e
+
+	measure 'Top 4 Share' = DIVIDE ( SUM ( IndustryQuarter[Top4AssetsBn] ), SUM ( IndustryQuarter[AssetsBn] ) )
+		formatString: 0.0%
+		lineageTag: 13046234-c97c-513d-839e-9648dde3e39e
+
+	measure 'Top 10 Share (Latest)' =
+			VAR d = CALCULATE ( MAX ( Quarters[QuarterEnd] ), ALL ( Quarters ) )
+			RETURN CALCULATE ( [Top 10 Share], Quarters[QuarterEnd] = d )
+		formatString: 0.0%
+		lineageTag: 7b0b19d4-166e-5218-a631-0976fbcdce01
+
+	measure 'Card Charge-off Rate' = DIVIDE ( SUM ( IndustryQuarter[CardChargeOffsQtrBn] ) * 4, SUM ( IndustryQuarter[CardLoansBn] ) )
+		formatString: 0.00%
+		lineageTag: 422c8719-6ed0-560b-8dd5-ce5dc84d5323
+
+	measure 'Card 30-89 Day Past Due Rate' = DIVIDE ( SUM ( IndustryQuarter[CardPastDue30to89Bn] ), SUM ( IndustryQuarter[CardLoansBn] ) )
+		formatString: 0.00%
+		lineageTag: 39c52376-4236-51ee-81eb-66d1407bca3b
+
+	measure 'Card Charge-off Rate (Latest)' =
+			VAR d = CALCULATE ( MAX ( Quarters[QuarterEnd] ), ALL ( Quarters ) )
+			RETURN CALCULATE ( [Card Charge-off Rate], Quarters[QuarterEnd] = d )
+		formatString: 0.00%
+		lineageTag: bb6563a9-3378-5a9b-b5b5-7dab0ebe3ad3
+
+	measure 'Card Charge-off Rate (2019 Avg)' = CALCULATE ( AVERAGEX ( VALUES ( Quarters[QuarterEnd] ), [Card Charge-off Rate] ), Quarters[Year] = 2019 )
+		formatString: 0.00%
+		lineageTag: c7cb2c9a-2a01-5b36-be4a-35fd15fb3e85
+
+	measure 'Card 30-89 Day Past Due (Latest)' =
+			VAR d = CALCULATE ( MAX ( Quarters[QuarterEnd] ), ALL ( Quarters ) )
+			RETURN CALCULATE ( [Card 30-89 Day Past Due Rate], Quarters[QuarterEnd] = d )
+		formatString: 0.00%
+		lineageTag: 0959667a-300a-523c-9d91-b6edfe5a52de
+
+	measure 'Card Loans ($bn, Latest)' =
+			VAR d = CALCULATE ( MAX ( Quarters[QuarterEnd] ), ALL ( Quarters ) )
+			RETURN CALCULATE ( SUM ( IndustryQuarter[CardLoansBn] ), Quarters[QuarterEnd] = d )
+		formatString: #,0
+		lineageTag: 468619bd-9057-5ac8-9759-06c47a80def7
+
+	measure 'Noncurrent Loan Rate' = DIVIDE ( SUM ( IndustryQuarter[NoncurrentLoansBn] ), SUM ( IndustryQuarter[LoansBn] ) )
+		formatString: 0.00%
+		lineageTag: b8402015-707c-5746-9daa-6c681694aed7
+
+	column QuarterEnd
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 34ed196c-1cfd-55d5-a172-d7a008a9e62c
+		summarizeBy: none
+		sourceColumn: QuarterEnd
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Banks
+		dataType: int64
+		formatString: 0
+		lineageTag: 6963ca43-9a86-5154-9eee-4e511e0e685a
+		summarizeBy: none
+		sourceColumn: Banks
+
+	column AssetsBn
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 5f10ad2a-9fd0-5e05-9bc6-432c617bd508
+		summarizeBy: none
+		sourceColumn: AssetsBn
+
+	column DepositsBn
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 80ecf50d-34fd-51df-b297-6f1459942ff9
+		summarizeBy: none
+		sourceColumn: DepositsBn
+
+	column UninsuredDepositsBn
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 238d6012-0629-57ba-b98a-7318283c0826
+		summarizeBy: none
+		sourceColumn: UninsuredDepositsBn
+
+	column LoansBn
+		dataType: double
+		formatString: #,0.00
+		lineageTag: bb4e24a0-9730-5c2e-bb52-b63a9fc5cbcf
+		summarizeBy: none
+		sourceColumn: LoansBn
+
+	column NoncurrentLoansBn
+		dataType: double
+		formatString: #,0.00
+		lineageTag: bc074a60-0123-538c-bed1-d1cfb6b44eac
+		summarizeBy: none
+		sourceColumn: NoncurrentLoansBn
+
+	column Top10AssetsBn
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 169bb736-294d-50dc-a306-621405acc27e
+		summarizeBy: none
+		sourceColumn: Top10AssetsBn
+
+	column Top4AssetsBn
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 0406d8ac-379d-52c4-a434-b767d4dde23c
+		summarizeBy: none
+		sourceColumn: Top4AssetsBn
+
+	column CardLoansBn
+		dataType: double
+		formatString: #,0.00
+		lineageTag: b7d040ae-e5e5-50b2-8a97-9ee154b189cf
+		summarizeBy: none
+		sourceColumn: CardLoansBn
+
+	column CardChargeOffsQtrBn
+		dataType: double
+		formatString: #,0.00
+		lineageTag: fdfa51ef-6373-5c61-9032-ce63d819e53a
+		summarizeBy: none
+		sourceColumn: CardChargeOffsQtrBn
+
+	column CardPastDue30to89Bn
+		dataType: double
+		formatString: #,0.00
+		lineageTag: c2cba3c5-4a48-596e-aad3-4ba4f69d871c
+		summarizeBy: none
+		sourceColumn: CardPastDue30to89Bn
+
+	column CardIssuers
+		dataType: int64
+		formatString: 0
+		lineageTag: 611da45f-04d5-5331-9ee3-dca5f57bf4b4
+		summarizeBy: none
+		sourceColumn: CardIssuers
+
+	partition IndustryQuarter = m
+		mode: import
+		source =
+				let
+				    Raw = if Text.StartsWith(DataSource, "http") then Web.Contents(DataSource & "/IndustryQuarter.csv") else File.Contents(DataSource & "\IndustryQuarter.csv"),
+				    Source = Csv.Document(Raw, [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Headers, "", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"QuarterEnd", type date}, {"Banks", Int64.Type}, {"AssetsBn", type number}, {"DepositsBn", type number}, {"UninsuredDepositsBn", type number}, {"LoansBn", type number}, {"NoncurrentLoansBn", type number}, {"Top10AssetsBn", type number}, {"Top4AssetsBn", type number}, {"CardLoansBn", type number}, {"CardChargeOffsQtrBn", type number}, {"CardPastDue30to89Bn", type number}, {"CardIssuers", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

@@ -23,10 +23,10 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Pull FDIC data and rebuild everything
         run: python run_all.py
-      - name: Commit the refreshed dashboard and findings
+      - name: Commit the refreshed dashboard, findings and Power BI data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/ output/*.json output/memo_prompt.md data/synthetic/
+          git add docs/ output/*.json output/memo_prompt.md data/synthetic/ powerbi/data/
           git diff --cached --quiet || git commit -m "Quarterly refresh: new FDIC data"
           git push

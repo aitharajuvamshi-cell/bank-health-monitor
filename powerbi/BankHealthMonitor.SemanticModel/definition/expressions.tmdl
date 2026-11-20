@@ -1,0 +1,4 @@
+expression DataSource = "https://raw.githubusercontent.com/aitharajuvamshi-cell/bank-health-monitor/main/powerbi/data" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true]
+	lineageTag: 86cec6ed-3f1c-508a-8ae9-38a2376b1040
+
+	annotation PBI_ResultType = Text

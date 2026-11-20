@@ -1,0 +1,98 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
+  "name": "395fbd67a85a56239c93",
+  "position": {
+    "x": 640,
+    "y": 192,
+    "z": 6000,
+    "height": 250,
+    "width": 616,
+    "tabOrder": 6000
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RedFlags"
+                    }
+                  },
+                  "Property": "RedFlag"
+                }
+              },
+              "queryRef": "RedFlags.RedFlag",
+              "nativeQueryRef": "RedFlag",
+              "displayName": "Red flag"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RedFlags"
+                    }
+                  },
+                  "Property": "Times More Likely to Fail"
+                }
+              },
+              "queryRef": "RedFlags.Times More Likely to Fail",
+              "nativeQueryRef": "Times More Likely to Fail",
+              "displayName": "Times more likely"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "RedFlags"
+                  }
+                },
+                "Property": "Times More Likely to Fail"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": false
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'How much each red flag raises the chance of failing within a year'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

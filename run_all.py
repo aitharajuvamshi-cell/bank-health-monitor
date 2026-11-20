@@ -18,7 +18,7 @@ steps = []
 if "--no-fetch" not in args:
     steps.append(["src/01_fetch_fdic.py"])
 steps += [["src/02_clean.py"], ["src/03_analysis.py"], ["src/04_early_warning.py"],
-          ["src/05_build_dashboard.py"], ["src/07_write_report.py"], ["src/make_synthetic.py"],
+          ["src/05_build_dashboard.py"], ["src/07_write_report.py"], ["src/08_export_powerbi.py"], ["src/make_synthetic.py"],
           ["src/06_claude_memo.py"] + (["--send"] if "--memo" in args else [])]
 
 for step in steps:

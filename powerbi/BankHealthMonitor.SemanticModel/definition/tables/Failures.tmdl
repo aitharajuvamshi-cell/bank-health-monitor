@@ -1,0 +1,102 @@
+table Failures
+	lineageTag: 73fbf76f-c543-5fe3-a1a3-cfb18b81c235
+
+	measure 'Failures Count' = COUNTROWS ( Failures )
+		formatString: #,0
+		lineageTag: bc6fe2fb-b854-5330-9c4f-61301ced3af6
+
+	measure 'Cost to Fund ($bn)' = SUM ( Failures[CostToFundBn] )
+		formatString: #,0.0
+		lineageTag: cf4c4bbc-b5ca-53a0-886d-b2bd9eea57f6
+
+	measure 'Failed Bank Assets ($bn)' = SUM ( Failures[AssetsBn] )
+		formatString: #,0.0
+		lineageTag: f2d86bab-1a7c-5c57-869f-4e315642324f
+
+	column CERT
+		dataType: int64
+		formatString: 0
+		lineageTag: b0887b7e-d77f-564e-a88e-6a4eb15d3119
+		summarizeBy: none
+		sourceColumn: CERT
+
+	column BankName
+		dataType: string
+		lineageTag: 198ecddc-a9a0-5c6e-bc66-934f0bbeeded
+		summarizeBy: none
+		sourceColumn: BankName
+
+	column City
+		dataType: string
+		lineageTag: a86698fd-ae99-5974-8515-3ded11393ebe
+		summarizeBy: none
+		sourceColumn: City
+
+	column State
+		dataType: string
+		lineageTag: 27d03cbb-13e7-5b83-9e4e-8654203b92b3
+		summarizeBy: none
+		sourceColumn: State
+
+	column FailDate
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: ec329617-d36d-51a3-9cf1-558ae4874a53
+		summarizeBy: none
+		sourceColumn: FailDate
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column FailYear
+		dataType: int64
+		formatString: 0
+		lineageTag: b5c2ba10-d526-5e3c-890e-e80ec1ec65ca
+		summarizeBy: none
+		sourceColumn: FailYear
+
+	column AssetsBn
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 1338b29d-cd1e-5a67-ae7a-6d899737019d
+		summarizeBy: none
+		sourceColumn: AssetsBn
+
+	column DepositsBn
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 051d135e-5d38-56a4-a74d-7c890f25930a
+		summarizeBy: none
+		sourceColumn: DepositsBn
+
+	column CostToFundBn
+		dataType: double
+		formatString: #,0.00
+		lineageTag: d1f2ed83-5d5a-5ca7-84b2-d27b163e4b2e
+		summarizeBy: none
+		sourceColumn: CostToFundBn
+
+	column Acquirer
+		dataType: string
+		lineageTag: a20dad5a-0e83-5eb7-a1ac-dc27fd9d2ff7
+		summarizeBy: none
+		sourceColumn: Acquirer
+
+	column ResolutionType
+		dataType: string
+		lineageTag: 773cc1fd-e6ea-5362-9a10-8c6241fb0eaf
+		summarizeBy: none
+		sourceColumn: ResolutionType
+
+	partition Failures = m
+		mode: import
+		source =
+				let
+				    Raw = if Text.StartsWith(DataSource, "http") then Web.Contents(DataSource & "/Failures.csv") else File.Contents(DataSource & "\Failures.csv"),
+				    Source = Csv.Document(Raw, [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Headers, "", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"CERT", Int64.Type}, {"BankName", type text}, {"City", type text}, {"State", type text}, {"FailDate", type date}, {"FailYear", Int64.Type}, {"AssetsBn", type number}, {"DepositsBn", type number}, {"CostToFundBn", type number}, {"Acquirer", type text}, {"ResolutionType", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

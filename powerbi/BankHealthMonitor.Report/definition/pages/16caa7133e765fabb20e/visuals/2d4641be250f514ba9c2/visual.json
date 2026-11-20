@@ -1,0 +1,97 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
+  "name": "2d4641be250f514ba9c2",
+  "position": {
+    "x": 640,
+    "y": 466,
+    "z": 8000,
+    "height": 240,
+    "width": 616,
+    "tabOrder": 8000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "What the data says",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1F2A37",
+                      "fontWeight": "bold"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Only about 1 in 9 bank exits since 2007 was a failure. Most banks disappeared through mergers.",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#333F4D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Card charge-offs are back to their 2019 level. Late payments (30-89 days) move first, about 2 quarters ahead.",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#333F4D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "A screen trained only on 2007-2011 flagged 105 of 117 later failures, a median 293 days ahead.",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#333F4D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "The same screen missed Silicon Valley Bank: its risk was uninsured deposits and bond losses, not bad loans.",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#333F4D"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

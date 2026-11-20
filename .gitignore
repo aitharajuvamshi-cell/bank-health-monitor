@@ -9,3 +9,6 @@ __pycache__/
 .venv/
 STATUS.md
 output/dashboard_body.html
+# Power BI Desktop local files (cache and per-user settings)
+powerbi/**/.pbi/localSettings.json
+powerbi/**/.pbi/cache.abf
