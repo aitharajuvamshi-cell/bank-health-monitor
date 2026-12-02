@@ -31,7 +31,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Every FDIC-insured bank, 2007 to 2026 Q2. Source: FDIC Call Reports and failures list (public API).",
+                    "value": "Every FDIC-insured bank, 2007 to the latest quarter. Source: FDIC Call Reports and failures list (public API).",
                     "textStyle": {
                       "fontSize": "10pt",
                       "color": "#5B6675"

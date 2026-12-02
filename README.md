@@ -53,11 +53,13 @@ python run_all.py --no-fetch   # rebuild from data already downloaded
 
 ## Power BI report
 
-Six pages built on a star schema (9 tables, 35 DAX measures): overview, industry and failures, credit cards, early warning, the failed-bank backtest, and a bank explorer for 354 banks.
+Six pages built on a star schema (9 tables, 35 DAX measures): overview, industry and failures, credit cards, early warning, the failed-bank backtest, and a bank explorer for every bank that ever held $10bn+ plus every Arizona bank.
 
 ![Power BI overview page](powerbi/screenshots/1-overview.png)
 
-To open it: install Power BI Desktop, double-click `powerbi/BankHealthMonitor.pbip`, then click **Refresh**. The report loads its data from `powerbi/data/` in this repository, so it works on any PC and picks up each quarterly refresh. It is saved in the Power BI Project (PBIP) format: plain text files instead of one binary file, so every change to the model or a visual shows up in Git. `powerbi/build_pbip.py` rebuilds it. More screenshots are in [`powerbi/screenshots/`](powerbi/screenshots/).
+Screenshots show data through 2026 Q2; the report itself loads the latest quarter.
+
+To open it: install Power BI Desktop, double-click `powerbi/BankHealthMonitor.pbip`, then click **Refresh**. The report loads its data from `powerbi/data/` in this repository, so it does not depend on local files and picks up each quarterly refresh. It is saved in the Power BI Project (PBIP) format: plain text files instead of one binary file, so every change to the model or a visual shows up in Git. `powerbi/build_pbip.py` rebuilds it. More screenshots are in [`powerbi/screenshots/`](powerbi/screenshots/).
 
 ## Automation
 

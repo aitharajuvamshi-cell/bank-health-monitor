@@ -1,355 +1,357 @@
 CERT,BankName,State,City,Status,LastReported,LastAssetsBn,PeakAssetsBn,SizeBand,PeerBank,Arizona,FailDate,SizeRank
-628,JPMorgan Chase,OH,Columbus,Open,2026-06-30,4091.3150,4091.3150,$1tn+,Yes,No,,1
-3510,Bank of America,NC,Charlotte,Open,2026-06-30,2654.6450,2672.1920,$1tn+,Yes,No,,2
-7213,Citibank,SD,Sioux Falls,Open,2026-06-30,1976.1800,1976.1800,$1tn+,Yes,No,,3
-3511,Wells Fargo,SD,Sioux Falls,Open,2026-06-30,1907.9280,1907.9280,$1tn+,Yes,No,,4
-33124,"Goldman Sachs Bank USA (New York, NY)",NY,New York,Open,2026-06-30,758.7880,758.7880,$100bn-1tn,No,No,,5
-6548,U.S. Bank,OH,Cincinnati,Open,2026-06-30,705.5549,705.5549,$100bn-1tn,Yes,No,,6
-4297,Capital One,VA,Mclean,Open,2026-06-30,662.1570,672.0100,$100bn-1tn,Yes,No,,7
+628,JPMorgan Chase,OH,Columbus,Open,2026-09-30,4174.6310,4174.6310,$1tn+,Yes,No,,1
+3510,Bank of America,NC,Charlotte,Open,2026-09-30,2657.3910,2672.1920,$1tn+,Yes,No,,2
+7213,Citibank,SD,Sioux Falls,Open,2026-09-30,2018.8700,2018.8700,$1tn+,Yes,No,,3
+3511,Wells Fargo,SD,Sioux Falls,Open,2026-09-30,1914.6530,1914.6530,$1tn+,Yes,No,,4
+33124,"Goldman Sachs Bank USA (New York, NY)",NY,New York,Open,2026-09-30,789.7230,789.7230,$100bn-1tn,No,No,,5
+6548,U.S. Bank,OH,Cincinnati,Open,2026-09-30,685.3315,705.5549,$100bn-1tn,Yes,No,,6
+4297,Capital One,VA,Mclean,Open,2026-09-30,661.4620,672.0100,$100bn-1tn,Yes,No,,7
 33869,Wachovia Bank National Association,NC,Charlotte,Merged or closed,2009-12-31,510.0830,670.6390,$100bn-1tn,No,No,,8
-6384,PNC Bank National Association,DE,Wilmington,Open,2026-06-30,609.7717,609.7717,$100bn-1tn,No,No,,9
-9846,Truist Bank,NC,Charlotte,Open,2026-06-30,548.3460,564.5920,$100bn-1tn,No,No,,10
-639,Bank Of New York Mellon,NY,New York,Open,2026-06-30,425.1150,467.3490,$100bn-1tn,No,No,,11
-57450,Charles Schwab Bank Ssb,TX,Westlake,Open,2026-06-30,250.8280,434.6270,$100bn-1tn,No,No,,12
-18409,TD Bank National Association,DE,Wilmington,Open,2026-06-30,342.8037,423.9584,$100bn-1tn,No,No,,13
-32992,Morgan Stanley Bank N.A.,UT,Salt Lake City,Open,2026-06-30,419.3180,419.3180,$100bn-1tn,No,No,,14
-14,State Street Bank & Trust Co.,MA,Boston,Open,2026-06-30,412.6200,412.6200,$100bn-1tn,No,No,,15
+6384,PNC Bank National Association,DE,Wilmington,Open,2026-09-30,622.1960,622.1960,$100bn-1tn,No,No,,9
+9846,Truist Bank,NC,Charlotte,Open,2026-09-30,546.6120,564.5920,$100bn-1tn,No,No,,10
+639,Bank Of New York Mellon,NY,New York,Open,2026-09-30,392.8930,467.3490,$100bn-1tn,No,No,,11
+57450,Charles Schwab Bank Ssb,TX,Westlake,Open,2026-09-30,246.7130,434.6270,$100bn-1tn,No,No,,12
+32992,Morgan Stanley Bank N.A.,UT,Salt Lake City,Open,2026-09-30,430.1320,430.1320,$100bn-1tn,No,No,,13
+18409,TD Bank National Association,DE,Wilmington,Open,2026-09-30,341.4893,423.9584,$100bn-1tn,No,No,,14
+14,State Street Bank & Trust Co.,MA,Boston,Open,2026-09-30,397.4480,412.6200,$100bn-1tn,No,No,,15
 32633,Washington Mutual Bank,NV,Henderson,Failed,2008-06-30,307.0216,328.8051,$100bn-1tn,No,No,2008-09-25,16
-6672,Fifth Third Bank N.A.,OH,Cincinnati,Open,2026-06-30,299.1770,299.1770,$100bn-1tn,No,No,,17
-6560,Huntington National Bank,OH,Columbus,Open,2026-06-30,283.0736,284.1354,$100bn-1tn,No,No,,18
-16571,BMO Bank National Association,IL,Chicago,Open,2026-06-30,254.9727,265.6900,$100bn-1tn,No,No,,19
-34221,Morgan Stanley Private Bk N.A.,NY,Purchase,Open,2026-06-30,250.4250,254.7060,$100bn-1tn,No,No,,20
-11063,First-Citizens Bank & Trust Co.,NC,Raleigh,Open,2026-06-30,236.3170,236.3170,$100bn-1tn,No,No,,21
-59017,"First Republic Bank (San Francisco, CA)",CA,San Francisco,Failed,2023-03-31,232.9442,232.9442,$100bn-1tn,No,No,2023-05-01,22
-57957,Citizens Bank National Association,RI,Providence,Open,2026-06-30,232.5174,232.5174,$100bn-1tn,No,No,,23
+6672,Fifth Third Bank N.A.,OH,Cincinnati,Open,2026-09-30,300.3390,300.3390,$100bn-1tn,No,No,,17
+6560,Huntington National Bank,OH,Columbus,Open,2026-09-30,287.0814,287.0814,$100bn-1tn,No,No,,18
+16571,BMO Bank National Association,IL,Chicago,Open,2026-09-30,253.0832,265.6900,$100bn-1tn,No,No,,19
+34221,Morgan Stanley Private Bk N.A.,NY,Purchase,Open,2026-09-30,258.6260,258.6260,$100bn-1tn,No,No,,20
+11063,First-Citizens Bank & Trust Co.,NC,Raleigh,Open,2026-09-30,240.7580,240.7580,$100bn-1tn,No,No,,21
+57957,Citizens Bank National Association,RI,Providence,Open,2026-09-30,233.5877,233.5877,$100bn-1tn,No,No,,22
+59017,"First Republic Bank (San Francisco, CA)",CA,San Francisco,Failed,2023-03-31,232.9442,232.9442,$100bn-1tn,No,No,2023-05-01,23
 867,Suntrust Bank,GA,Atlanta,Merged or closed,2019-09-30,221.4242,221.4242,$100bn-1tn,No,No,,24
-588,Manufacturers & Traders Trust Co.,NY,Buffalo,Open,2026-06-30,218.7880,218.7880,$100bn-1tn,No,No,,25
+588,Manufacturers & Traders Trust Co.,NY,Buffalo,Open,2026-09-30,219.9880,219.9880,$100bn-1tn,No,No,,25
 24735,Silicon Valley Bank,CA,Santa Clara,Failed,2022-12-31,209.0260,217.8040,$100bn-1tn,No,No,2023-03-10,26
-27471,American Express,UT,Sandy,Open,2026-06-30,213.9462,217.5686,$100bn-1tn,Yes,No,,27
-57890,HSBC Bank USA National Association,VA,Tysons,Open,2026-06-30,173.1013,211.0454,$100bn-1tn,No,No,,28
-33318,Fia Card Services N.A.,DE,Wilmington,Merged or closed,2014-09-30,127.0000,196.7486,$100bn-1tn,No,No,,29
-17534,Keybank National Association,OH,Cleveland,Open,2026-06-30,188.5555,195.1907,$100bn-1tn,No,No,,30
-57803,Ally Bank,UT,Sandy,Open,2026-06-30,188.1840,188.1840,$100bn-1tn,No,No,,31
-913,Northern Trust Co.,IL,Chicago,Open,2026-06-30,178.5665,183.7435,$100bn-1tn,No,No,,32
-12368,Regions Bank,AL,Birmingham,Open,2026-06-30,159.7870,163.1790,$100bn-1tn,No,No,,33
-23360,Citibank South Dakota N A,SD,Sioux Falls,Merged or closed,2011-06-30,119.8426,157.9352,$100bn-1tn,No,No,,34
-6557,National City Bank,OH,Cleveland,Merged or closed,2009-09-30,131.5942,152.5191,$100bn-1tn,No,No,,35
-5649,Discover,DE,Greenwood,Merged or closed,2025-03-31,145.4126,150.3171,$100bn-1tn,Yes,No,,36
-23702,Chase Bank USA National Association,DE,Wilmington,Merged or closed,2019-03-31,141.3740,149.4258,$100bn-1tn,No,No,,37
-27076,Wachovia Mortgage FSB,NV,North Las Vegas,Merged or closed,2009-09-30,59.9277,143.9326,$10bn-100bn,No,No,,38
-22826,MUFG Union Bank N.A.,CA,San Francisco,Merged or closed,2023-03-31,99.9638,136.2715,$10bn-100bn,No,No,,39
-35583,"Pinnacle Bank (Nashville, TN)",TN,Nashville,Open,2026-06-30,128.7917,128.7917,$100bn-1tn,No,No,,40
-33954,Capital One Bank USA N.A.,VA,Glen Allen,Merged or closed,2022-09-30,127.6002,127.6002,$100bn-1tn,No,No,,41
-57565,UBS Bank USA National Association,UT,Salt Lake City,Open,2026-06-30,124.4385,124.4385,$100bn-1tn,No,No,,42
-32541,Flagstar Bank National Association,NY,Hicksville,Open,2026-06-30,87.7145,123.6330,$10bn-100bn,No,No,,43
-57053,Signature Bank,NY,New York,Failed,2022-12-31,110.3637,121.8473,$100bn-1tn,No,No,2023-03-12,44
-32188,Usaa Federal Savings Bank,AZ,Phoenix,Open,2026-06-30,106.1880,121.7157,$100bn-1tn,No,Yes,,45
-33143,Countrywide Bank FSB,CO,Centennial,Merged or closed,2009-03-31,117.0310,121.4120,$100bn-1tn,No,No,,46
-27314,Synchrony,UT,Draper,Open,2026-06-30,115.2170,115.2170,$100bn-1tn,Yes,No,,47
-29950,Santander Bank N A,DE,Wilmington,Open,2026-06-30,103.9648,106.0946,$100bn-1tn,No,No,,48
+27471,American Express,UT,Sandy,Open,2026-09-30,212.6735,217.5686,$100bn-1tn,Yes,No,,27
+57890,HSBC Bank USA National Association,VA,Tysons,Open,2026-09-30,163.3837,211.0454,$100bn-1tn,No,No,,28
+29950,Santander Bank N A,DE,Wilmington,Open,2026-09-30,204.0223,204.0223,$100bn-1tn,No,No,,29
+33318,Fia Card Services N.A.,DE,Wilmington,Merged or closed,2014-09-30,127.0000,196.7486,$100bn-1tn,No,No,,30
+17534,Keybank National Association,OH,Cleveland,Open,2026-09-30,190.1457,195.1907,$100bn-1tn,No,No,,31
+57803,Ally Bank,UT,Sandy,Open,2026-09-30,191.8910,191.8910,$100bn-1tn,No,No,,32
+913,Northern Trust Co.,IL,Chicago,Open,2026-09-30,165.9940,183.7435,$100bn-1tn,No,No,,33
+12368,Regions Bank,AL,Birmingham,Open,2026-09-30,161.1660,163.1790,$100bn-1tn,No,No,,34
+23360,Citibank South Dakota N A,SD,Sioux Falls,Merged or closed,2011-06-30,119.8426,157.9352,$100bn-1tn,No,No,,35
+6557,National City Bank,OH,Cleveland,Merged or closed,2009-09-30,131.5942,152.5191,$100bn-1tn,No,No,,36
+5649,Discover,DE,Greenwood,Merged or closed,2025-03-31,145.4126,150.3171,$100bn-1tn,Yes,No,,37
+23702,Chase Bank USA National Association,DE,Wilmington,Merged or closed,2019-03-31,141.3740,149.4258,$100bn-1tn,No,No,,38
+27076,Wachovia Mortgage FSB,NV,North Las Vegas,Merged or closed,2009-09-30,59.9277,143.9326,$10bn-100bn,No,No,,39
+22826,MUFG Union Bank N.A.,CA,San Francisco,Merged or closed,2023-03-31,99.9638,136.2715,$10bn-100bn,No,No,,40
+35583,"Pinnacle Bank (Nashville, TN)",TN,Nashville,Open,2026-09-30,130.4218,130.4218,$100bn-1tn,No,No,,41
+33954,Capital One Bank USA N.A.,VA,Glen Allen,Merged or closed,2022-09-30,127.6002,127.6002,$100bn-1tn,No,No,,42
+57565,UBS Bank USA National Association,UT,Salt Lake City,Open,2026-09-30,127.2780,127.2780,$100bn-1tn,No,No,,43
+32541,Flagstar Bank National Association,NY,Hicksville,Open,2026-09-30,87.4124,123.6330,$10bn-100bn,No,No,,44
+57053,Signature Bank,NY,New York,Failed,2022-12-31,110.3637,121.8473,$100bn-1tn,No,No,2023-03-12,45
+32188,Usaa Federal Savings Bank,AZ,Phoenix,Open,2026-09-30,103.8580,121.7157,$100bn-1tn,No,Yes,,46
+33143,Countrywide Bank FSB,CO,Centennial,Merged or closed,2009-03-31,117.0310,121.4120,$100bn-1tn,No,No,,47
+27314,Synchrony,UT,Draper,Open,2026-09-30,115.9660,115.9660,$100bn-1tn,Yes,No,,48
 3514,Bank Of The West,CA,San Francisco,Merged or closed,2022-12-31,91.5804,105.4119,$10bn-100bn,No,No,,49
 19048,Bbva USA,AL,Birmingham,Merged or closed,2021-09-30,87.2184,102.0423,$10bn-100bn,No,No,,50
-17281,City National Bank,CA,Los Angeles,Open,2026-06-30,99.1025,99.9474,$10bn-100bn,No,No,,51
-57512,Western Alliance (Phoenix),AZ,Phoenix,Open,2026-06-30,98.5688,98.7664,$10bn-100bn,Yes,Yes,,52
+17281,City National Bank,CA,Los Angeles,Open,2026-09-30,101.8261,101.8261,$100bn-1tn,No,No,,51
+57512,Western Alliance (Phoenix),AZ,Phoenix,Open,2026-09-30,97.8985,98.7664,$10bn-100bn,Yes,Yes,,52
 35489,Ing Bank FSB,DE,Wilmington,Merged or closed,2012-09-30,97.5272,97.5272,$10bn-100bn,No,No,,53
 983,Comerica Bank,TX,Dallas,Merged or closed,2025-12-31,80.0520,94.7980,$10bn-100bn,No,No,,54
-2270,Zions Bcorp N A,UT,Salt Lake City,Open,2026-06-30,89.0413,93.1997,$10bn-100bn,No,No,,55
-4977,First Horizon Bank,TN,Memphis,Open,2026-06-30,84.1162,88.7586,$10bn-100bn,No,No,,56
-18221,Webster Bank National Association,CT,Stamford,Open,2026-06-30,85.8952,85.8952,$10bn-100bn,No,No,,57
-31628,East West Bank,CA,Pasadena,Open,2026-06-30,84.3186,84.3186,$10bn-100bn,No,No,,58
+2270,Zions Bcorp N A,UT,Salt Lake City,Open,2026-09-30,90.9205,93.1997,$10bn-100bn,No,No,,55
+4977,First Horizon Bank,TN,Memphis,Open,2026-09-30,84.0203,88.7586,$10bn-100bn,No,No,,56
+18221,Webster Bank National Association,CT,Stamford,Merged or closed,2026-06-30,85.8952,85.8952,$10bn-100bn,No,No,,57
+31628,East West Bank,CA,Pasadena,Open,2026-09-30,85.5663,85.5663,$10bn-100bn,No,No,,58
 30746,E*Trade Bank,VA,Arlington,Merged or closed,2021-12-31,79.1348,79.7736,$10bn-100bn,No,No,,59
 27374,Merrill Lynch Bank USA,UT,Salt Lake City,Merged or closed,2009-06-30,67.9951,78.1339,$10bn-100bn,No,No,,60
 15407,Lasalle Bank National Association,IL,Chicago,Merged or closed,2008-09-30,63.3884,77.0619,$10bn-100bn,No,No,,61
-3832,Old National Bank,IN,Evansville,Open,2026-06-30,73.8575,73.8575,$10bn-100bn,No,No,,62
-8273,UMB Bank National Association,MO,Kansas City,Open,2026-06-30,71.8986,72.7800,$10bn-100bn,No,No,,63
-33555,Southstate Bank N.A.,FL,Winter Haven,Open,2026-06-30,68.7943,68.7943,$10bn-100bn,No,No,,64
-17266,"Columbia Bank (Roseburg, OR)",OR,Roseburg,Open,2026-06-30,65.3677,67.4914,$10bn-100bn,No,No,,65
-33306,CIBC Bank USA,IL,Chicago,Open,2026-06-30,66.5044,66.5044,$10bn-100bn,No,No,,66
-9396,Valley National Bank,NJ,Passaic,Open,2026-06-30,66.2276,66.2276,$10bn-100bn,No,No,,67
+3832,Old National Bank,IN,Evansville,Open,2026-09-30,74.0911,74.0911,$10bn-100bn,No,No,,62
+8273,UMB Bank National Association,MO,Kansas City,Open,2026-09-30,72.3567,72.7800,$10bn-100bn,No,No,,63
+33555,Southstate Bank N.A.,FL,Winter Haven,Open,2026-09-30,70.3165,70.3165,$10bn-100bn,No,No,,64
+33306,CIBC Bank USA,IL,Chicago,Open,2026-09-30,68.2519,68.2519,$10bn-100bn,No,No,,65
+17266,"Columbia Bank (Roseburg, OR)",OR,Roseburg,Open,2026-09-30,65.1186,67.4914,$10bn-100bn,No,No,,66
+9396,Valley National Bank,NJ,Passaic,Open,2026-09-30,67.3711,67.3711,$10bn-100bn,No,No,,67
 27334,Peoples United Bank N.A.,CT,Bridgeport,Merged or closed,2022-03-31,62.7738,64.4639,$10bn-100bn,No,No,,68
-34968,Banco Popular De Puerto Rico,PR,San Juan,Open,2026-06-30,63.3420,64.2430,$10bn-100bn,No,No,,69
-623,Deutsche Bank Trust Co. Americas,NY,New York,Open,2026-06-30,40.5350,64.0330,$10bn-100bn,No,No,,70
-16022,New York Community Bank,NY,Hicksville,Merged or closed,2022-09-30,62.9094,63.0467,$10bn-100bn,No,No,,71
-873,Synovus Bank,GA,Columbus,Merged or closed,2025-12-31,61.2043,61.7256,$10bn-100bn,No,No,,72
-13074,Hudson City Savings Bank,NJ,Paramus,Merged or closed,2015-09-30,35.0993,61.1060,$10bn-100bn,No,No,,73
-1020,M & I Marshall & Ilsley Bank,WI,Milwaukee,Merged or closed,2011-06-30,44.9753,57.6807,$10bn-100bn,No,No,,74
-26881,Sofi Bank National Association,UT,Cottonwood Heigh,Open,2026-06-30,56.8214,56.8214,$10bn-100bn,No,No,,75
+34968,Banco Popular De Puerto Rico,PR,San Juan,Open,2026-09-30,61.9100,64.2430,$10bn-100bn,No,No,,69
+623,Deutsche Bank Trust Co. Americas,NY,New York,Open,2026-09-30,42.4530,64.0330,$10bn-100bn,No,No,,70
+26881,Sofi Bank National Association,UT,Cottonwood Heigh,Open,2026-09-30,63.5376,63.5376,$10bn-100bn,No,No,,71
+16022,New York Community Bank,NY,Hicksville,Merged or closed,2022-09-30,62.9094,63.0467,$10bn-100bn,No,No,,72
+873,Synovus Bank,GA,Columbus,Merged or closed,2025-12-31,61.2043,61.7256,$10bn-100bn,No,No,,73
+13074,Hudson City Savings Bank,NJ,Paramus,Merged or closed,2015-09-30,35.0993,61.1060,$10bn-100bn,No,No,,74
+1020,M & I Marshall & Ilsley Bank,WI,Milwaukee,Merged or closed,2011-06-30,44.9753,57.6807,$10bn-100bn,No,No,,75
 58978,Cit Bank National Association,CA,Pasadena,Merged or closed,2021-12-31,47.5629,56.7404,$10bn-100bn,No,No,,76
 35328,American Express Bank FSB,UT,Salt Lake City,Merged or closed,2018-03-31,55.0022,55.4439,$10bn-100bn,No,No,,77
-993,Fifth Third Bank,MI,Grand Rapids,Merged or closed,2009-06-30,50.8936,54.1897,$10bn-100bn,No,No,,78
-15985,North Fork Bank,NY,Mattituck,Merged or closed,2007-06-30,53.6390,54.1590,$10bn-100bn,No,No,,79
-5510,Frost Bank,TX,San Antonio,Open,2026-06-30,53.9501,53.9501,$10bn-100bn,No,No,,80
-11813,Cadence Bank,MS,Tupelo,Merged or closed,2025-12-31,53.5290,53.5290,$10bn-100bn,No,No,,81
-4214,Bokf National Association,OK,Tulsa,Open,2026-06-30,52.9849,53.4926,$10bn-100bn,No,No,,82
-5296,Associated Bank N.A.,WI,Green Bay,Open,2026-06-30,51.7565,51.7565,$10bn-100bn,No,No,,83
-21140,Commerce Bank National Association,PA,Philadelphia,Merged or closed,2008-03-31,51.3737,51.3737,$10bn-100bn,No,No,,84
-7888,First N.B. Of Pennsylvania,PA,Greenville,Open,2026-06-30,50.8019,50.8019,$10bn-100bn,No,No,,85
-28330,Tcf National Bank,SD,Sioux Falls,Merged or closed,2021-03-31,49.4213,50.0449,$10bn-100bn,No,No,,86
-57203,Barclays Bank Delaware,DE,Wilmington,Open,2026-06-30,43.4540,47.6130,$10bn-100bn,No,No,,87
-34775,Everbank National Association,FL,Jacksonville,Open,2026-06-30,46.6906,47.2327,$10bn-100bn,No,No,,88
-28932,Charter One Bank N.A.,OH,Cleveland,Merged or closed,2007-06-30,46.3763,46.3763,$10bn-100bn,No,No,,89
-33891,Washington Mutual Bank FSB,UT,Park City,Merged or closed,2008-06-30,46.0480,46.0480,$10bn-100bn,No,No,,90
-33893,Raymond James Bank,FL,Saint Petersburg,Open,2026-06-30,45.6027,45.7370,$10bn-100bn,No,No,,91
-24045,Banc Of California,CA,Los Angeles,Open,2026-06-30,34.8991,44.2545,$10bn-100bn,No,No,,92
-5146,Wells Fargo Bank S Cntl N.A.,TX,Houston,Open,2026-06-30,2.5902,43.9620,$1bn-10bn,No,No,,93
-16835,Prosperity Bank,TX,El Campo,Open,2026-06-30,43.8753,43.8753,$10bn-100bn,No,No,,94
-4063,Midfirst Bank,OK,Oklahoma City,Open,2026-06-30,42.8341,42.8341,$10bn-100bn,No,No,,95
-7946,BNY Mellon National Association,PA,Pittsburgh,Open,2026-06-30,30.6160,41.7268,$10bn-100bn,No,No,,96
-110,Bank Ozk,AR,Little Rock,Open,2026-06-30,41.7031,41.7031,$10bn-100bn,No,No,,97
-33497,Charles Schwab Premier Bk Ss,TX,Westlake,Open,2026-06-30,26.5760,40.7050,$10bn-100bn,No,No,,98
+5510,Frost Bank,TX,San Antonio,Open,2026-09-30,54.6125,54.6125,$10bn-100bn,No,No,,78
+993,Fifth Third Bank,MI,Grand Rapids,Merged or closed,2009-06-30,50.8936,54.1897,$10bn-100bn,No,No,,79
+15985,North Fork Bank,NY,Mattituck,Merged or closed,2007-06-30,53.6390,54.1590,$10bn-100bn,No,No,,80
+16835,Prosperity Bank,TX,El Campo,Open,2026-09-30,54.0918,54.0918,$10bn-100bn,No,No,,81
+4214,Bokf National Association,OK,Tulsa,Open,2026-09-30,53.9458,53.9458,$10bn-100bn,No,No,,82
+11813,Cadence Bank,MS,Tupelo,Merged or closed,2025-12-31,53.5290,53.5290,$10bn-100bn,No,No,,83
+7888,First N.B. Of Pennsylvania,PA,Greenville,Open,2026-09-30,51.9301,51.9301,$10bn-100bn,No,No,,84
+5296,Associated Bank N.A.,WI,Green Bay,Open,2026-09-30,51.3378,51.7565,$10bn-100bn,No,No,,85
+21140,Commerce Bank National Association,PA,Philadelphia,Merged or closed,2008-03-31,51.3737,51.3737,$10bn-100bn,No,No,,86
+28330,Tcf National Bank,SD,Sioux Falls,Merged or closed,2021-03-31,49.4213,50.0449,$10bn-100bn,No,No,,87
+57203,Barclays Bank Delaware,DE,Wilmington,Open,2026-09-30,42.4890,47.6130,$10bn-100bn,No,No,,88
+34775,Everbank National Association,FL,Jacksonville,Open,2026-09-30,45.8405,47.2327,$10bn-100bn,No,No,,89
+28932,Charter One Bank N.A.,OH,Cleveland,Merged or closed,2007-06-30,46.3763,46.3763,$10bn-100bn,No,No,,90
+33891,Washington Mutual Bank FSB,UT,Park City,Merged or closed,2008-06-30,46.0480,46.0480,$10bn-100bn,No,No,,91
+33893,Raymond James Bank,FL,Saint Petersburg,Open,2026-09-30,45.2385,45.7370,$10bn-100bn,No,No,,92
+24045,Banc Of California,CA,Los Angeles,Open,2026-09-30,34.8553,44.2545,$10bn-100bn,No,No,,93
+5146,Wells Fargo Bank S Cntl N.A.,TX,Houston,Open,2026-09-30,2.5416,43.9620,$1bn-10bn,No,No,,94
+4063,Midfirst Bank,OK,Oklahoma City,Open,2026-09-30,43.8327,43.8327,$10bn-100bn,No,No,,95
+110,Bank Ozk,AR,Little Rock,Open,2026-09-30,43.1893,43.1893,$10bn-100bn,No,No,,96
+7946,BNY Mellon National Association,PA,Pittsburgh,Open,2026-09-30,30.0720,41.7268,$10bn-100bn,No,No,,97
+33497,Charles Schwab Premier Bk Ss,TX,Westlake,Open,2026-09-30,26.6490,40.7050,$10bn-100bn,No,No,,98
 22488,Lasalle Bank Midwest N.A.,MI,Troy,Merged or closed,2008-09-30,37.5629,40.1438,$10bn-100bn,No,No,,99
-34383,Texas Capital Bank,TX,Dallas,Open,2026-06-30,33.6230,40.0354,$10bn-100bn,No,No,,100
+34383,Texas Capital Bank,TX,Dallas,Open,2026-09-30,31.9882,40.0354,$10bn-100bn,No,No,,100
 16004,First Niagara Bank N.A.,NY,Buffalo,Merged or closed,2016-09-30,32.9258,40.0122,$10bn-100bn,No,No,,101
 57282,Citizens Bank Of Pa,PA,Philadelphia,Merged or closed,2018-12-31,33.8439,39.6432,$10bn-100bn,No,No,,102
 58032,Bank Of America Ri N.A.,RI,Providence,Merged or closed,2013-03-31,19.7910,39.2110,$10bn-100bn,No,No,,103
-34571,Merrill Lynch B & T Co. FSB,NY,New York,Merged or closed,2009-09-30,38.4132,38.4132,$10bn-100bn,No,No,,104
-34589,Atlantic Union Bank,VA,Richmond City,Open,2026-06-30,38.0209,38.0209,$10bn-100bn,No,No,,105
-12441,Hancock Whitney Bank,MS,Gulfport,Open,2026-06-30,36.3293,37.5249,$10bn-100bn,No,No,,106
-58979,Bankunited National Association,FL,Miami Lakes,Open,2026-06-30,34.8650,37.0952,$10bn-100bn,No,No,,107
-24998,Commerce Bank,MO,Kansas City,Open,2026-06-30,35.0173,36.5156,$10bn-100bn,No,No,,108
-33947,TD Bank USA National Association,DE,Wilmington,Open,2026-06-30,32.1259,36.5071,$10bn-100bn,No,No,,109
+12441,Hancock Whitney Bank,MS,Gulfport,Open,2026-09-30,38.5662,38.5662,$10bn-100bn,No,No,,104
+34571,Merrill Lynch B & T Co. FSB,NY,New York,Merged or closed,2009-09-30,38.4132,38.4132,$10bn-100bn,No,No,,105
+34589,Atlantic Union Bank,VA,Richmond City,Open,2026-09-30,38.2706,38.2706,$10bn-100bn,No,No,,106
+58979,Bankunited National Association,FL,Miami Lakes,Open,2026-09-30,34.5681,37.0952,$10bn-100bn,No,No,,107
+24998,Commerce Bank,MO,Kansas City,Open,2026-09-30,34.6355,36.5156,$10bn-100bn,No,No,,108
+33947,TD Bank USA National Association,DE,Wilmington,Open,2026-09-30,31.0849,36.5071,$10bn-100bn,No,No,,109
 18562,Citizens Bank Of Ma,MA,Boston,Merged or closed,2007-06-30,35.7425,35.7425,$10bn-100bn,No,No,,110
-5452,First National Bank Of Omaha,NE,Omaha,Open,2026-06-30,34.2014,34.7252,$10bn-100bn,No,No,,111
-28100,Iberiabank,LA,Lafayette,Merged or closed,2020-06-30,34.5815,34.5815,$10bn-100bn,No,No,,112
-22858,United Bank,VA,Fairfax,Open,2026-06-30,33.6389,33.6389,$10bn-100bn,No,No,,113
-29730,Indymac Bank FSB,CA,Pasadena,Failed,2008-06-30,30.6985,33.4636,$10bn-100bn,No,No,2008-07-11,114
-33966,Wachovia Bank FSB,TX,Houston,Merged or closed,2009-09-30,22.7852,33.2196,$10bn-100bn,No,No,,115
-1105,First Interstate Bank,MT,Billings,Open,2026-06-30,25.7950,33.0713,$10bn-100bn,No,No,,116
-58177,Sallie Mae Bank,UT,Salt Lake City,Open,2026-06-30,28.5413,32.5985,$10bn-100bn,No,No,,117
-7551,Fulton Bank National Association,PA,Lancaster,Open,2026-06-30,32.5612,32.5612,$10bn-100bn,No,No,,118
-57833,Beal Bank USA,NV,Las Vegas,Open,2026-06-30,11.0451,32.0455,$10bn-100bn,No,No,,119
-30788,Glacier Bank,MT,Kalispell,Open,2026-06-30,31.5772,31.9557,$10bn-100bn,No,No,,120
-30337,Sterling National Bank,NY,Pearl River,Merged or closed,2021-12-31,29.5587,31.4023,$10bn-100bn,No,No,,121
-33184,Rbc Bank USA,NC,Raleigh,Merged or closed,2011-12-31,27.1695,31.2622,$10bn-100bn,No,No,,122
-32773,Eastern Bank,MA,Boston,Open,2026-06-30,31.1293,31.1293,$10bn-100bn,No,No,,123
-28088,Wafd Bank,WA,Seattle,Open,2026-06-30,27.5774,30.1353,$10bn-100bn,No,No,,124
-25178,Bank Of America Ca N.A.,CA,San Francisco,Open,2026-06-30,14.8140,29.8550,$10bn-100bn,No,No,,125
-18714,"Firstbank (Lakewood, CO)",CO,Lakewood,Merged or closed,2026-03-31,29.3626,29.3626,$10bn-100bn,No,No,,126
-20234,City N.B. Of Florida,FL,Miami,Open,2026-06-30,29.1123,29.1123,$10bn-100bn,No,No,,127
-16889,United Community Bank,SC,Greenville,Open,2026-06-30,28.9878,28.9878,$10bn-100bn,No,No,,128
-35546,Axos Bank,CA,San Diego,Open,2026-06-30,28.8704,28.8704,$10bn-100bn,No,No,,129
-20504,Ameris Bank,GA,Atlanta,Open,2026-06-30,28.4191,28.4191,$10bn-100bn,No,No,,130
-8728,Arvest Bank,AR,Fayetteville,Open,2026-06-30,28.0532,28.0532,$10bn-100bn,No,No,,131
-28892,Investors Bank,NJ,Short Hills,Merged or closed,2022-03-31,27.9511,27.9511,$10bn-100bn,No,No,,132
-3890,Simmons Bank,AR,Pine Bluff,Open,2026-06-30,24.7327,27.9123,$10bn-100bn,No,No,,133
-803,Wesbanco Bank Inc,WV,Wheeling,Open,2026-06-30,27.7460,27.7460,$10bn-100bn,No,No,,134
-9609,Colonial Bank,AL,Montgomery,Failed,2009-06-30,25.4551,27.3022,$10bn-100bn,No,No,2009-08-14,135
-12437,Renasant Bank,MS,Tupelo,Open,2026-06-30,26.9867,27.0910,$10bn-100bn,No,No,,136
-58912,Indymac Federal Bank FSB,CA,Pasadena,Merged or closed,2008-12-31,23.4779,26.5610,$10bn-100bn,No,No,,137
-34444,Customers Bank,PA,Malvern,Open,2026-06-30,26.5035,26.5035,$10bn-100bn,No,No,,138
+5452,First National Bank Of Omaha,NE,Omaha,Open,2026-09-30,34.6578,34.7252,$10bn-100bn,No,No,,111
+7551,Fulton Bank National Association,PA,Lancaster,Open,2026-09-30,34.6432,34.6432,$10bn-100bn,No,No,,112
+28100,Iberiabank,LA,Lafayette,Merged or closed,2020-06-30,34.5815,34.5815,$10bn-100bn,No,No,,113
+22858,United Bank,VA,Fairfax,Open,2026-09-30,34.1150,34.1150,$10bn-100bn,No,No,,114
+29730,Indymac Bank FSB,CA,Pasadena,Failed,2008-06-30,30.6985,33.4636,$10bn-100bn,No,No,2008-07-11,115
+33966,Wachovia Bank FSB,TX,Houston,Merged or closed,2009-09-30,22.7852,33.2196,$10bn-100bn,No,No,,116
+1105,First Interstate Bank,MT,Billings,Open,2026-09-30,25.6792,33.0713,$10bn-100bn,No,No,,117
+58177,Sallie Mae Bank,UT,Salt Lake City,Open,2026-09-30,28.8633,32.5985,$10bn-100bn,No,No,,118
+30788,Glacier Bank,MT,Kalispell,Open,2026-09-30,32.2681,32.2681,$10bn-100bn,No,No,,119
+57833,Beal Bank USA,NV,Las Vegas,Open,2026-09-30,10.4008,32.0455,$10bn-100bn,No,No,,120
+32773,Eastern Bank,MA,Boston,Open,2026-09-30,31.6893,31.6893,$10bn-100bn,No,No,,121
+30337,Sterling National Bank,NY,Pearl River,Merged or closed,2021-12-31,29.5587,31.4023,$10bn-100bn,No,No,,122
+33184,Rbc Bank USA,NC,Raleigh,Merged or closed,2011-12-31,27.1695,31.2622,$10bn-100bn,No,No,,123
+28088,Wafd Bank,WA,Seattle,Open,2026-09-30,27.2112,30.1353,$10bn-100bn,No,No,,124
+25178,Bank Of America Ca N.A.,CA,San Francisco,Open,2026-09-30,14.1920,29.8550,$10bn-100bn,No,No,,125
+35546,Axos Bank,CA,San Diego,Open,2026-09-30,29.6700,29.6700,$10bn-100bn,No,No,,126
+20234,City N.B. Of Florida,FL,Miami,Open,2026-09-30,29.5328,29.5328,$10bn-100bn,No,No,,127
+18714,"Firstbank (Lakewood, CO)",CO,Lakewood,Merged or closed,2026-03-31,29.3626,29.3626,$10bn-100bn,No,No,,128
+16889,United Community Bank,SC,Greenville,Open,2026-09-30,28.8047,28.9878,$10bn-100bn,No,No,,129
+20504,Ameris Bank,GA,Atlanta,Open,2026-09-30,28.4800,28.4800,$10bn-100bn,No,No,,130
+803,Wesbanco Bank Inc,WV,Wheeling,Open,2026-09-30,28.4098,28.4098,$10bn-100bn,No,No,,131
+8728,Arvest Bank,AR,Fayetteville,Open,2026-09-30,27.9832,28.0532,$10bn-100bn,No,No,,132
+28892,Investors Bank,NJ,Short Hills,Merged or closed,2022-03-31,27.9511,27.9511,$10bn-100bn,No,No,,133
+3890,Simmons Bank,AR,Pine Bluff,Open,2026-09-30,24.0304,27.9123,$10bn-100bn,No,No,,134
+12437,Renasant Bank,MS,Tupelo,Open,2026-09-30,27.5053,27.5053,$10bn-100bn,No,No,,135
+34444,Customers Bank,PA,Malvern,Open,2026-09-30,27.3961,27.3961,$10bn-100bn,No,No,,136
+9609,Colonial Bank,AL,Montgomery,Failed,2009-06-30,25.4551,27.3022,$10bn-100bn,No,No,2009-08-14,137
+58912,Indymac Federal Bank FSB,CA,Pasadena,Merged or closed,2008-12-31,23.4779,26.5610,$10bn-100bn,No,No,,138
 13675,Firstmerit Bank N.A.,OH,Akron,Merged or closed,2016-06-30,26.1553,26.1553,$10bn-100bn,No,No,,139
 58729,JPMorgan B & T Co. N.A.,CA,San Francisco,Merged or closed,2015-06-30,15.5746,25.9730,$10bn-100bn,No,No,,140
-27389,Wells Fargo N.B. West,NV,Las Vegas,Open,2026-06-30,8.7697,25.8554,$1bn-10bn,No,No,,141
-57485,"Goldman Sachs Bank USA (Salt Lake City, UT)",UT,Salt Lake City,Merged or closed,2008-09-30,21.6303,25.7268,$10bn-100bn,No,No,,142
-35055,Metlife Bank National Association,NJ,Convent Station,Merged or closed,2013-06-30,0.6869,25.6674,Under $1bn,No,No,,143
-12010,Provident Bank,NJ,Jersey City,Open,2026-06-30,25.6506,25.6506,$10bn-100bn,No,No,,144
-17985,First Hawaiian Bank,HI,Honolulu,Open,2026-06-30,23.6485,25.5484,$10bn-100bn,No,No,,145
-58303,Ameriprise Bank FSB,MN,Minneapolis,Open,2026-06-30,25.4809,25.5141,$10bn-100bn,No,No,,146
-9712,Rockland Trust Co.,MA,Rockland,Open,2026-06-30,24.9688,24.9933,$10bn-100bn,No,No,,147
-18053,Bank Of Hawaii,HI,Honolulu,Open,2026-06-30,23.8084,24.9185,$10bn-100bn,No,No,,148
-18503,Cathay Bank,CA,Los Angeles,Open,2026-06-30,24.6410,24.6410,$10bn-100bn,No,No,,149
-11241,Centennial Bank,AR,Conway,Open,2026-06-30,24.5517,24.5517,$10bn-100bn,No,No,,150
-58457,Tristate Capital Bank,PA,Pittsburgh,Open,2026-06-30,24.2583,24.2583,$10bn-100bn,No,No,,151
+27389,Wells Fargo N.B. West,NV,Las Vegas,Open,2026-09-30,8.6410,25.8554,$1bn-10bn,No,No,,141
+12010,Provident Bank,NJ,Jersey City,Open,2026-09-30,25.8120,25.8120,$10bn-100bn,No,No,,142
+57485,"Goldman Sachs Bank USA (Salt Lake City, UT)",UT,Salt Lake City,Merged or closed,2008-09-30,21.6303,25.7268,$10bn-100bn,No,No,,143
+35055,Metlife Bank National Association,NJ,Convent Station,Merged or closed,2013-06-30,0.6869,25.6674,Under $1bn,No,No,,144
+18503,Cathay Bank,CA,Los Angeles,Open,2026-09-30,25.5606,25.5606,$10bn-100bn,No,No,,145
+17985,First Hawaiian Bank,HI,Honolulu,Open,2026-09-30,23.7670,25.5484,$10bn-100bn,No,No,,146
+58303,Ameriprise Bank FSB,MN,Minneapolis,Open,2026-09-30,24.6912,25.5141,$10bn-100bn,No,No,,147
+9712,Rockland Trust Co.,MA,Rockland,Open,2026-09-30,25.0082,25.0082,$10bn-100bn,No,No,,148
+18053,Bank Of Hawaii,HI,Honolulu,Open,2026-09-30,23.7851,24.9185,$10bn-100bn,No,No,,149
+58457,Tristate Capital Bank,PA,Pittsburgh,Open,2026-09-30,24.8271,24.8271,$10bn-100bn,No,No,,150
+11241,Centennial Bank,AR,Conway,Open,2026-09-30,23.9821,24.5517,$10bn-100bn,No,No,,151
 33778,Ge Capital Bank,UT,Salt Lake City,Merged or closed,2016-03-31,21.0796,23.9052,$10bn-100bn,No,No,,152
-17798,Beacon Bank & Trust,MA,Boston,Open,2026-06-30,22.2015,23.1816,$10bn-100bn,No,No,,153
-28359,Oceanfirst Bank N.A.,NJ,Toms River,Open,2026-06-30,23.1728,23.1728,$10bn-100bn,No,No,,154
-57311,Stifel Bank & Trust,MO,Saint Louis,Open,2026-06-30,19.6200,22.8620,$10bn-100bn,No,No,,155
-1768,Mechanics Bank,CA,Walnut Creek,Open,2026-06-30,21.2452,22.7126,$10bn-100bn,No,No,,156
-6600,"First Financial Bank (Cincinnati, OH)",OH,Cincinnati,Open,2026-06-30,22.3513,22.6867,$10bn-100bn,No,No,,157
-35095,Townebank,VA,Portsmouth,Open,2026-06-30,22.6170,22.6170,$10bn-100bn,No,No,,158
-17838,Wilmington Svg Fund Society,DE,Wilmington,Open,2026-06-30,22.5654,22.5654,$10bn-100bn,No,No,,159
+28359,Oceanfirst Bank N.A.,NJ,Toms River,Open,2026-09-30,23.2766,23.2766,$10bn-100bn,No,No,,153
+17798,Beacon Bank & Trust,MA,Boston,Open,2026-09-30,21.8339,23.1816,$10bn-100bn,No,No,,154
+57311,Stifel Bank & Trust,MO,Saint Louis,Open,2026-09-30,18.7730,22.8620,$10bn-100bn,No,No,,155
+1768,Mechanics Bank,CA,Walnut Creek,Open,2026-09-30,20.9574,22.7126,$10bn-100bn,No,No,,156
+6600,"First Financial Bank (Cincinnati, OH)",OH,Cincinnati,Open,2026-09-30,22.2205,22.6867,$10bn-100bn,No,No,,157
+35095,Townebank,VA,Portsmouth,Open,2026-09-30,22.1827,22.6170,$10bn-100bn,No,No,,158
+17838,Wilmington Svg Fund Society,DE,Wilmington,Open,2026-09-30,22.0195,22.5654,$10bn-100bn,No,No,,159
 1003,Chemical Bank,MI,Detroit,Merged or closed,2019-06-30,22.4602,22.4602,$10bn-100bn,No,No,,160
-29805,Astoria Bank,NY,Long Island City,Merged or closed,2017-09-30,13.8829,22.1359,$10bn-100bn,No,No,,161
-35453,Bank Of America Oregon N.A.,OR,Portland,Merged or closed,2013-03-31,10.4190,22.0222,$10bn-100bn,No,No,,162
-32172,Pacific Premier Bank N.A.,CA,Irvine,Merged or closed,2025-06-30,17.7840,21.9982,$10bn-100bn,No,No,,163
-35575,Cit Bank,UT,Salt Lake City,Merged or closed,2015-06-30,21.9033,21.9033,$10bn-100bn,No,No,,164
-3709,First Midwest Bank,IL,Chicago,Merged or closed,2021-12-31,21.6290,21.6290,$10bn-100bn,No,No,,165
-57408,Optum Bank Inc,UT,Draper,Open,2026-06-30,21.4300,21.4300,$10bn-100bn,No,No,,166
-30387,Firstbank Puerto Rico,PR,Santurce,Open,2026-06-30,19.2221,21.3611,$10bn-100bn,No,No,,167
-131,Seacoast National Bank,FL,Stuart,Open,2026-06-30,21.3359,21.3359,$10bn-100bn,No,No,,168
-4365,First Merchants Bank,IN,Muncie,Open,2026-06-30,21.3205,21.3205,$10bn-100bn,No,No,,169
+57408,Optum Bank Inc,UT,Draper,Open,2026-09-30,22.3800,22.3800,$10bn-100bn,No,No,,161
+29805,Astoria Bank,NY,Long Island City,Merged or closed,2017-09-30,13.8829,22.1359,$10bn-100bn,No,No,,162
+35453,Bank Of America Oregon N.A.,OR,Portland,Merged or closed,2013-03-31,10.4190,22.0222,$10bn-100bn,No,No,,163
+32172,Pacific Premier Bank N.A.,CA,Irvine,Merged or closed,2025-06-30,17.7840,21.9982,$10bn-100bn,No,No,,164
+35575,Cit Bank,UT,Salt Lake City,Merged or closed,2015-06-30,21.9033,21.9033,$10bn-100bn,No,No,,165
+3709,First Midwest Bank,IL,Chicago,Merged or closed,2021-12-31,21.6290,21.6290,$10bn-100bn,No,No,,166
+30387,Firstbank Puerto Rico,PR,Santurce,Open,2026-09-30,19.2312,21.3611,$10bn-100bn,No,No,,167
+131,Seacoast National Bank,FL,Stuart,Open,2026-09-30,21.1645,21.3359,$10bn-100bn,No,No,,168
+4365,First Merchants Bank,IN,Muncie,Open,2026-09-30,21.0294,21.3205,$10bn-100bn,No,No,,169
 18708,Citicorp Trust Bank FSB,DE,Wilmington,Merged or closed,2011-12-31,11.8181,21.2701,$10bn-100bn,No,No,,170
-21716,Citizens Business Bank N.A.,CA,Ontario,Open,2026-06-30,21.1825,21.1825,$10bn-100bn,No,No,,171
-8056,Merchants Bank Of Indiana,IN,Carmel,Open,2026-06-30,21.1708,21.1708,$10bn-100bn,No,No,,172
+21716,Citizens Business Bank N.A.,CA,Ontario,Open,2026-09-30,20.5222,21.1825,$10bn-100bn,No,No,,171
+8056,Merchants Bank Of Indiana,IN,Carmel,Open,2026-09-30,20.8269,21.1708,$10bn-100bn,No,No,,172
 33826,Columbia State Bank,WA,Tacoma,Merged or closed,2022-12-31,20.2590,20.9524,$10bn-100bn,No,No,,173
-12633,Central Trust Bank,MO,Jefferson City,Open,2026-06-30,20.3078,20.7997,$10bn-100bn,No,No,,174
+12633,Central Trust Bank,MO,Jefferson City,Open,2026-09-30,20.2350,20.7997,$10bn-100bn,No,No,,174
 30890,Aurora Bank FSB,CO,Littleton,Merged or closed,2013-03-31,0.3136,20.5984,Under $1bn,No,No,,175
-26610,Bank Of Hope,CA,Los Angeles,Open,2026-06-30,18.9871,20.5636,$10bn-100bn,No,No,,176
+26610,Bank Of Hope,CA,Los Angeles,Open,2026-09-30,19.1850,20.5636,$10bn-100bn,No,No,,176
 3628,Mb Financial Bank N.A.,IL,Chicago,Merged or closed,2019-03-31,19.6040,20.1413,$10bn-100bn,No,No,,177
-16068,Apple Bank,NY,New York,Open,2026-06-30,19.8872,19.8872,$10bn-100bn,No,No,,178
+16068,Apple Bank,NY,New York,Open,2026-09-30,19.9611,19.9611,$10bn-100bn,No,No,,178
 4999,Cadence Bank N A,GA,Atlanta,Merged or closed,2021-09-30,19.7359,19.7359,$10bn-100bn,No,No,,179
 58656,Scottrade Bank,MO,Saint Louis,Merged or closed,2017-06-30,17.0081,19.7232,$10bn-100bn,No,No,,180
 58458,Htlf Bank,CO,Denver,Merged or closed,2024-12-31,17.2040,19.3350,$10bn-100bn,No,No,,181
-13718,Wells Fargo Trust Co. N.A.,UT,Ogden,Open,2026-06-30,1.3302,19.2580,$1bn-10bn,No,No,,182
-4988,Trustmark Bank,MS,Jackson,Open,2026-06-30,19.1903,19.1903,$10bn-100bn,No,No,,183
+13718,Wells Fargo Trust Co. N.A.,UT,Ogden,Open,2026-09-30,1.3375,19.2580,$1bn-10bn,No,No,,182
+4988,Trustmark Bank,MS,Jackson,Open,2026-09-30,19.1062,19.1903,$10bn-100bn,No,No,,183
 3076,Independent Bank,TX,Mckinney,Merged or closed,2024-12-31,17.5353,19.0297,$10bn-100bn,No,No,,184
-16450,Busey Bank,IL,Champaign,Open,2026-06-30,18.1470,18.8664,$10bn-100bn,No,No,,185
-57993,Servisfirst Bank,AL,Birmingham,Open,2026-06-30,18.3441,18.6358,$10bn-100bn,No,No,,186
+16450,Busey Bank,IL,Champaign,Open,2026-09-30,18.5148,18.8664,$10bn-100bn,No,No,,185
+57993,Servisfirst Bank,AL,Birmingham,Open,2026-09-30,18.3173,18.6358,$10bn-100bn,No,No,,186
 7579,Susquehanna Bank,PA,Lititz,Merged or closed,2015-06-30,18.5227,18.5592,$10bn-100bn,No,No,,187
 32324,Chevy Chase Bank FSB,VA,Mclean,Merged or closed,2009-06-30,18.4936,18.4936,$10bn-100bn,No,No,,188
 34617,State Farm Bank FSB,IL,Bloomington,Merged or closed,2020-12-31,0.7173,18.2521,Under $1bn,No,No,,189
-29776,Amtrust Bank,OH,Cleveland,Failed,2009-09-30,11.4390,18.1453,$10bn-100bn,No,No,2009-12-04,190
-30012,Third Fs & La Of Cleveland,OH,Cleveland,Open,2026-06-30,18.0627,18.0627,$10bn-100bn,No,No,,191
-31027,Westernbank Puerto Rico,PR,Mayaguez,Failed,2010-03-31,10.7973,17.9630,$10bn-100bn,No,No,2010-04-30,192
-34191,Capital One FSB,VA,Mclean,Merged or closed,2007-06-30,17.4871,17.4871,$10bn-100bn,No,No,,193
-6989,Community Bank National Association,NY,Canton,Open,2026-06-30,17.4480,17.4480,$10bn-100bn,No,No,,194
-5982,Sky Bank,OH,Salineville,Merged or closed,2007-06-30,16.6098,17.4307,$10bn-100bn,No,No,,195
-27237,Enterprise Bank & Trust,MO,Clayton,Open,2026-06-30,17.3571,17.3571,$10bn-100bn,No,No,,196
-28178,Northwest Bank,PA,Warren,Open,2026-06-30,17.2060,17.2060,$10bn-100bn,No,No,,197
-20072,Investors Bank & Trust Co.,MA,Boston,Merged or closed,2007-06-30,17.0557,17.0557,$10bn-100bn,No,No,,198
-28489,Banner Bank,WA,Walla Walla,Open,2026-06-30,16.5862,16.7985,$10bn-100bn,No,No,,199
-57542,Toyota Financial Sb,NV,Henderson,Open,2026-06-30,16.7863,16.7863,$10bn-100bn,No,No,,200
-8663,"Firstbank (Nashville, TN)",TN,Nashville,Open,2026-06-30,16.7602,16.7602,$10bn-100bn,No,No,,201
-32618,Guaranty Bank,TX,Austin,Failed,2009-06-30,13.4644,16.6740,$10bn-100bn,No,No,2009-08-21,202
-13425,South State Bank,SC,Columbia,Merged or closed,2020-03-31,16.6385,16.6385,$10bn-100bn,No,No,,203
-4239,First United Bank & Trust Co.,OK,Durant,Open,2026-06-30,16.5942,16.5942,$10bn-100bn,No,No,,204
-12923,Bremer Bank National Association,MN,Saint Paul,Merged or closed,2025-03-31,16.4141,16.4992,$10bn-100bn,No,No,,205
-34351,Usaa Savings Bank,NV,Las Vegas,Merged or closed,2024-03-31,2.6241,16.2923,$1bn-10bn,No,No,,206
-24185,Northern Trust National Association,FL,Miami,Merged or closed,2011-09-30,16.1039,16.1039,$10bn-100bn,No,No,,207
-7230,Nbt Bank National Association,NY,Norwich,Open,2026-06-30,16.0917,16.0917,$10bn-100bn,No,No,,208
-27330,Silvergate Bank,CA,La Jolla,Merged or closed,2024-03-31,0.2572,16.0048,Under $1bn,No,No,,209
-29209,Nexbank,TX,Dallas,Open,2026-06-30,14.1594,15.9954,$10bn-100bn,No,No,,210
-58665,Live Oak Banking Co.,NC,Wilmington,Open,2026-06-30,15.9599,15.9599,$10bn-100bn,No,No,,211
-59108,Charles Schwab Trust Bank,TX,Westlake,Open,2026-06-30,10.5090,15.9410,$10bn-100bn,No,No,,212
-32961,Blackrock Instl Trust Co. N.A.,CA,San Francisco,Open,2026-06-30,4.7503,15.7857,$1bn-10bn,No,No,,213
-26876,Safra N.B. Of New York,NY,New York,Open,2026-06-30,15.6921,15.6921,$10bn-100bn,No,No,,214
-4767,Sunflower Bank National Association,TX,Dallas,Open,2026-06-30,15.6539,15.6539,$10bn-100bn,No,No,,215
-57038,Nicolet National Bank,WI,Green Bay,Open,2026-06-30,15.3907,15.5483,$10bn-100bn,No,No,,216
-23364,Rabobank National Association,CA,Roseville,Merged or closed,2019-06-30,13.1899,15.5320,$10bn-100bn,No,No,,217
-3066,"First Financial Bank (Abilene, TX)",TX,Abilene,Open,2026-06-30,15.2341,15.3816,$10bn-100bn,No,No,,218
-6976,Dime Commercial Bank,NY,Hauppauge,Open,2026-06-30,15.0335,15.3324,$10bn-100bn,No,No,,219
-30968,Downey Savings & Loan Association Fa,CA,Newport Beach,Failed,2008-09-30,12.7794,15.2376,$10bn-100bn,No,No,2008-11-21,220
-19581,Bell Bank,ND,Fargo,Open,2026-06-30,15.1827,15.1827,$10bn-100bn,No,No,,221
-32247,Bankunited FSB,FL,Coral Gables,Failed,2009-03-31,13.1115,15.1132,$10bn-100bn,No,No,2009-05-21,222
-34967,Popular Bank,NY,New York,Open,2026-06-30,15.0328,15.0611,$10bn-100bn,No,No,,223
-27499,Comenity Bank,DE,Wilmington,Open,2026-06-30,7.3710,15.0526,$1bn-10bn,No,No,,224
-17491,Plainscapital Bank,TX,University Park,Open,2026-06-30,12.6848,15.0279,$10bn-100bn,No,No,,225
-57570,Comenity Capital Bank,UT,Draper,Open,2026-06-30,13.8590,14.8905,$10bn-100bn,No,No,,226
-33029,Whitney Bank,LA,New Orleans,Merged or closed,2013-12-31,13.0165,14.8823,$10bn-100bn,No,No,,227
-57358,Stifel Bank,MO,Saint Louis,Open,2026-06-30,14.6230,14.6230,$10bn-100bn,No,No,,228
-16954,Citizens Bank Of Ri,RI,Providence,Merged or closed,2007-06-30,14.4858,14.6047,$10bn-100bn,No,No,,229
-19977,Israel Discount Bank Of NY,NY,New York,Open,2026-06-30,14.3940,14.4302,$10bn-100bn,No,No,,230
-57919,Connectone Bank,NJ,Englewood Cliffs,Open,2026-06-30,14.4024,14.4024,$10bn-100bn,No,No,,231
-4865,Sandy Spring Bank,MD,Olney,Merged or closed,2025-03-31,13.7655,14.3789,$10bn-100bn,No,No,,232
-58410,Cross River Bank,NJ,Fort Lee,Open,2026-06-30,8.5278,14.3231,$1bn-10bn,No,No,,233
-26849,Carolina First Bank,SC,Greenville,Merged or closed,2010-06-30,11.5775,14.0677,$10bn-100bn,No,No,,234
-24107,Amegy Bank National Association,TX,Houston,Merged or closed,2015-09-30,13.8661,13.8881,$10bn-100bn,No,No,,235
-35141,Bmw Bank Of North America,UT,Salt Lake City,Open,2026-06-30,13.7958,13.7958,$10bn-100bn,No,No,,236
-58647,First Foundation Bank,CA,Irvine,Merged or closed,2026-03-31,11.3435,13.6845,$10bn-100bn,No,No,,237
-23621,Berkshire Bank,MA,Pittsfield,Merged or closed,2025-06-30,12.0277,13.6263,$10bn-100bn,No,No,,238
-12054,Emigrant Bank,NY,New York,Merged or closed,2023-09-30,6.4127,13.4938,$1bn-10bn,No,No,,239
-32469,United Commercial Bank,CA,San Francisco,Failed,2009-09-30,10.8953,13.4761,$10bn-100bn,No,No,2009-11-06,240
-15289,Great Western Bank,SD,Sioux Falls,Merged or closed,2021-12-31,13.3393,13.3393,$10bn-100bn,No,No,,241
-25653,Fremont Investment & Loan,CA,Brea,Merged or closed,2008-06-30,5.6573,13.1869,$1bn-10bn,No,No,,242
-34061,United States Trust Co. N.A.,NY,New York,Merged or closed,2007-12-31,13.1492,13.1492,$10bn-100bn,No,No,,243
-15019,"First Bank (Southern Pines, NC)",NC,Southern Pines,Open,2026-06-30,13.0322,13.0322,$10bn-100bn,No,No,,244
-57665,Veritex Community Bank,TX,Dallas,Merged or closed,2025-09-30,12.7149,12.9931,$10bn-100bn,No,No,,245
-6653,Park National Bank,OH,Newark,Open,2026-06-30,12.6086,12.9261,$10bn-100bn,No,No,,246
-26665,"First Republic Bank (Las Vegas, NV)",NV,Las Vegas,Merged or closed,2007-06-30,12.8963,12.8963,$10bn-100bn,No,No,,247
-27476,Bancfirst,OK,Oklahoma City,Open,2026-06-30,12.8047,12.8047,$10bn-100bn,No,No,,248
-32245,Dollar Bank FSB,PA,Pittsburgh,Open,2026-06-30,12.6963,12.6963,$10bn-100bn,No,No,,249
-59052,Nbh Bank,CO,Greenwood Villag,Open,2026-06-30,12.5371,12.5645,$10bn-100bn,No,No,,250
-986,Citizens Bank,MI,Flint,Merged or closed,2013-03-31,9.3094,12.5389,$1bn-10bn,No,No,,251
-32551,Happen Bank National Association,UT,Lehi,Open,2026-06-30,12.4768,12.4768,$10bn-100bn,No,No,,252
-1225,Farmers & Merchants Bk Long Be,CA,Long Beach,Open,2026-06-30,11.7701,12.4642,$10bn-100bn,No,No,,253
-58991,Florida Community Bank N.A.,FL,Weston,Merged or closed,2018-12-31,12.4139,12.4139,$10bn-100bn,No,No,,254
-31469,Oriental Bank,PR,San Juan,Open,2026-06-30,12.0433,12.3848,$10bn-100bn,No,No,,255
-18538,Whitney National Bank,LA,New Orleans,Merged or closed,2011-03-31,11.4776,12.3683,$10bn-100bn,No,No,,256
-7468,First Commonwealth Bank,PA,Indiana,Open,2026-06-30,12.1750,12.3115,$10bn-100bn,No,No,,257
-32158,Sterling Savings Bank,WA,Spokane,Merged or closed,2014-03-31,10.2142,12.2644,$10bn-100bn,No,No,,258
-28834,"Columbia Bank (Fair Lawn, NJ)",NJ,Fair Lawn,Open,2026-06-30,12.1663,12.1663,$10bn-100bn,No,No,,259
-34069,Wilmington Trust N.A.,DE,Wilmington,Open,2026-06-30,0.7721,11.9906,Under $1bn,No,No,,260
+30012,Third Fs & La Of Cleveland,OH,Cleveland,Open,2026-09-30,18.1785,18.1785,$10bn-100bn,No,No,,190
+29776,Amtrust Bank,OH,Cleveland,Failed,2009-09-30,11.4390,18.1453,$10bn-100bn,No,No,2009-12-04,191
+28489,Banner Bank,WA,Walla Walla,Open,2026-09-30,18.0767,18.0767,$10bn-100bn,No,No,,192
+31027,Westernbank Puerto Rico,PR,Mayaguez,Failed,2010-03-31,10.7973,17.9630,$10bn-100bn,No,No,2010-04-30,193
+57542,Toyota Financial Sb,NV,Henderson,Open,2026-09-30,17.9568,17.9568,$10bn-100bn,No,No,,194
+27237,Enterprise Bank & Trust,MO,Clayton,Open,2026-09-30,17.7675,17.7675,$10bn-100bn,No,No,,195
+28834,"Columbia Bank (Fair Lawn, NJ)",NJ,Fair Lawn,Open,2026-09-30,17.5591,17.5591,$10bn-100bn,No,No,,196
+34191,Capital One FSB,VA,Mclean,Merged or closed,2007-06-30,17.4871,17.4871,$10bn-100bn,No,No,,197
+6989,Community Bank National Association,NY,Canton,Open,2026-09-30,17.4709,17.4709,$10bn-100bn,No,No,,198
+5982,Sky Bank,OH,Salineville,Merged or closed,2007-06-30,16.6098,17.4307,$10bn-100bn,No,No,,199
+28178,Northwest Bank,PA,Warren,Open,2026-09-30,17.3122,17.3122,$10bn-100bn,No,No,,200
+8663,"Firstbank (Nashville, TN)",TN,Nashville,Open,2026-09-30,17.0604,17.0604,$10bn-100bn,No,No,,201
+20072,Investors Bank & Trust Co.,MA,Boston,Merged or closed,2007-06-30,17.0557,17.0557,$10bn-100bn,No,No,,202
+58665,Live Oak Banking Co.,NC,Wilmington,Open,2026-09-30,16.8854,16.8854,$10bn-100bn,No,No,,203
+32618,Guaranty Bank,TX,Austin,Failed,2009-06-30,13.4644,16.6740,$10bn-100bn,No,No,2009-08-21,204
+13425,South State Bank,SC,Columbia,Merged or closed,2020-03-31,16.6385,16.6385,$10bn-100bn,No,No,,205
+4239,First United Bank & Trust Co.,OK,Durant,Open,2026-09-30,16.5359,16.5942,$10bn-100bn,No,No,,206
+57358,Stifel Bank,MO,Saint Louis,Open,2026-09-30,16.5205,16.5205,$10bn-100bn,No,No,,207
+12923,Bremer Bank National Association,MN,Saint Paul,Merged or closed,2025-03-31,16.4141,16.4992,$10bn-100bn,No,No,,208
+34351,Usaa Savings Bank,NV,Las Vegas,Merged or closed,2024-03-31,2.6241,16.2923,$1bn-10bn,No,No,,209
+7230,Nbt Bank National Association,NY,Norwich,Open,2026-09-30,16.2651,16.2651,$10bn-100bn,No,No,,210
+24185,Northern Trust National Association,FL,Miami,Merged or closed,2011-09-30,16.1039,16.1039,$10bn-100bn,No,No,,211
+27330,Silvergate Bank,CA,La Jolla,Merged or closed,2024-03-31,0.2572,16.0048,Under $1bn,No,No,,212
+29209,Nexbank,TX,Dallas,Open,2026-09-30,13.9738,15.9954,$10bn-100bn,No,No,,213
+59108,Charles Schwab Trust Bank,TX,Westlake,Open,2026-09-30,10.3435,15.9410,$10bn-100bn,No,No,,214
+32961,Blackrock Instl Trust Co. N.A.,CA,San Francisco,Open,2026-09-30,4.6945,15.7857,$1bn-10bn,No,No,,215
+26876,Safra N.B. Of New York,NY,New York,Open,2026-09-30,13.5333,15.6921,$10bn-100bn,No,No,,216
+4767,Sunflower Bank National Association,TX,Dallas,Open,2026-09-30,15.2223,15.6539,$10bn-100bn,No,No,,217
+57038,Nicolet National Bank,WI,Green Bay,Open,2026-09-30,15.0457,15.5483,$10bn-100bn,No,No,,218
+6976,Dime Commercial Bank,NY,Hauppauge,Open,2026-09-30,15.5375,15.5375,$10bn-100bn,No,No,,219
+23364,Rabobank National Association,CA,Roseville,Merged or closed,2019-06-30,13.1899,15.5320,$10bn-100bn,No,No,,220
+3066,"First Financial Bank (Abilene, TX)",TX,Abilene,Open,2026-09-30,15.0763,15.3816,$10bn-100bn,No,No,,221
+19581,Bell Bank,ND,Fargo,Open,2026-09-30,15.2795,15.2795,$10bn-100bn,No,No,,222
+30968,Downey Savings & Loan Association Fa,CA,Newport Beach,Failed,2008-09-30,12.7794,15.2376,$10bn-100bn,No,No,2008-11-21,223
+34967,Popular Bank,NY,New York,Open,2026-09-30,15.1445,15.1445,$10bn-100bn,No,No,,224
+32247,Bankunited FSB,FL,Coral Gables,Failed,2009-03-31,13.1115,15.1132,$10bn-100bn,No,No,2009-05-21,225
+27499,Comenity Bank,DE,Wilmington,Open,2026-09-30,7.6180,15.0526,$1bn-10bn,No,No,,226
+17491,Plainscapital Bank,TX,University Park,Open,2026-09-30,12.8711,15.0279,$10bn-100bn,No,No,,227
+57570,Comenity Capital Bank,UT,Draper,Open,2026-09-30,14.4527,14.8905,$10bn-100bn,No,No,,228
+33029,Whitney Bank,LA,New Orleans,Merged or closed,2013-12-31,13.0165,14.8823,$10bn-100bn,No,No,,229
+57919,Connectone Bank,NJ,Englewood Cliffs,Open,2026-09-30,14.7666,14.7666,$10bn-100bn,No,No,,230
+16954,Citizens Bank Of Ri,RI,Providence,Merged or closed,2007-06-30,14.4858,14.6047,$10bn-100bn,No,No,,231
+35141,Bmw Bank Of North America,UT,Salt Lake City,Open,2026-09-30,14.5825,14.5825,$10bn-100bn,No,No,,232
+19977,Israel Discount Bank Of NY,NY,New York,Open,2026-09-30,14.5398,14.5398,$10bn-100bn,No,No,,233
+4865,Sandy Spring Bank,MD,Olney,Merged or closed,2025-03-31,13.7655,14.3789,$10bn-100bn,No,No,,234
+58410,Cross River Bank,NJ,Fort Lee,Open,2026-09-30,9.0148,14.3231,$1bn-10bn,No,No,,235
+26849,Carolina First Bank,SC,Greenville,Merged or closed,2010-06-30,11.5775,14.0677,$10bn-100bn,No,No,,236
+24107,Amegy Bank National Association,TX,Houston,Merged or closed,2015-09-30,13.8661,13.8881,$10bn-100bn,No,No,,237
+58647,First Foundation Bank,CA,Irvine,Merged or closed,2026-03-31,11.3435,13.6845,$10bn-100bn,No,No,,238
+23621,Berkshire Bank,MA,Pittsfield,Merged or closed,2025-06-30,12.0277,13.6263,$10bn-100bn,No,No,,239
+12054,Emigrant Bank,NY,New York,Merged or closed,2023-09-30,6.4127,13.4938,$1bn-10bn,No,No,,240
+32469,United Commercial Bank,CA,San Francisco,Failed,2009-09-30,10.8953,13.4761,$10bn-100bn,No,No,2009-11-06,241
+15289,Great Western Bank,SD,Sioux Falls,Merged or closed,2021-12-31,13.3393,13.3393,$10bn-100bn,No,No,,242
+32551,Happen Bank National Association,UT,Lehi,Open,2026-09-30,13.2253,13.2253,$10bn-100bn,No,No,,243
+25653,Fremont Investment & Loan,CA,Brea,Merged or closed,2008-06-30,5.6573,13.1869,$1bn-10bn,No,No,,244
+34061,United States Trust Co. N.A.,NY,New York,Merged or closed,2007-12-31,13.1492,13.1492,$10bn-100bn,No,No,,245
+15019,"First Bank (Southern Pines, NC)",NC,Southern Pines,Open,2026-09-30,13.1419,13.1419,$10bn-100bn,No,No,,246
+57665,Veritex Community Bank,TX,Dallas,Merged or closed,2025-09-30,12.7149,12.9931,$10bn-100bn,No,No,,247
+6653,Park National Bank,OH,Newark,Open,2026-09-30,12.5971,12.9261,$10bn-100bn,No,No,,248
+26665,"First Republic Bank (Las Vegas, NV)",NV,Las Vegas,Merged or closed,2007-06-30,12.8963,12.8963,$10bn-100bn,No,No,,249
+27476,Bancfirst,OK,Oklahoma City,Open,2026-09-30,12.7322,12.8047,$10bn-100bn,No,No,,250
+32245,Dollar Bank FSB,PA,Pittsburgh,Open,2026-09-30,12.6963,12.6963,$10bn-100bn,No,No,,251
+59052,Nbh Bank,CO,Greenwood Villag,Open,2026-09-30,12.6792,12.6792,$10bn-100bn,No,No,,252
+986,Citizens Bank,MI,Flint,Merged or closed,2013-03-31,9.3094,12.5389,$1bn-10bn,No,No,,253
+1225,Farmers & Merchants Bk Long Be,CA,Long Beach,Open,2026-09-30,11.3047,12.4642,$10bn-100bn,No,No,,254
+58991,Florida Community Bank N.A.,FL,Weston,Merged or closed,2018-12-31,12.4139,12.4139,$10bn-100bn,No,No,,255
+31469,Oriental Bank,PR,San Juan,Open,2026-09-30,12.0433,12.3848,$10bn-100bn,No,No,,256
+18538,Whitney National Bank,LA,New Orleans,Merged or closed,2011-03-31,11.4776,12.3683,$10bn-100bn,No,No,,257
+7468,First Commonwealth Bank,PA,Indiana,Open,2026-09-30,12.1634,12.3115,$10bn-100bn,No,No,,258
+32158,Sterling Savings Bank,WA,Spokane,Merged or closed,2014-03-31,10.2142,12.2644,$10bn-100bn,No,No,,259
+34069,Wilmington Trust N.A.,DE,Wilmington,Open,2026-09-30,0.7877,11.9906,Under $1bn,No,No,,260
 20852,California Bank & Trust,CA,San Diego,Merged or closed,2015-09-30,11.9604,11.9604,$10bn-100bn,No,No,,261
-22295,Mellon Trust Of New England N.A.,MA,Boston,Merged or closed,2008-06-30,11.8659,11.8659,$10bn-100bn,No,No,,262
-34742,Eaglebank,MD,Bethesda,Open,2026-06-30,9.6180,11.7991,$1bn-10bn,No,No,,263
-28671,Midamerica Bank FSB,IL,Clarendon Hills,Merged or closed,2007-12-31,11.3582,11.4854,$10bn-100bn,No,No,,264
-1281,Washington Trust Bank,WA,Spokane,Open,2026-06-30,10.5364,11.4358,$10bn-100bn,No,No,,265
-35498,Banc Of California N.A.,CA,Santa Ana,Merged or closed,2023-09-30,9.2389,11.1830,$1bn-10bn,No,No,,266
-19953,Lakeland Bank,NJ,Newfoundland,Merged or closed,2024-03-31,10.9618,11.1686,$10bn-100bn,No,No,,267
-57529,Capmark Bank,UT,Midvale,Merged or closed,2013-09-30,0.1205,11.1225,Under $1bn,No,No,,268
-19629,International Bk Of Com,TX,Laredo,Open,2026-06-30,10.1947,11.0533,$10bn-100bn,No,No,,269
-90544,Depository Trust Co.,NY,New York,Open,2026-06-30,10.9980,10.9980,$10bn-100bn,No,No,,270
-11578,Burke & Herbert Bank & Trust Co.,VA,Alexandria,Open,2026-06-30,10.9843,10.9843,$10bn-100bn,No,No,,271
-58629,Stellar Bank,TX,Houston,Open,2026-06-30,10.4049,10.9050,$10bn-100bn,No,No,,272
-12229,"First Bank (St. Louis, MO)",MO,St. Louis,Open,2026-06-30,6.6550,10.8690,$1bn-10bn,No,No,,273
-34697,Wex Bank,UT,Sandy,Open,2026-06-30,10.7086,10.7086,$10bn-100bn,No,No,,274
-680,Wilmington Trust Co.,DE,Wilmington,Merged or closed,2011-06-30,1.1506,10.6945,$1bn-10bn,No,No,,275
-24811,Boston Private Bank & Trust Co.,MA,Boston,Merged or closed,2021-06-30,10.2427,10.5104,$10bn-100bn,No,No,,276
-58006,Legacytexas Bank,TX,Plano,Merged or closed,2019-09-30,10.4693,10.4693,$10bn-100bn,No,No,,277
-12854,Centier Bank,IN,Whiting,Open,2026-06-30,10.4117,10.4117,$10bn-100bn,No,No,,278
-22953,Amerant Bank National Association,FL,Coral Gables,Open,2026-06-30,10.2744,10.3870,$10bn-100bn,No,No,,279
-14531,Amarillo National Bank,TX,Amarillo,Open,2026-06-30,10.3805,10.3805,$10bn-100bn,No,No,,280
-258,Stock Yards Bank & Trust Co.,KY,Louisville,Open,2026-06-30,10.3603,10.3603,$10bn-100bn,No,No,,281
-27981,Capitol Federal Savings Bank,KS,Topeka,Open,2026-06-30,9.6773,10.3089,$1bn-10bn,No,No,,282
-12614,Origin Bank,LA,Choudrant,Open,2026-06-30,10.1780,10.3020,$10bn-100bn,No,No,,283
-59049,Capital Bank Corp,NC,Raleigh,Merged or closed,2017-09-30,10.1405,10.1405,$10bn-100bn,No,No,,284
-21943,Tri Counties Bank,CA,Chico,Open,2026-06-30,9.9291,10.1170,$1bn-10bn,No,No,,285
-6214,Citizens Bank New Hampshire,NH,Manchester,Merged or closed,2007-06-30,10.0776,10.0776,$10bn-100bn,No,No,,286
-20626,National Bank Of Arizona,AZ,Tucson,Merged or closed,2015-09-30,5.0187,5.5234,$1bn-10bn,No,Yes,,287
-27508,First N.B. Of Arizona,AZ,Scottsdale,Merged or closed,2008-03-31,2.8361,3.1234,$1bn-10bn,No,Yes,,288
-22644,Meridian Bank National Association,AZ,Phoenix,Merged or closed,2015-03-31,0.7447,2.5057,Under $1bn,No,Yes,,289
-57620,Arizona Bank & Trust,AZ,Phoenix,Merged or closed,2022-09-30,1.9776,1.9776,$1bn-10bn,No,Yes,,290
-57197,Bnc National Bank,AZ,Glendale,Open,2026-06-30,1.0451,1.2257,$1bn-10bn,No,Yes,,291
-29087,Southwest Heritage Bank,AZ,Scottsdale,Open,2026-06-30,0.8928,0.9754,Under $1bn,No,Yes,,292
-24960,Harris Bank National Association,AZ,Scottsdale,Merged or closed,2011-06-30,0.6475,0.6848,Under $1bn,No,Yes,,293
-33508,State Bank Of Arizona,AZ,Lake Havasu City,Merged or closed,2019-12-31,0.6776,0.6785,Under $1bn,No,Yes,,294
-57298,1St Bank Yuma,AZ,Yuma,Merged or closed,2025-09-30,0.5534,0.6237,Under $1bn,No,Yes,,295
-58405,Goldwater Bank N A,AZ,Phoenix,Open,2026-06-30,0.5519,0.5519,Under $1bn,No,Yes,,296
-57411,Horizon Community Bank,AZ,Lake Havasu City,Merged or closed,2022-09-30,0.5100,0.5516,Under $1bn,No,Yes,,297
-57060,Desert Hills Bank,AZ,Phoenix,Failed,2009-12-31,0.4966,0.5230,Under $1bn,No,Yes,2010-03-26,298
-34707,"Sunrise Bank Of Arizona (Phoenix, AZ) #34707",AZ,Phoenix,Failed,2013-06-30,0.2022,0.4967,Under $1bn,No,Yes,2013-08-23,299
-58402,Metro Phoenix Bank,AZ,Phoenix,Merged or closed,2022-06-30,0.3990,0.4528,Under $1bn,No,Yes,,300
-57279,Commerce Bank Of Arizona,AZ,Tucson,Merged or closed,2023-12-31,0.4338,0.4338,Under $1bn,No,Yes,,301
-34573,Foothills Bank,AZ,Yuma,Merged or closed,2017-03-31,0.3599,0.3599,Under $1bn,No,Yes,,302
-32582,First Arizona Savings A FSB,AZ,Scottsdale,Failed,2010-09-30,0.2559,0.3541,Under $1bn,No,Yes,2010-10-22,303
-57479,Biltmore Bank Of Arizona,AZ,Phoenix,Merged or closed,2013-12-31,0.2873,0.3539,Under $1bn,No,Yes,,304
-34708,"Bank Of Tucson (Tucson, AZ) #34708",AZ,Tucson,Merged or closed,2013-03-31,0.3191,0.3208,Under $1bn,No,Yes,,305
-34002,Bank Of Arizona N.A.,AZ,Phoenix,Merged or closed,2010-12-31,0.2876,0.3065,Under $1bn,No,Yes,,306
-58271,Republic Bank Of Arizona,AZ,Phoenix,Merged or closed,2025-03-31,0.2843,0.2918,Under $1bn,No,Yes,,307
-57469,Choice Bank,AZ,Scottsdale,Merged or closed,2008-03-31,0.2876,0.2876,Under $1bn,No,Yes,,308
-35463,Copper Star Bank,AZ,Scottsdale,Failed,2010-09-30,0.2040,0.2760,Under $1bn,No,Yes,2010-11-12,309
-58186,"Pinnacle Bank (Scottsdale, AZ)",AZ,Scottsdale,Merged or closed,2019-09-30,0.2692,0.2692,Under $1bn,No,Yes,,310
-57917,Western National Bank,AZ,Phoenix,Failed,2011-09-30,0.1629,0.2588,Under $1bn,No,Yes,2011-12-16,311
-34911,Mesa Bank,AZ,Mesa,Merged or closed,2009-09-30,0.2064,0.2537,Under $1bn,No,Yes,,312
-57820,Legacy Bank,AZ,Scottsdale,Failed,2010-12-31,0.1364,0.2529,Under $1bn,No,Yes,2011-01-07,313
-58678,Gateway Commercial Bank,AZ,Mesa,Open,2026-06-30,0.2314,0.2466,Under $1bn,No,Yes,,314
-34189,"Bank Of Tucson (Tucson, AZ) #34189",AZ,Tucson,Merged or closed,2010-12-31,0.2244,0.2291,Under $1bn,No,Yes,,315
-35547,Canyon Community Bank N.A.,AZ,Tucson,Merged or closed,2023-06-30,0.2040,0.2249,Under $1bn,No,Yes,,316
-57498,Country Bank,AZ,Prescott,Merged or closed,2016-06-30,0.2174,0.2174,Under $1bn,No,Yes,,317
-34431,Stearns Bank Arizona N.A.,AZ,Scottsdale,Merged or closed,2007-09-30,0.1858,0.2143,Under $1bn,No,Yes,,318
-57137,Mission Bank,AZ,Kingman,Open,2026-06-30,0.1851,0.2138,Under $1bn,No,Yes,,319
-58416,Heritage Bank National Association,AZ,Phoenix,Merged or closed,2012-12-31,0.1078,0.2138,Under $1bn,No,Yes,,320
-32218,Bank USA National Association,AZ,Phoenix,Failed,2009-09-30,0.2132,0.2132,Under $1bn,No,Yes,2009-10-30,321
-24445,Western Security Bank,AZ,Scottsdale,Merged or closed,2007-03-31,0.2102,0.2102,Under $1bn,No,Yes,,322
-57697,Towne Bank Of Arizona,AZ,Mesa,Failed,2010-03-31,0.1202,0.2020,Under $1bn,No,Yes,2010-05-07,323
-25333,Sunstate Bank,AZ,Casa Grande,Merged or closed,2007-03-31,0.1976,0.1976,Under $1bn,No,Yes,,324
-59283,Integro Bank,AZ,Phoenix,Open,2026-06-30,0.1956,0.1956,Under $1bn,No,Yes,,325
-58155,UMB Bank Arizona N.A.,AZ,Scottsdale,Merged or closed,2012-09-30,0.1767,0.1818,Under $1bn,No,Yes,,326
-58373,Tcf National Bank Arizona,AZ,Mesa,Merged or closed,2009-09-30,0.1669,0.1669,Under $1bn,No,Yes,,327
-57645,Community Bank Of Arizona,AZ,Phoenix,Failed,2009-06-30,0.1585,0.1585,Under $1bn,No,Yes,2009-08-14,328
-58426,West Valley National Bank,AZ,Goodyear,Open,2026-06-30,0.0743,0.1523,Under $1bn,No,Yes,,329
-34485,Union Bank National Association,AZ,Gilbert,Failed,2009-06-30,0.1195,0.1506,Under $1bn,No,Yes,2009-08-14,330
-58044,Firstbank Of Arizona Inc,AZ,Phoenix,Merged or closed,2011-03-31,0.1492,0.1492,Under $1bn,No,Yes,,331
-35037,"Sunrise Bank Of Arizona (Phoenix, AZ) #35037",AZ,Phoenix,Merged or closed,2009-09-30,0.1123,0.1395,Under $1bn,No,Yes,,332
-59318,Zenith Bank & Trust,AZ,Scottsdale,Open,2026-06-30,0.1330,0.1330,Under $1bn,No,Yes,,333
-59203,Scottsdale Community Bank,AZ,Scottsdale,Open,2026-06-30,0.1252,0.1252,Under $1bn,No,Yes,,334
-34875,First State Bank,AZ,Flagstaff,Failed,2009-06-30,0.1072,0.1212,Under $1bn,No,Yes,2009-09-04,335
-58744,First Scottsdale Bank N.A.,AZ,Scottsdale,Merged or closed,2015-06-30,0.0964,0.1186,Under $1bn,No,Yes,,336
-57149,Parkway Bank Arizona,AZ,Phoenix,Merged or closed,2008-06-30,0.1071,0.1119,Under $1bn,No,Yes,,337
-59273,Gainey Business Bank,AZ,Scottsdale,Open,2026-06-30,0.1066,0.1066,Under $1bn,No,Yes,,338
-58611,Sunbank National Association,AZ,Phoenix,Merged or closed,2015-03-31,0.0351,0.1064,Under $1bn,No,Yes,,339
-57442,Summit Bank,AZ,Prescott,Failed,2011-06-30,0.0731,0.1056,Under $1bn,No,Yes,2011-07-15,340
-58460,Bank 1440,AZ,Phoenix,Merged or closed,2014-06-30,0.0868,0.1029,Under $1bn,No,Yes,,341
-35578,Arrowhead Community Bank,AZ,Glendale,Merged or closed,2009-09-30,0.0772,0.0942,Under $1bn,No,Yes,,342
-34527,Central Arizona Bank,AZ,Scottsdale,Failed,2013-03-31,0.0316,0.0941,Under $1bn,No,Yes,2013-05-14,343
-58717,First Western Trust Bank,AZ,Scottsdale,Merged or closed,2011-06-30,0.0790,0.0790,Under $1bn,No,Yes,,344
-57099,Yuma Community Bank,AZ,Yuma,Merged or closed,2009-06-30,0.0717,0.0785,Under $1bn,No,Yes,,345
-58066,Gold Canyon Bank,AZ,Gold Canyon,Failed,2013-03-31,0.0421,0.0744,Under $1bn,No,Yes,2013-04-05,346
-58742,Bankers Trust Co. N.A.,AZ,Phoenix,Merged or closed,2009-06-30,0.0659,0.0659,Under $1bn,No,Yes,,347
-57288,Western Alliance Trust Co. N.A.,AZ,Phoenix,Open,2026-06-30,0.0640,0.0640,Under $1bn,No,Yes,,348
-58288,First Fidelity Bank N.A.,AZ,Phoenix,Merged or closed,2007-03-31,0.0548,0.0548,Under $1bn,No,Yes,,349
-58399,Valley Capital Bank N.A.,AZ,Mesa,Failed,2009-09-30,0.0403,0.0495,Under $1bn,No,Yes,2009-12-11,350
-58253,Asian Bank Of Arizona,AZ,Phoenix,Merged or closed,2009-09-30,0.0402,0.0419,Under $1bn,No,Yes,,351
-58252,Sonoran Bank N A,AZ,Phoenix,Merged or closed,2012-06-30,0.0285,0.0393,Under $1bn,No,Yes,,352
-34551,Credicard National Bank,AZ,Tucson,Merged or closed,2011-09-30,0.0001,0.0159,Under $1bn,No,Yes,,353
-58698,Colonia Bank,AZ,Phoenix,Merged or closed,2009-09-30,0.0128,0.0137,Under $1bn,No,Yes,,354
+26342,Rbc Bank Georgia N.A.,GA,Atlanta,Open,2026-09-30,11.9004,11.9004,$10bn-100bn,No,No,,262
+22295,Mellon Trust Of New England N.A.,MA,Boston,Merged or closed,2008-06-30,11.8659,11.8659,$10bn-100bn,No,No,,263
+34742,Eaglebank,MD,Bethesda,Open,2026-09-30,9.4242,11.7991,$1bn-10bn,No,No,,264
+28671,Midamerica Bank FSB,IL,Clarendon Hills,Merged or closed,2007-12-31,11.3582,11.4854,$10bn-100bn,No,No,,265
+1281,Washington Trust Bank,WA,Spokane,Open,2026-09-30,10.6762,11.4358,$10bn-100bn,No,No,,266
+35498,Banc Of California N.A.,CA,Santa Ana,Merged or closed,2023-09-30,9.2389,11.1830,$1bn-10bn,No,No,,267
+19953,Lakeland Bank,NJ,Newfoundland,Merged or closed,2024-03-31,10.9618,11.1686,$10bn-100bn,No,No,,268
+57529,Capmark Bank,UT,Midvale,Merged or closed,2013-09-30,0.1205,11.1225,Under $1bn,No,No,,269
+19629,International Bk Of Com,TX,Laredo,Open,2026-09-30,9.8040,11.0533,$1bn-10bn,No,No,,270
+90544,Depository Trust Co.,NY,New York,Open,2026-09-30,5.7323,10.9980,$1bn-10bn,No,No,,271
+11578,Burke & Herbert Bank & Trust Co.,VA,Alexandria,Open,2026-09-30,10.9972,10.9972,$10bn-100bn,No,No,,272
+58629,Stellar Bank,TX,Houston,Merged or closed,2026-06-30,10.4049,10.9050,$10bn-100bn,No,No,,273
+12229,"First Bank (St. Louis, MO)",MO,St. Louis,Open,2026-09-30,6.6271,10.8690,$1bn-10bn,No,No,,274
+33935,Wintrust Bank National Association,IL,Chicago,Open,2026-09-30,10.7798,10.7798,$10bn-100bn,No,No,,275
+34697,Wex Bank,UT,Sandy,Open,2026-09-30,10.4707,10.7086,$10bn-100bn,No,No,,276
+680,Wilmington Trust Co.,DE,Wilmington,Merged or closed,2011-06-30,1.1506,10.6945,$1bn-10bn,No,No,,277
+12854,Centier Bank,IN,Whiting,Open,2026-09-30,10.5731,10.5731,$10bn-100bn,No,No,,278
+24811,Boston Private Bank & Trust Co.,MA,Boston,Merged or closed,2021-06-30,10.2427,10.5104,$10bn-100bn,No,No,,279
+58006,Legacytexas Bank,TX,Plano,Merged or closed,2019-09-30,10.4693,10.4693,$10bn-100bn,No,No,,280
+14531,Amarillo National Bank,TX,Amarillo,Open,2026-09-30,10.4499,10.4499,$10bn-100bn,No,No,,281
+22953,Amerant Bank National Association,FL,Coral Gables,Open,2026-09-30,10.1901,10.3870,$10bn-100bn,No,No,,282
+258,Stock Yards Bank & Trust Co.,KY,Louisville,Open,2026-09-30,10.2558,10.3603,$10bn-100bn,No,No,,283
+27981,Capitol Federal Savings Bank,KS,Topeka,Open,2026-09-30,9.6885,10.3089,$1bn-10bn,No,No,,284
+12614,Origin Bank,LA,Choudrant,Open,2026-09-30,10.0021,10.3020,$10bn-100bn,No,No,,285
+59049,Capital Bank Corp,NC,Raleigh,Merged or closed,2017-09-30,10.1405,10.1405,$10bn-100bn,No,No,,286
+21943,Tri Counties Bank,CA,Chico,Open,2026-09-30,9.9767,10.1170,$1bn-10bn,No,No,,287
+6214,Citizens Bank New Hampshire,NH,Manchester,Merged or closed,2007-06-30,10.0776,10.0776,$10bn-100bn,No,No,,288
+20626,National Bank Of Arizona,AZ,Tucson,Merged or closed,2015-09-30,5.0187,5.5234,$1bn-10bn,No,Yes,,289
+27508,First N.B. Of Arizona,AZ,Scottsdale,Merged or closed,2008-03-31,2.8361,3.1234,$1bn-10bn,No,Yes,,290
+22644,Meridian Bank National Association,AZ,Phoenix,Merged or closed,2015-03-31,0.7447,2.5057,Under $1bn,No,Yes,,291
+57620,Arizona Bank & Trust,AZ,Phoenix,Merged or closed,2022-09-30,1.9776,1.9776,$1bn-10bn,No,Yes,,292
+57197,Bnc National Bank,AZ,Glendale,Open,2026-09-30,1.0817,1.2257,$1bn-10bn,No,Yes,,293
+29087,Southwest Heritage Bank,AZ,Scottsdale,Open,2026-09-30,0.8790,0.9754,Under $1bn,No,Yes,,294
+24960,Harris Bank National Association,AZ,Scottsdale,Merged or closed,2011-06-30,0.6475,0.6848,Under $1bn,No,Yes,,295
+33508,State Bank Of Arizona,AZ,Lake Havasu City,Merged or closed,2019-12-31,0.6776,0.6785,Under $1bn,No,Yes,,296
+57298,1St Bank Yuma,AZ,Yuma,Merged or closed,2025-09-30,0.5534,0.6237,Under $1bn,No,Yes,,297
+58405,Goldwater Bank N A,AZ,Phoenix,Open,2026-09-30,0.5563,0.5563,Under $1bn,No,Yes,,298
+57411,Horizon Community Bank,AZ,Lake Havasu City,Merged or closed,2022-09-30,0.5100,0.5516,Under $1bn,No,Yes,,299
+57060,Desert Hills Bank,AZ,Phoenix,Failed,2009-12-31,0.4966,0.5230,Under $1bn,No,Yes,2010-03-26,300
+34707,"Sunrise Bank Of Arizona (Phoenix, AZ) #34707",AZ,Phoenix,Failed,2013-06-30,0.2022,0.4967,Under $1bn,No,Yes,2013-08-23,301
+58402,Metro Phoenix Bank,AZ,Phoenix,Merged or closed,2022-06-30,0.3990,0.4528,Under $1bn,No,Yes,,302
+57279,Commerce Bank Of Arizona,AZ,Tucson,Merged or closed,2023-12-31,0.4338,0.4338,Under $1bn,No,Yes,,303
+34573,Foothills Bank,AZ,Yuma,Merged or closed,2017-03-31,0.3599,0.3599,Under $1bn,No,Yes,,304
+32582,First Arizona Savings A FSB,AZ,Scottsdale,Failed,2010-09-30,0.2559,0.3541,Under $1bn,No,Yes,2010-10-22,305
+57479,Biltmore Bank Of Arizona,AZ,Phoenix,Merged or closed,2013-12-31,0.2873,0.3539,Under $1bn,No,Yes,,306
+34708,"Bank Of Tucson (Tucson, AZ) #34708",AZ,Tucson,Merged or closed,2013-03-31,0.3191,0.3208,Under $1bn,No,Yes,,307
+34002,Bank Of Arizona N.A.,AZ,Phoenix,Merged or closed,2010-12-31,0.2876,0.3065,Under $1bn,No,Yes,,308
+58271,Republic Bank Of Arizona,AZ,Phoenix,Merged or closed,2025-03-31,0.2843,0.2918,Under $1bn,No,Yes,,309
+57469,Choice Bank,AZ,Scottsdale,Merged or closed,2008-03-31,0.2876,0.2876,Under $1bn,No,Yes,,310
+35463,Copper Star Bank,AZ,Scottsdale,Failed,2010-09-30,0.2040,0.2760,Under $1bn,No,Yes,2010-11-12,311
+58186,"Pinnacle Bank (Scottsdale, AZ)",AZ,Scottsdale,Merged or closed,2019-09-30,0.2692,0.2692,Under $1bn,No,Yes,,312
+57917,Western National Bank,AZ,Phoenix,Failed,2011-09-30,0.1629,0.2588,Under $1bn,No,Yes,2011-12-16,313
+34911,Mesa Bank,AZ,Mesa,Merged or closed,2009-09-30,0.2064,0.2537,Under $1bn,No,Yes,,314
+57820,Legacy Bank,AZ,Scottsdale,Failed,2010-12-31,0.1364,0.2529,Under $1bn,No,Yes,2011-01-07,315
+58678,Gateway Commercial Bank,AZ,Mesa,Open,2026-09-30,0.2426,0.2466,Under $1bn,No,Yes,,316
+34189,"Bank Of Tucson (Tucson, AZ) #34189",AZ,Tucson,Merged or closed,2010-12-31,0.2244,0.2291,Under $1bn,No,Yes,,317
+35547,Canyon Community Bank N.A.,AZ,Tucson,Merged or closed,2023-06-30,0.2040,0.2249,Under $1bn,No,Yes,,318
+57498,Country Bank,AZ,Prescott,Merged or closed,2016-06-30,0.2174,0.2174,Under $1bn,No,Yes,,319
+34431,Stearns Bank Arizona N.A.,AZ,Scottsdale,Merged or closed,2007-09-30,0.1858,0.2143,Under $1bn,No,Yes,,320
+57137,Mission Bank,AZ,Kingman,Open,2026-09-30,0.1840,0.2138,Under $1bn,No,Yes,,321
+58416,Heritage Bank National Association,AZ,Phoenix,Merged or closed,2012-12-31,0.1078,0.2138,Under $1bn,No,Yes,,322
+32218,Bank USA National Association,AZ,Phoenix,Failed,2009-09-30,0.2132,0.2132,Under $1bn,No,Yes,2009-10-30,323
+24445,Western Security Bank,AZ,Scottsdale,Merged or closed,2007-03-31,0.2102,0.2102,Under $1bn,No,Yes,,324
+57697,Towne Bank Of Arizona,AZ,Mesa,Failed,2010-03-31,0.1202,0.2020,Under $1bn,No,Yes,2010-05-07,325
+25333,Sunstate Bank,AZ,Casa Grande,Merged or closed,2007-03-31,0.1976,0.1976,Under $1bn,No,Yes,,326
+59283,Integro Bank,AZ,Phoenix,Open,2026-09-30,0.1973,0.1973,Under $1bn,No,Yes,,327
+58155,UMB Bank Arizona N.A.,AZ,Scottsdale,Merged or closed,2012-09-30,0.1767,0.1818,Under $1bn,No,Yes,,328
+58373,Tcf National Bank Arizona,AZ,Mesa,Merged or closed,2009-09-30,0.1669,0.1669,Under $1bn,No,Yes,,329
+57645,Community Bank Of Arizona,AZ,Phoenix,Failed,2009-06-30,0.1585,0.1585,Under $1bn,No,Yes,2009-08-14,330
+58426,West Valley National Bank,AZ,Goodyear,Open,2026-09-30,0.0766,0.1523,Under $1bn,No,Yes,,331
+34485,Union Bank National Association,AZ,Gilbert,Failed,2009-06-30,0.1195,0.1506,Under $1bn,No,Yes,2009-08-14,332
+58044,Firstbank Of Arizona Inc,AZ,Phoenix,Merged or closed,2011-03-31,0.1492,0.1492,Under $1bn,No,Yes,,333
+59203,Scottsdale Community Bank,AZ,Scottsdale,Open,2026-09-30,0.1425,0.1425,Under $1bn,No,Yes,,334
+59318,Zenith Bank & Trust,AZ,Scottsdale,Open,2026-09-30,0.1403,0.1403,Under $1bn,No,Yes,,335
+35037,"Sunrise Bank Of Arizona (Phoenix, AZ) #35037",AZ,Phoenix,Merged or closed,2009-09-30,0.1123,0.1395,Under $1bn,No,Yes,,336
+59273,Gainey Business Bank,AZ,Scottsdale,Open,2026-09-30,0.1232,0.1232,Under $1bn,No,Yes,,337
+34875,First State Bank,AZ,Flagstaff,Failed,2009-06-30,0.1072,0.1212,Under $1bn,No,Yes,2009-09-04,338
+58744,First Scottsdale Bank N.A.,AZ,Scottsdale,Merged or closed,2015-06-30,0.0964,0.1186,Under $1bn,No,Yes,,339
+57149,Parkway Bank Arizona,AZ,Phoenix,Merged or closed,2008-06-30,0.1071,0.1119,Under $1bn,No,Yes,,340
+58611,Sunbank National Association,AZ,Phoenix,Merged or closed,2015-03-31,0.0351,0.1064,Under $1bn,No,Yes,,341
+57442,Summit Bank,AZ,Prescott,Failed,2011-06-30,0.0731,0.1056,Under $1bn,No,Yes,2011-07-15,342
+58460,Bank 1440,AZ,Phoenix,Merged or closed,2014-06-30,0.0868,0.1029,Under $1bn,No,Yes,,343
+35578,Arrowhead Community Bank,AZ,Glendale,Merged or closed,2009-09-30,0.0772,0.0942,Under $1bn,No,Yes,,344
+34527,Central Arizona Bank,AZ,Scottsdale,Failed,2013-03-31,0.0316,0.0941,Under $1bn,No,Yes,2013-05-14,345
+58717,First Western Trust Bank,AZ,Scottsdale,Merged or closed,2011-06-30,0.0790,0.0790,Under $1bn,No,Yes,,346
+57099,Yuma Community Bank,AZ,Yuma,Merged or closed,2009-06-30,0.0717,0.0785,Under $1bn,No,Yes,,347
+58066,Gold Canyon Bank,AZ,Gold Canyon,Failed,2013-03-31,0.0421,0.0744,Under $1bn,No,Yes,2013-04-05,348
+57288,Western Alliance Trust Co. N.A.,AZ,Phoenix,Open,2026-09-30,0.0676,0.0676,Under $1bn,No,Yes,,349
+58742,Bankers Trust Co. N.A.,AZ,Phoenix,Merged or closed,2009-06-30,0.0659,0.0659,Under $1bn,No,Yes,,350
+58288,First Fidelity Bank N.A.,AZ,Phoenix,Merged or closed,2007-03-31,0.0548,0.0548,Under $1bn,No,Yes,,351
+58399,Valley Capital Bank N.A.,AZ,Mesa,Failed,2009-09-30,0.0403,0.0495,Under $1bn,No,Yes,2009-12-11,352
+58253,Asian Bank Of Arizona,AZ,Phoenix,Merged or closed,2009-09-30,0.0402,0.0419,Under $1bn,No,Yes,,353
+58252,Sonoran Bank N A,AZ,Phoenix,Merged or closed,2012-06-30,0.0285,0.0393,Under $1bn,No,Yes,,354
+34551,Credicard National Bank,AZ,Tucson,Merged or closed,2011-09-30,0.0001,0.0159,Under $1bn,No,Yes,,355
+58698,Colonia Bank,AZ,Phoenix,Merged or closed,2009-09-30,0.0128,0.0137,Under $1bn,No,Yes,,356

@@ -42,7 +42,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Card charge-offs are back to their 2019 level. Late payments (30-89 days) move first, about 2 quarters ahead.",
+                    "value": "Late card payments (30-89 days) move first, about 2 quarters ahead of card charge-offs.",
                     "textStyle": {
                       "fontSize": "10pt",
                       "color": "#333F4D"

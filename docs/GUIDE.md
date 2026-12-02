@@ -302,7 +302,7 @@ SVB had 0.19% noncurrent loans and was profitable, so a credit screen saw nothin
 2. Double-click `powerbi/BankHealthMonitor.pbip`.
 3. Click **Refresh** when it says some tables have no data. The first time, Power BI may ask how to connect to the web address; choose **Anonymous** and **Connect**.
 
-The data loads from this project's GitHub folder, so it works on any PC and picks up each quarterly refresh. To use the CSVs on your own PC instead, run `python powerbi/build_pbip.py --local`, or in Power BI go to Transform data > Edit parameters and set `DataSource` to your `powerbi\data` folder.
+The data loads from this project's GitHub folder, so it does not depend on local files and picks up each quarterly refresh. To use the CSVs on your own PC instead, run `python powerbi/build_pbip.py --local`, or in Power BI go to Transform data > Edit parameters and set `DataSource` to your `powerbi\data` folder.
 
 The format is PBIP (Power BI Project): instead of one binary .pbix file, the report is a folder of text files. The data model is in TMDL files and each page and visual is a JSON file. GitHub can show exactly what changed, and the report can be rebuilt from code. To get a single .pbix file, open the project and use File > Save as.
 
@@ -373,13 +373,14 @@ There are 35 measures in total; the full list is in `powerbi/BankHealthMonitor.S
 ### 9.5 How the Power BI file was checked
 
 - Every report file was checked against Microsoft's published file schemas (59 files, 0 errors).
-- The report was opened and refreshed in Power BI Desktop, and every page was checked against the web dashboard: 4,296 banks, 54.1%, 3.95%, 3.83%, 89.7%, 293 days, 117 and 105 all match.
+- The report was opened and refreshed in Power BI Desktop with the CSVs on this PC (data through 2026 Q2), and all six pages were viewed. The headline numbers match the web dashboard: 4,296 banks, 54.1%, 3.95%, 3.83%, 89.7%, 293 days, 117 and 105.
+- Numbers quoted in the report's text boxes are read from the exported tables, not typed.
 - The export script stops with an error if its backtest numbers do not match the model results (117 banks, 105 flagged, median 293 days).
 - One data fix came from this check: Western Alliance has almost no card loans, so its card charge-off rate swung from -9% to +45%. A bank's card rate is now only shown when it held at least $1bn of card loans.
 
 ## 10. Automation, and what Claude does and does not do
 
-**Quarterly refresh:** `.github/workflows/quarterly-refresh.yml` runs on the 1st of March, June, September and December. It pulls any new FDIC quarter, re-runs every step, and commits the new web dashboard, report and Power BI CSVs. The Power BI report reads those CSVs from GitHub, so it is up to date after one Refresh click.
+**Quarterly refresh:** `.github/workflows/quarterly-refresh.yml` runs on the 1st of March, June, September and December. It pulls any new FDIC quarter, re-runs every step, and commits the new web dashboard, report, Power BI CSVs and Power BI project files. The Power BI report reads those CSVs from GitHub, so it is up to date after one Refresh click.
 
 **Claude memo (`06_claude_memo.py`):**
 
@@ -411,7 +412,7 @@ There are 35 measures in total; the full list is in `powerbi/BankHealthMonitor.S
 | Medians, not means, in the failure profile | Thousands of tiny banks would drag averages around |
 | Bank charter, not holding company | That is how Call Reports are filed; stated as a limit |
 | Power BI measures return blank unless one bank is picked | Adding up ratios across banks gives a wrong number |
-| Power BI reads CSVs from GitHub | Works on any PC and stays current with the quarterly refresh |
+| Power BI reads CSVs from GitHub | No local file paths; stays current with the quarterly refresh |
 
 ## 13. Glossary
 

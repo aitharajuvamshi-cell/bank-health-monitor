@@ -309,12 +309,19 @@ class Page:
 
 def build_pages():
     P = []
+    # Numbers quoted in text boxes come from the exported tables, never typed by hand.
+    fw = pd.read_csv(DATA / "FailedBankWarning.csv")
+    caught, tested = int((fw["FlaggedInAdvance"] == "Yes").sum()), len(fw)
+    days = int(fw["DaysOfWarning"].median())
+    cap = pd.read_csv(DATA / "ModelResults.csv")["CaptureTop2"].round().astype(int).tolist()
+    prec = round(pd.read_csv(DATA / "ModelResults.csv")["PrecisionTop2"].iloc[1])
+    n_banks = len(pd.read_csv(DATA / "Banks.csv"))
     IQ, BQ, B, FA, FW = "IndustryQuarter", "BankQuarter", "Banks", "Failures", "FailedBankWarning"
     qd = proj("c", "Quarters", "QuarterEnd", "Quarter")
 
     # 1 ---------------------------------------------------------------- Overview
     p = Page("overview", "Overview", "US Bank Health Monitor",
-             "Every FDIC-insured bank, 2007 to 2026 Q2. Source: FDIC Call Reports and failures list (public API).")
+             "Every FDIC-insured bank, 2007 to the latest quarter. Source: FDIC Call Reports and failures list (public API).")
     for i, (e, m, t) in enumerate([(IQ, "Banks (Latest)", "Insured banks today"),
                                    (IQ, "Top 10 Share (Latest)", "Assets held by the 10 largest banks"),
                                    (IQ, "Card Charge-off Rate (Latest)", "Credit card charge-off rate (annualized)"),
@@ -331,8 +338,8 @@ def build_pages():
     p.text(640, 466, 616, 240, [
         ("What the data says", 13, True, "#1F2A37"),
         ("Only about 1 in 9 bank exits since 2007 was a failure. Most banks disappeared through mergers.", 10, False, "#333F4D"),
-        ("Card charge-offs are back to their 2019 level. Late payments (30-89 days) move first, about 2 quarters ahead.", 10, False, "#333F4D"),
-        ("A screen trained only on 2007-2011 flagged 105 of 117 later failures, a median 293 days ahead.", 10, False, "#333F4D"),
+        ("Late card payments (30-89 days) move first, about 2 quarters ahead of card charge-offs.", 10, False, "#333F4D"),
+        (f"A screen trained only on 2007-2011 flagged {caught} of {tested} later failures, a median {days} days ahead.", 10, False, "#333F4D"),
         ("The same screen missed Silicon Valley Bank: its risk was uninsured deposits and bond losses, not bad loans.", 10, False, "#333F4D"),
     ], key="findings")
     P.append(p)
@@ -401,9 +408,9 @@ def build_pages():
     p.text(640, 456, 616, 250, [
         ("How to read this page", 13, True, "#1F2A37"),
         ("Catch rate: of the banks that failed, the share flagged at least once in their last year.", 10, False, "#333F4D"),
-        ("The six-check rule (anyone can run it in Excel) catches 83%. Logistic regression 87%, gradient boosting 88%.", 10, False, "#333F4D"),
-        ("Precision is low: about 5 in 100 flagged banks fail within a year. A flag is a reason to look closer, not a prediction.", 10, False, "#333F4D"),
-        ("Without capital ratios the screen still catches 84%, so it is not only reading the regulator's own capital rules.", 10, False, "#333F4D"),
+        (f"The six-check rule (anyone can run it in Excel) catches {cap[0]}%. Logistic regression {cap[1]}%, gradient boosting {cap[2]}%.", 10, False, "#333F4D"),
+        (f"Precision is low: about {prec} in 100 flagged banks fail within a year. A flag is a reason to look closer, not a prediction.", 10, False, "#333F4D"),
+        (f"Without capital ratios the screen still catches {cap[3]}%, so it is not only reading the regulator's own capital rules.", 10, False, "#333F4D"),
     ], key="notes")
     P.append(p)
 
@@ -430,7 +437,7 @@ def build_pages():
 
     # 6 ---------------------------------------------------------------- Bank explorer
     p = Page("explorer", "Bank explorer", "Bank explorer",
-             "354 banks: every bank that ever held $10bn+ in assets, plus every Arizona bank. Pick one bank.")
+             f"{n_banks} banks: every bank that ever held $10bn+ in assets, plus every Arizona bank. Pick one bank.")
     slicer = p.add("slicer", 24, 78, 400, 70, {"Values": [proj("c", B, "BankName", "Bank")]}, None,
                    objects={"data": [{"properties": {"mode": lit("Dropdown")}}],
                             "selection": [{"properties": {"singleSelect": lit(True)}}],

@@ -42,7 +42,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "The six-check rule (anyone can run it in Excel) catches 83%. Logistic regression 87%, gradient boosting 88%.",
+                    "value": "The six-check rule (anyone can run it in Excel) catches 83%. Logistic regression 87%, gradient boosting 87%.",
                     "textStyle": {
                       "fontSize": "10pt",
                       "color": "#333F4D"
