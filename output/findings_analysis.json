@@ -1,5 +1,5 @@
 {
- "latest_quarter": "2026Q2",
+ "latest_quarter": "2026Q3",
  "first_quarter": "2007Q1",
  "peer_names": {
   "628": "JPMorgan Chase",
@@ -15,20 +15,20 @@
  },
  "q1": {
   "banks_first": 8733,
-  "banks_latest": 4296,
-  "banks_pct_change": -50.8,
+  "banks_latest": 4267,
+  "banks_pct_change": -51.1,
   "assets_first_tn": 11.99,
-  "assets_latest_tn": 26.49,
+  "assets_latest_tn": 26.68,
   "top10_share_first": 45.5,
-  "top10_share_latest": 54.1,
+  "top10_share_latest": 54.4,
   "top4_share_first": 33.6,
-  "top4_share_latest": 40.1,
-  "exits_total": 4836,
+  "top4_share_latest": 40.4,
+  "exits_total": 4871,
   "exits_failed": 551,
-  "exits_other": 4285,
+  "exits_other": 4320,
   "denovo_2007_2009": 278,
   "denovo_2011_2021": 56,
-  "denovo_2022_latest": 50,
+  "denovo_2022_latest": 56,
   "series": {
    "quarter": [
     "2007Q1",
@@ -108,7 +108,8 @@
     "2025Q3",
     "2025Q4",
     "2026Q1",
-    "2026Q2"
+    "2026Q2",
+    "2026Q3"
    ],
    "banks": [
     8733,
@@ -188,7 +189,8 @@
     4435,
     4394,
     4336,
-    4296
+    4297,
+    4267
    ],
    "top10_share": [
     45.51,
@@ -268,7 +270,8 @@
     53.78,
     53.48,
     54.1,
-    54.13
+    54.13,
+    54.36
    ],
    "top4_share": [
     33.56,
@@ -348,7 +351,8 @@
     40.09,
     39.75,
     40.03,
-    40.13
+    40.13,
+    40.35
    ]
   },
   "by_year": {
@@ -394,7 +398,7 @@
     11,
     9,
     5,
-    8
+    14
    ],
    "failures": [
     3,
@@ -438,7 +442,7 @@
     121,
     104,
     153,
-    102
+    137
    ]
   }
  },
@@ -448,17 +452,17 @@
   "low_quarter_since_2015": "2021Q4",
   "low_rate": 1.56,
   "rate_2019_avg": 3.83,
-  "rate_last4_avg": 4.01,
-  "rate_latest": 3.95,
-  "dq30_latest": 1.37,
+  "rate_last4_avg": 3.89,
+  "rate_latest": 3.5,
+  "dq30_latest": 1.51,
   "dq30_2019_avg": 1.34,
-  "card_balances_latest_bn": 1190.0,
+  "card_balances_latest_bn": 1199.0,
   "card_balances_2019q4_bn": 942.0,
-  "issuers_latest": 668,
+  "issuers_latest": 666,
   "lag_corr": {
    "0": 0.743,
    "1": 0.895,
-   "2": 0.93,
+   "2": 0.929,
    "3": 0.855,
    "4": 0.704
   },
@@ -467,74 +471,74 @@
    {
     "cert": 27314,
     "name": "Synchrony",
-    "quarter": "2026Q2",
-    "card_bal_bn": 90.8,
-    "nco_rate_t4": 5.32,
-    "dq30_latest": 2.14,
-    "card_share_of_loans": 91.9
+    "quarter": "2026Q3",
+    "card_bal_bn": 92.2,
+    "nco_rate_t4": 5.21,
+    "dq30_latest": 2.31,
+    "card_share_of_loans": 92.2
    },
    {
     "cert": 4297,
     "name": "Capital One",
-    "quarter": "2026Q2",
-    "card_bal_bn": 250.5,
-    "nco_rate_t4": 4.92,
-    "dq30_latest": 1.96,
-    "card_share_of_loans": 54.8
+    "quarter": "2026Q3",
+    "card_bal_bn": 251.8,
+    "nco_rate_t4": 4.76,
+    "dq30_latest": 2.23,
+    "card_share_of_loans": 54.4
    },
    {
     "cert": 3511,
     "name": "Wells Fargo",
-    "quarter": "2026Q2",
-    "card_bal_bn": 58.4,
-    "nco_rate_t4": 4.06,
-    "dq30_latest": 1.22,
+    "quarter": "2026Q3",
+    "card_bal_bn": 59.5,
+    "nco_rate_t4": 3.99,
+    "dq30_latest": 1.32,
     "card_share_of_loans": 5.9
    },
    {
     "cert": 7213,
     "name": "Citibank",
-    "quarter": "2026Q2",
-    "card_bal_bn": 176.0,
-    "nco_rate_t4": 3.96,
-    "dq30_latest": 1.26,
-    "card_share_of_loans": 23.2
+    "quarter": "2026Q3",
+    "card_bal_bn": 176.3,
+    "nco_rate_t4": 3.86,
+    "dq30_latest": 1.27,
+    "card_share_of_loans": 22.5
    },
    {
     "cert": 6548,
     "name": "U.S. Bank",
-    "quarter": "2026Q2",
-    "card_bal_bn": 32.9,
-    "nco_rate_t4": 3.72,
-    "dq30_latest": 1.13,
-    "card_share_of_loans": 8.0
+    "quarter": "2026Q3",
+    "card_bal_bn": 33.7,
+    "nco_rate_t4": 3.6,
+    "dq30_latest": 1.25,
+    "card_share_of_loans": 8.1
    },
    {
     "cert": 3510,
     "name": "Bank of America",
-    "quarter": "2026Q2",
-    "card_bal_bn": 105.7,
-    "nco_rate_t4": 3.46,
-    "dq30_latest": 1.05,
-    "card_share_of_loans": 8.7
+    "quarter": "2026Q3",
+    "card_bal_bn": 107.3,
+    "nco_rate_t4": 3.4,
+    "dq30_latest": 1.19,
+    "card_share_of_loans": 8.6
    },
    {
     "cert": 628,
     "name": "JPMorgan Chase",
-    "quarter": "2026Q2",
-    "card_bal_bn": 216.2,
-    "nco_rate_t4": 3.06,
-    "dq30_latest": 0.89,
-    "card_share_of_loans": 13.8
+    "quarter": "2026Q3",
+    "card_bal_bn": 218.4,
+    "nco_rate_t4": 2.98,
+    "dq30_latest": 1.0,
+    "card_share_of_loans": 13.6
    },
    {
     "cert": 27471,
     "name": "American Express",
-    "quarter": "2026Q2",
-    "card_bal_bn": 113.4,
-    "nco_rate_t4": 2.36,
-    "dq30_latest": 0.5,
-    "card_share_of_loans": 65.8
+    "quarter": "2026Q3",
+    "card_bal_bn": 113.9,
+    "nco_rate_t4": 2.3,
+    "dq30_latest": 0.58,
+    "card_share_of_loans": 66.0
    }
   ],
   "series": {
@@ -616,7 +620,8 @@
     "2025Q3",
     "2025Q4",
     "2026Q1",
-    "2026Q2"
+    "2026Q2",
+    "2026Q3"
    ],
    "nco_rate": [
     4.26,
@@ -696,7 +701,8 @@
     3.98,
     3.99,
     4.12,
-    3.95
+    3.95,
+    3.5
    ],
    "dq30_rate": [
     1.91,
@@ -776,7 +782,8 @@
     1.55,
     1.53,
     1.44,
-    1.37
+    1.37,
+    1.51
    ],
    "dq90_rate": [
     1.7,
@@ -856,7 +863,8 @@
     1.5,
     1.53,
     1.55,
-    1.36
+    1.36,
+    1.4
    ],
    "issuers": {
     "Synchrony": [
@@ -937,7 +945,8 @@
      5.24,
      5.31,
      5.4,
-     5.32
+     5.32,
+     4.81
     ],
     "Capital One": [
      null,
@@ -1017,7 +1026,8 @@
      4.72,
      4.93,
      5.24,
-     4.79
+     4.79,
+     4.08
     ],
     "Wells Fargo": [
      3.52,
@@ -1097,7 +1107,8 @@
      4.01,
      3.92,
      4.23,
-     4.09
+     4.09,
+     3.75
     ],
     "Citibank": [
      3.12,
@@ -1177,7 +1188,8 @@
      3.98,
      3.84,
      4.0,
-     4.01
+     4.01,
+     3.61
     ],
     "U.S. Bank": [
      3.49,
@@ -1257,7 +1269,8 @@
      3.72,
      3.69,
      3.83,
-     3.65
+     3.65,
+     3.26
     ],
     "Bank of America": [
      8.58,
@@ -1337,7 +1350,8 @@
      3.45,
      3.33,
      3.6,
-     3.47
+     3.47,
+     3.2
     ],
     "JPMorgan Chase": [
      3.29,
@@ -1417,7 +1431,8 @@
      2.99,
      2.9,
      3.28,
-     3.08
+     3.08,
+     2.69
     ],
     "American Express": [
      3.16,
@@ -1497,7 +1512,8 @@
      2.25,
      2.53,
      2.37,
-     2.27
+     2.27,
+     2.03
     ]
    }
   }
@@ -1519,144 +1535,144 @@
    {
     "cert": 628,
     "name": "JPMorgan Chase",
-    "assets_bn": 4091.32,
-    "dep_growth_yoy": 5.66,
-    "ROA": 1.59,
-    "NIMY": 2.88,
-    "EEFFR": 54.38,
-    "NTLNLSR": 0.61,
-    "NCLNLSR": 0.78,
-    "RBC1AAJ": 7.49,
-    "uninsured_share": 49.37,
-    "unreal_loss_to_t1": 6.89
+    "assets_bn": 4174.63,
+    "dep_growth_yoy": 9.51,
+    "ROA": 1.48,
+    "NIMY": 2.9,
+    "EEFFR": 54.63,
+    "NTLNLSR": 0.59,
+    "NCLNLSR": 0.76,
+    "RBC1AAJ": 7.24,
+    "uninsured_share": 49.52,
+    "unreal_loss_to_t1": 13.12
    },
    {
     "cert": 3510,
     "name": "Bank of America",
-    "assets_bn": 2654.64,
-    "dep_growth_yoy": 0.59,
-    "ROA": 1.13,
-    "NIMY": 2.53,
-    "EEFFR": 53.91,
-    "NTLNLSR": 0.47,
-    "NCLNLSR": 0.65,
-    "RBC1AAJ": 7.11,
-    "uninsured_share": 42.4,
-    "unreal_loss_to_t1": 45.08
+    "assets_bn": 2657.39,
+    "dep_growth_yoy": 1.55,
+    "ROA": 1.09,
+    "NIMY": 2.56,
+    "EEFFR": 55.15,
+    "NTLNLSR": 0.46,
+    "NCLNLSR": 0.62,
+    "RBC1AAJ": 7.08,
+    "uninsured_share": 43.24,
+    "unreal_loss_to_t1": 58.91
    },
    {
     "cert": 3511,
     "name": "Wells Fargo",
-    "assets_bn": 1907.93,
-    "dep_growth_yoy": 11.78,
-    "ROA": 1.38,
+    "assets_bn": 1914.65,
+    "dep_growth_yoy": 10.2,
+    "ROA": 1.4,
     "NIMY": 3.13,
-    "EEFFR": 54.77,
+    "EEFFR": 53.78,
     "NTLNLSR": 0.4,
-    "NCLNLSR": 1.04,
-    "RBC1AAJ": 8.02,
-    "uninsured_share": 50.28,
-    "unreal_loss_to_t1": 23.9
+    "NCLNLSR": 0.97,
+    "RBC1AAJ": 7.65,
+    "uninsured_share": 51.55,
+    "unreal_loss_to_t1": 37.19
    },
    {
     "cert": 7213,
     "name": "Citibank",
-    "assets_bn": 1976.18,
-    "dep_growth_yoy": 9.5,
+    "assets_bn": 2018.87,
+    "dep_growth_yoy": 10.44,
     "ROA": 1.06,
-    "NIMY": 3.02,
-    "EEFFR": 51.39,
-    "NTLNLSR": 1.06,
-    "NCLNLSR": 0.66,
-    "RBC1AAJ": 7.87,
-    "uninsured_share": 47.78,
-    "unreal_loss_to_t1": 7.26
+    "NIMY": 3.05,
+    "EEFFR": 51.21,
+    "NTLNLSR": 1.02,
+    "NCLNLSR": 0.64,
+    "RBC1AAJ": 7.65,
+    "uninsured_share": 48.08,
+    "unreal_loss_to_t1": 11.1
    },
    {
     "cert": 4297,
     "name": "Capital One",
-    "assets_bn": 662.16,
-    "dep_growth_yoy": 3.04,
-    "ROA": 1.67,
-    "NIMY": 8.47,
-    "EEFFR": 50.61,
-    "NTLNLSR": 3.3,
-    "NCLNLSR": 1.49,
-    "RBC1AAJ": 10.58,
-    "uninsured_share": 20.82,
-    "unreal_loss_to_t1": 10.31
+    "assets_bn": 661.46,
+    "dep_growth_yoy": 2.61,
+    "ROA": 1.87,
+    "NIMY": 8.66,
+    "EEFFR": 49.88,
+    "NTLNLSR": 3.1,
+    "NCLNLSR": 1.56,
+    "RBC1AAJ": 10.34,
+    "uninsured_share": 21.5,
+    "unreal_loss_to_t1": 16.23
    },
    {
     "cert": 6548,
     "name": "U.S. Bank",
-    "assets_bn": 705.55,
-    "dep_growth_yoy": 2.26,
-    "ROA": 1.23,
-    "NIMY": 2.87,
-    "EEFFR": 54.65,
-    "NTLNLSR": 0.54,
-    "NCLNLSR": 1.45,
-    "RBC1AAJ": 9.49,
-    "uninsured_share": 52.2,
-    "unreal_loss_to_t1": 21.92
+    "assets_bn": 685.33,
+    "dep_growth_yoy": 0.79,
+    "ROA": 1.25,
+    "NIMY": 2.91,
+    "EEFFR": 53.65,
+    "NTLNLSR": 0.53,
+    "NCLNLSR": 1.29,
+    "RBC1AAJ": 9.57,
+    "uninsured_share": 53.0,
+    "unreal_loss_to_t1": 32.49
    },
    {
     "cert": 27471,
     "name": "American Express",
-    "assets_bn": 213.95,
-    "dep_growth_yoy": 1.84,
-    "ROA": 3.7,
-    "NIMY": 8.49,
-    "EEFFR": 71.78,
-    "NTLNLSR": 2.41,
-    "NCLNLSR": 0.63,
-    "RBC1AAJ": 8.84,
-    "uninsured_share": 18.17,
-    "unreal_loss_to_t1": 0.15
+    "assets_bn": 212.67,
+    "dep_growth_yoy": -0.45,
+    "ROA": 3.87,
+    "NIMY": 8.68,
+    "EEFFR": 71.48,
+    "NTLNLSR": 2.34,
+    "NCLNLSR": 0.6,
+    "RBC1AAJ": 8.95,
+    "uninsured_share": 18.85,
+    "unreal_loss_to_t1": 0.38
    },
    {
     "cert": 27314,
     "name": "Synchrony",
-    "assets_bn": 115.22,
-    "dep_growth_yoy": 1.38,
-    "ROA": 2.84,
-    "NIMY": 12.91,
+    "assets_bn": 115.97,
+    "dep_growth_yoy": 2.63,
+    "ROA": 2.88,
+    "NIMY": 13.02,
     "EEFFR": 36.71,
-    "NTLNLSR": 5.39,
-    "NCLNLSR": 2.04,
-    "RBC1AAJ": 12.56,
-    "uninsured_share": 11.92,
-    "unreal_loss_to_t1": 0.18
+    "NTLNLSR": 5.22,
+    "NCLNLSR": 2.1,
+    "RBC1AAJ": 12.51,
+    "uninsured_share": 10.48,
+    "unreal_loss_to_t1": 0.4
    },
    {
     "cert": 57512,
     "name": "Western Alliance (Phoenix)",
-    "assets_bn": 98.57,
-    "dep_growth_yoy": 15.33,
-    "ROA": 1.16,
-    "NIMY": 3.52,
-    "EEFFR": 55.67,
-    "NTLNLSR": 0.83,
-    "NCLNLSR": 2.82,
-    "RBC1AAJ": 8.08,
-    "uninsured_share": 38.09,
-    "unreal_loss_to_t1": 10.66
+    "assets_bn": 97.9,
+    "dep_growth_yoy": 6.03,
+    "ROA": 1.18,
+    "NIMY": 3.54,
+    "EEFFR": 56.52,
+    "NTLNLSR": 0.64,
+    "NCLNLSR": 2.84,
+    "RBC1AAJ": 8.21,
+    "uninsured_share": 39.73,
+    "unreal_loss_to_t1": 18.4
    }
   ],
   "median_100bn_plus": {
-   "assets_bn": 252.9,
-   "dep_growth_yoy": 5.62,
-   "ROA": 1.18,
-   "NIMY": 3.14,
-   "EEFFR": 54.78,
-   "NTLNLSR": 0.36,
-   "NCLNLSR": 0.85,
-   "RBC1AAJ": 9.44,
-   "uninsured_share": 42.66,
-   "unreal_loss_to_t1": 11.02
+   "assets_bn": 253.08,
+   "dep_growth_yoy": 4.39,
+   "ROA": 1.15,
+   "NIMY": 3.16,
+   "EEFFR": 54.63,
+   "NTLNLSR": 0.34,
+   "NCLNLSR": 0.86,
+   "RBC1AAJ": 9.47,
+   "uninsured_share": 43.61,
+   "unreal_loss_to_t1": 17.55
   },
-  "n_banks_100bn_plus": 32,
-  "quarter": "2026Q2",
+  "n_banks_100bn_plus": 33,
+  "quarter": "2026Q3",
   "note": "ROA, NIM, efficiency and charge-off rate are year-to-date annualized, as published by the FDIC."
  },
  "q4": {
@@ -1669,10 +1685,10 @@
    "Citibank": 27.2
   },
   "growth_since_lift_pct": {
-   "Wells Fargo": 11.5,
-   "JPMorgan Chase": 12.3,
-   "Bank of America": 1.5,
-   "Citibank": 12.2
+   "Wells Fargo": 11.9,
+   "JPMorgan Chase": 14.6,
+   "Bank of America": 1.6,
+   "Citibank": 14.6
   },
   "series": {
    "quarter": [
@@ -1721,7 +1737,8 @@
     "2025Q3",
     "2025Q4",
     "2026Q1",
-    "2026Q2"
+    "2026Q2",
+    "2026Q3"
    ],
    "Wells Fargo": [
     89.9,
@@ -1769,7 +1786,8 @@
     101.1,
     104.3,
     106.0,
-    109.2
+    109.2,
+    109.6
    ],
    "JPMorgan Chase": [
     97.9,
@@ -1817,7 +1835,8 @@
     178.1,
     175.3,
     187.6,
-    191.1
+    191.1,
+    195.0
    ],
    "Bank of America": [
     91.3,
@@ -1865,7 +1884,8 @@
     151.4,
     150.5,
     152.6,
-    151.6
+    151.6,
+    151.7
    ],
    "Citibank": [
     96.5,
@@ -1913,7 +1933,8 @@
     133.2,
     132.6,
     139.6,
-    142.7
+    142.7,
+    145.8
    ]
   },
   "caveat": "Bank-level charter assets, not the holding company the Fed order applied to. Direction matches; exact levels differ."
@@ -2149,8 +2170,8 @@
   "wa_dep_change_pct": -11.3,
   "wa_unins_2022q4": 55.0,
   "wa_unins_2023q4": 28.6,
-  "wa_unins_latest": 38.1,
-  "wa_dep_latest_bn": 82.3,
+  "wa_unins_latest": 39.7,
+  "wa_dep_latest_bn": 82.2,
   "wa_series": {
    "quarter": [
     "2021Q1",
@@ -2174,7 +2195,8 @@
     "2025Q3",
     "2025Q4",
     "2026Q1",
-    "2026Q2"
+    "2026Q2",
+    "2026Q3"
    ],
    "deposits_bn": [
     38.7,
@@ -2198,7 +2220,8 @@
     77.5,
     77.6,
     83.2,
-    82.3
+    82.3,
+    82.2
    ],
    "uninsured_share": [
     54.2,
@@ -2222,7 +2245,8 @@
     31.5,
     35.6,
     36.5,
-    38.1
+    38.1,
+    39.7
    ]
   }
  }

@@ -24,7 +24,7 @@
   {
    "screen": "B. Logistic regression",
    "auc": 0.953,
-   "capture_top1": 82.2,
+   "capture_top1": 82.0,
    "precision_top1": 10.3,
    "capture_top2": 86.9,
    "precision_top2": 5.4,
@@ -33,10 +33,10 @@
   },
   {
    "screen": "C. Gradient boosting",
-   "auc": 0.968,
-   "capture_top1": 84.3,
-   "precision_top1": 10.6,
-   "capture_top2": 87.5,
+   "auc": 0.965,
+   "capture_top1": 83.3,
+   "precision_top1": 10.4,
+   "capture_top2": 87.2,
    "precision_top2": 5.5,
    "capture_top5": 90.1,
    "precision_top5": 2.3
@@ -59,19 +59,19 @@
  "logit_weights": [
   {
    "feature": "Tier 1 leverage ratio %",
-   "weight": -2.785
+   "weight": -2.78
   },
   {
    "feature": "Equity % of assets",
-   "weight": -1.722
+   "weight": -1.747
   },
   {
    "feature": "Return on assets %",
-   "weight": -0.645
+   "weight": -0.646
   },
   {
    "feature": "Noncurrent loans % of loans",
-   "weight": 0.457
+   "weight": 0.459
   },
   {
    "feature": "Brokered deposits % of deposits",
@@ -79,23 +79,23 @@
   },
   {
    "feature": "Construction loans % of Tier 1",
-   "weight": 0.398
+   "weight": 0.4
   },
   {
    "feature": "Non-owner CRE % of Tier 1",
-   "weight": 0.257
+   "weight": 0.255
   },
   {
    "feature": "Size (log assets)",
-   "weight": -0.181
+   "weight": -0.182
   },
   {
    "feature": "Loans % of deposits",
-   "weight": 0.174
+   "weight": 0.175
   },
   {
    "feature": "Nonperforming assets % of assets",
-   "weight": 0.162
+   "weight": 0.161
   },
   {
    "feature": "Loan growth YoY %",
@@ -103,7 +103,7 @@
   },
   {
    "feature": "Net interest margin %",
-   "weight": 0.129
+   "weight": 0.13
   },
   {
    "feature": "Loan loss reserve % of loans",
@@ -156,12 +156,12 @@
   {
    "flags": 0,
    "fail_rate_pct": 0.01,
-   "bank_quarters": 198095
+   "bank_quarters": 198092
   },
   {
    "flags": 1,
    "fail_rate_pct": 0.02,
-   "bank_quarters": 77668
+   "bank_quarters": 77671
   },
   {
    "flags": 2,
@@ -1205,38 +1205,38 @@
   ]
  },
  "q8": {
-  "quarter": "2026Q2",
-  "banks_scored": 4296,
+  "quarter": "2026Q3",
+  "banks_scored": 4267,
   "flagged": 86,
-  "flagged_assets_bn": 117.0,
-  "flagged_share_of_system_assets_pct": 0.44,
-  "flagged_median_assets_m": 374.0,
-  "flagged_largest_bn": 42.8,
+  "flagged_assets_bn": 73.9,
+  "flagged_share_of_system_assets_pct": 0.28,
+  "flagged_median_assets_m": 378.0,
+  "flagged_largest_bn": 16.9,
   "flagged_by_state": {
    "OK": 10,
-   "IL": 9,
-   "MO": 6,
-   "WA": 5,
-   "GA": 4,
-   "KS": 4,
-   "TN": 4,
-   "TX": 4
+   "IL": 10,
+   "MN": 6,
+   "IA": 5,
+   "MO": 5,
+   "TN": 5,
+   "WA": 4,
+   "AL": 4
   },
   "flagged_flag_counts": {
-   "Brokered deposits > 10%": 54,
-   "Noncurrent loans > 3%": 39,
-   "Losing money (ROA < 0)": 38,
-   "Non-owner CRE > 300% of capital": 37,
-   "Construction > 100% of capital": 30,
-   "Tier 1 leverage < 8%": 29
+   "Brokered deposits > 10%": 51,
+   "Losing money (ROA < 0)": 45,
+   "Non-owner CRE > 300% of capital": 38,
+   "Noncurrent loans > 3%": 36,
+   "Tier 1 leverage < 8%": 33,
+   "Construction > 100% of capital": 32
   },
-  "flagged_with_neg_roa_pct": 44.0,
-  "system_median_noncurrent": 0.45,
+  "flagged_with_neg_roa_pct": 52.0,
+  "system_median_noncurrent": 0.46,
   "liq_cut_uninsured": 52.1,
   "liq_cut_unreal": 40.5,
-  "liq_flag_10bn_now": 0,
-  "n_banks_10bn_now": 159,
-  "median_unreal_10bn_now": 8.7,
-  "median_uninsured_10bn_now": 39.4
+  "liq_flag_10bn_now": 1,
+  "n_banks_10bn_now": 157,
+  "median_unreal_10bn_now": 14.5,
+  "median_uninsured_10bn_now": 40.0
  }
 }

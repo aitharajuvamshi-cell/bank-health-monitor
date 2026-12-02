@@ -5,7 +5,7 @@
   "fdic_title": "Total assets",
   "missing_share": 0.0,
   "min": 66.0,
-  "max": 4091315000.0
+  "max": 4174631000.0
  },
  {
   "column": "BKCLASS",
@@ -37,7 +37,7 @@
   "fdic_title": "'FDIC Certificate #'",
   "missing_share": 0.0,
   "min": 9.0,
-  "max": 91385.0
+  "max": 91407.0
  },
  {
   "column": "CITY",
@@ -61,7 +61,7 @@
   "fdic_title": "Total deposits",
   "missing_share": 0.0,
   "min": 0.0,
-  "max": 2820284000.0
+  "max": 2901316000.0
  },
  {
   "column": "DEPINS",
@@ -77,7 +77,7 @@
   "fdic_title": "ESTIMATED UNINSURED DEPOSITS IN DOMESTIC OFFICES AND IN INSURED BRANCHES IN US TERRITORIES AND POSSESSIONS",
   "missing_share": 0.0,
   "min": -47656.0,
-  "max": 1392514000.0
+  "max": 1436864000.0
  },
  {
   "column": "EEFFR",
@@ -133,7 +133,7 @@
   "fdic_title": "LOANS AND LEASES-TOTAL",
   "missing_share": 0.0,
   "min": 0.0,
-  "max": 1561577000.0
+  "max": 1608082000.0
  },
  {
   "column": "LNLSNET",
@@ -141,7 +141,7 @@
   "fdic_title": "LOANS AND LEASES-NET",
   "missing_share": 0.0,
   "min": 0.0,
-  "max": 1535635000.0
+  "max": 1582013000.0
  },
  {
   "column": "LNRECONS",
@@ -157,7 +157,7 @@
   "fdic_title": "RE MULTIFAMILY",
   "missing_share": 0.0,
   "min": 0.0,
-  "max": 107317000.0
+  "max": 109784000.0
  },
  {
   "column": "LNRENRES",
@@ -187,7 +187,7 @@
   "column": "NAMEHCR",
   "dtype": "str",
   "fdic_title": "Bank Holding Company (Regulatory Top Holder)",
-  "missing_share": 0.2162,
+  "missing_share": 0.2158,
   "min": null,
   "max": null
  },
@@ -251,7 +251,7 @@
   "column": "NTLNLSQR",
   "dtype": "float64",
   "fdic_title": "NET CHARGE-OFFS/LOANS & LEASES QUARTERLY",
-  "missing_share": 0.0166,
+  "missing_share": 0.0167,
   "min": -232.54,
   "max": 762.09
  },
@@ -293,13 +293,13 @@
   "fdic_title": "LEVERAGE RATIO-PCA",
   "missing_share": 0.0,
   "min": -23.8259,
-  "max": 1886.8167
+  "max": 4473.2558
  },
  {
   "column": "RBC1RWAJ",
   "dtype": "float64",
   "fdic_title": "TIER 1 RBC RATIO-PCA",
-  "missing_share": 0.0934,
+  "missing_share": 0.0965,
   "min": -2300.0,
   "max": 74283.33
  },
@@ -349,7 +349,7 @@
   "fdic_title": "TOTAL AVAILABLE-FOR-SALE AT AMORTIZED COST SECURITIES ON A CONSOLIDATED BASIS",
   "missing_share": 0.0,
   "min": 0.0,
-  "max": 552176000.0
+  "max": 560206000.0
  },
  {
   "column": "SCAF",
@@ -437,7 +437,7 @@
   "fdic_title": "derived in 02_clean.py",
   "missing_share": 0.0,
   "min": 0.0001,
-  "max": 4091.315
+  "max": 4174.631
  },
  {
   "column": "uninsured_share",
@@ -467,7 +467,7 @@
   "column": "unreal_loss",
   "dtype": "float64",
   "fdic_title": "derived in 02_clean.py",
-  "missing_share": 0.0319,
+  "missing_share": 0.0316,
   "min": -19445000.0,
   "max": 135430000.0
  },
@@ -475,7 +475,7 @@
   "column": "unreal_loss_to_t1",
   "dtype": "float64",
   "fdic_title": "derived in 02_clean.py",
-  "missing_share": 0.0321,
+  "missing_share": 0.0319,
   "min": -3834.2701,
   "max": 38837.5
  },
@@ -485,13 +485,13 @@
   "fdic_title": "derived in 02_clean.py",
   "missing_share": 0.0,
   "min": 0.0,
-  "max": 165484000.0
+  "max": 167930000.0
  },
  {
   "column": "cre_to_t1",
   "dtype": "float64",
   "fdic_title": "derived in 02_clean.py",
-  "missing_share": 0.0321,
+  "missing_share": 0.0319,
   "min": 0.0,
   "max": 1224187.5
  },
@@ -507,7 +507,7 @@
   "column": "card_nco_q_ann",
   "dtype": "float64",
   "fdic_title": "derived in 02_clean.py",
-  "missing_share": 0.815,
+  "missing_share": 0.8153,
   "min": -33200.0,
   "max": 14200.0
  },
@@ -515,7 +515,7 @@
   "column": "card_share_of_loans",
   "dtype": "float64",
   "fdic_title": "derived in 02_clean.py",
-  "missing_share": 0.0168,
+  "missing_share": 0.0169,
   "min": 0.0,
   "max": 100.0008
  },
@@ -523,7 +523,7 @@
   "column": "asset_growth_yoy",
   "dtype": "float64",
   "fdic_title": "derived in 02_clean.py",
-  "missing_share": 0.0739,
+  "missing_share": 0.0733,
   "min": -99.9581,
   "max": 181721.4371
  },
@@ -531,7 +531,7 @@
   "column": "loan_growth_yoy",
   "dtype": "float64",
   "fdic_title": "derived in 02_clean.py",
-  "missing_share": 0.0891,
+  "missing_share": 0.0886,
   "min": -100.0,
   "max": 2995566.6667
  },
@@ -539,7 +539,7 @@
   "column": "dep_growth_yoy",
   "dtype": "float64",
   "fdic_title": "derived in 02_clean.py",
-  "missing_share": 0.0827,
+  "missing_share": 0.0821,
   "min": -100.0,
   "max": 5425800.0
  },
@@ -547,7 +547,7 @@
   "column": "dep_growth_qoq",
   "dtype": "float64",
   "fdic_title": "derived in 02_clean.py",
-  "missing_share": 0.0282,
+  "missing_share": 0.0281,
   "min": -100.0,
   "max": Infinity
  },
@@ -555,7 +555,7 @@
   "column": "fail_date",
   "dtype": "datetime64[us]",
   "fdic_title": "derived in 02_clean.py",
-  "missing_share": 0.9804,
+  "missing_share": 0.9806,
   "min": null,
   "max": null
  },
